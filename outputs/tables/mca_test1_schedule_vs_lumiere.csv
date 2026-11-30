@@ -1,0 +1,5 @@
+schedule,mean_extra_gap_wk,predicted_shift,observed_shift,observed_ci95,predicted_inside_ci
+every 16 wk,2.1,5.3,8.9,"[2.7, 16.3]",True
+every 24 wk,13.1,27.5,25.7,"[16.6, 35.4]",True
+every 2nd scan,12.2,26.0,23.5,"[13.8, 33.6]",True
+drop 25% at random,4.3,9.3,7.4,"[-0.5, 16.6]",True

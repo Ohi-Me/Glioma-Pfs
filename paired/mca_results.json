@@ -1,0 +1,289 @@
+{
+ "scan_process": {
+  "patients": 81,
+  "followup_scans": 398,
+  "intervals": 317,
+  "interval_wk_p10_25_50_75_90": [
+   6.0,
+   10.0,
+   13.0,
+   16.0,
+   20.0
+  ],
+  "interval_mean": 13.68769716088328,
+  "interval_cv": 0.5304949395542171,
+  "frac_interval_6_10wk": 0.19558359621451105,
+  "frac_interval_11_13wk": 0.27129337539432175,
+  "frac_interval_gt16wk": 0.21451104100946372,
+  "first_followup_wk_p10_25_50_75_90": [
+   6.0,
+   14.0,
+   15.0,
+   20.0,
+   24.0
+  ],
+  "patients_with_PD": 73,
+  "first_PD_later_reversed": 19,
+  "frac_first_PD_reversed": 0.2602739726027397,
+  "first_PD_within_12wk": 4
+ },
+ "test1_lumiere_schedule_formula": [
+  {
+   "schedule": "every 16 wk",
+   "mean_extra_gap_wk": 2.1,
+   "predicted_shift": 5.3,
+   "observed_shift": 8.9,
+   "observed_ci95": [
+    2.7,
+    16.3
+   ],
+   "predicted_inside_ci": true
+  },
+  {
+   "schedule": "every 24 wk",
+   "mean_extra_gap_wk": 13.1,
+   "predicted_shift": 27.5,
+   "observed_shift": 25.7,
+   "observed_ci95": [
+    16.6,
+    35.4
+   ],
+   "predicted_inside_ci": true
+  },
+  {
+   "schedule": "every 2nd scan",
+   "mean_extra_gap_wk": 12.2,
+   "predicted_shift": 26.0,
+   "observed_shift": 23.5,
+   "observed_ci95": [
+    13.8,
+    33.6
+   ],
+   "predicted_inside_ci": true
+  },
+  {
+   "schedule": "drop 25% at random",
+   "mean_extra_gap_wk": 4.3,
+   "predicted_shift": 9.3,
+   "observed_shift": 7.4,
+   "observed_ci95": [
+    -0.5,
+    16.6
+   ],
+   "predicted_inside_ci": true
+  }
+ ],
+ "test2_leave_one_study_out": [
+  {
+   "category": "confirmation vs non-confirmation criteria",
+   "study": "Audencel_DC",
+   "observed_ratio": 2.05,
+   "predicted_range": [
+    1.0,
+    1.37
+   ],
+   "inside": false,
+   "abs_log_error_framework": 0.559,
+   "abs_log_error_assume_equal": 0.717
+  },
+  {
+   "category": "confirmation vs non-confirmation criteria",
+   "study": "ICB_iRANO",
+   "observed_ratio": 1.37,
+   "predicted_range": [
+    1.0,
+    2.05
+   ],
+   "inside": true,
+   "abs_log_error_framework": 0.044,
+   "abs_log_error_assume_equal": 0.315
+  },
+  {
+   "category": "confirmation vs non-confirmation criteria",
+   "study": "Volumetric_RANO2_ndGBM",
+   "observed_ratio": 1.32,
+   "predicted_range": [
+    1.0,
+    2.05
+   ],
+   "inside": true,
+   "abs_log_error_framework": 0.077,
+   "abs_log_error_assume_equal": 0.281
+  },
+  {
+   "category": "other criteria (Macdonald/RECIST vs RANO)",
+   "study": "Audencel_DC",
+   "observed_ratio": 0.95,
+   "predicted_range": [
+    1.0,
+    2.0
+   ],
+   "inside": false,
+   "abs_log_error_framework": 0.396,
+   "abs_log_error_assume_equal": 0.049
+  },
+  {
+   "category": "other criteria (Macdonald/RECIST vs RANO)",
+   "study": "Gallego2012",
+   "observed_ratio": 1.08,
+   "predicted_range": [
+    0.95,
+    2.0
+   ],
+   "inside": true,
+   "abs_log_error_framework": 0.24,
+   "abs_log_error_assume_equal": 0.082
+  },
+  {
+   "category": "other criteria (Macdonald/RECIST vs RANO)",
+   "study": "JG002_BNCT",
+   "observed_ratio": 2.0,
+   "predicted_range": [
+    0.95,
+    1.08
+   ],
+   "inside": false,
+   "abs_log_error_framework": 0.677,
+   "abs_log_error_assume_equal": 0.693
+  },
+  {
+   "category": "reader (local/investigator vs central)",
+   "study": "AVAglio",
+   "observed_ratio": 1.35,
+   "predicted_range": [
+    1.0,
+    1.4
+   ],
+   "inside": true,
+   "abs_log_error_framework": 0.131,
+   "abs_log_error_assume_equal": 0.299
+  },
+  {
+   "category": "reader (local/investigator vs central)",
+   "study": "CABARET",
+   "observed_ratio": 1.08,
+   "predicted_range": [
+    1.0,
+    1.4
+   ],
+   "inside": true,
+   "abs_log_error_framework": 0.089,
+   "abs_log_error_assume_equal": 0.08
+  },
+  {
+   "category": "reader (local/investigator vs central)",
+   "study": "CheckMate 548",
+   "observed_ratio": 1.4,
+   "predicted_range": [
+    1.0,
+    1.35
+   ],
+   "inside": false,
+   "abs_log_error_framework": 0.188,
+   "abs_log_error_assume_equal": 0.337
+  }
+ ],
+ "test2_summary": {
+  "n": 9,
+  "coverage": 0.5555555555555556,
+  "mean_abs_log_error_framework": 0.2667777777777778,
+  "mean_abs_log_error_assume_equal": 0.317
+ },
+ "application_summary": {
+  "comparisons": 60,
+  "by_class": {
+   "Partially comparable": 59,
+   "Not directly comparable": 1
+  },
+  "decision_sensitive": 35,
+  "raw_GO": 39,
+  "sensitive_among_raw_GO": 15,
+  "sensitive_among_raw_NOGO": 20,
+  "mean_unreported_dimensions": 4.533333333333333,
+  "by_class_best_case": {
+   "Partially comparable": 40,
+   "Comparable": 13,
+   "Not directly comparable": 7
+  }
+ },
+ "reversals_by_benchmark": {
+  "Ballman2007_NCCTG": {
+   "comparisons": 30,
+   "sensitive": 15,
+   "raw_GO": 22,
+   "sensitive_GO": 7,
+   "sensitive_NOGO": 8
+  },
+  "Lamborn2008_NABTC": {
+   "comparisons": 30,
+   "sensitive": 20,
+   "raw_GO": 17,
+   "sensitive_GO": 8,
+   "sensitive_NOGO": 12
+  }
+ },
+ "worked_example": {
+  "trial": "Anlotinib",
+  "benchmark": "Lamborn2008_NABTC",
+  "reported_pfs6": 40.1,
+  "benchmark_pfs6": 15.0,
+  "slope_pts_per_week": 1.79,
+  "gap_trial_wk": 2.0,
+  "gap_benchmark_wk": 2.0,
+  "components_median_p5_p95": {
+   "schedule": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "missed assessments": [
+    -0.38,
+    -2.07,
+    1.33
+   ],
+   "criteria": [
+    -11.5,
+    -22.24,
+    0.48
+   ],
+   "confirmation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "date_definition": [
+    0.0,
+    -7.52,
+    8.1
+   ],
+   "reader": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "total_median_p5_p95": [
+   -11.67,
+   -24.07,
+   1.63
+  ],
+  "unreported": [
+   "date_definition",
+   "missed assessments"
+  ],
+  "coded_trial": {
+   "interval_wk": "6.0",
+   "criteria": "RANO",
+   "confirmation": "no",
+   "date_definition": "unclear",
+   "reader": "investigator"
+  },
+  "coded_benchmark": {
+   "interval_wk": "8.0",
+   "criteria": "Macdonald",
+   "confirmation": "no",
+   "date_definition": "unclear",
+   "reader": "investigator"
+  }
+ }
+}

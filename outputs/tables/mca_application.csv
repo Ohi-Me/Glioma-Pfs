@@ -1,0 +1,61 @@
+trial,benchmark,pfs6,benchmark_pfs6,raw_margin,raw_decision,shift_90,unreported,n_unreported,comparability,decision_sensitive,shift_90_best_case,comparability_best_case
+ANG1005_A1,Lamborn2008_NABTC,20.51,15.0,5.5,GO,"[-27.1, 0.5]",MRI interval; date_definition; missed assessments,3,Partially comparable,False,"[-27.6, -0.4]",Partially comparable
+ANG1005_A1,Ballman2007_NCCTG,20.51,9.0,11.5,GO,"[-36.3, 3.6]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,False,"[-34.0, 5.3]",Partially comparable
+ANG1005_A3,Lamborn2008_NABTC,35.88,15.0,20.9,GO,"[-26.1, -0.2]",MRI interval; date_definition; missed assessments,3,Partially comparable,False,"[-26.1, -0.7]",Partially comparable
+ANG1005_A3,Ballman2007_NCCTG,35.88,9.0,26.9,GO,"[-33.0, 5.1]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,False,"[-31.3, 6.6]",Partially comparable
+Sagopilone,Lamborn2008_NABTC,7.870000000000001,15.0,-7.1,NO-GO,"[-9.1, 3.3]",date_definition; missed assessments; reader,3,Partially comparable,True,"[0.0, 0.0]",Comparable
+Sagopilone,Ballman2007_NCCTG,7.870000000000001,9.0,-1.1,NO-GO,"[-24.3, 1.3]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[-22.2, 1.3]",Partially comparable
+Cediranib,Lamborn2008_NABTC,18.54,15.0,3.5,GO,"[-27.8, 10.0]",confirmation; date_definition; missed assessments; reader,4,Partially comparable,True,"[-23.1, 0.5]",Partially comparable
+Cediranib,Ballman2007_NCCTG,18.54,9.0,9.5,GO,"[-37.1, 5.6]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,False,"[-28.6, -6.4]",Not directly comparable
+CediGefit,Lamborn2008_NABTC,15.89,15.0,0.9,GO,"[-27.0, 9.3]",confirmation; date_definition; missed assessments; reader,4,Partially comparable,True,"[-22.6, 0.4]",Partially comparable
+CediGefit,Ballman2007_NCCTG,15.89,9.0,6.9,GO,"[-42.3, -0.2]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,False,"[-32.5, -11.2]",Not directly comparable
+STELLAR_lom1,Lamborn2008_NABTC,28.249999999999996,15.0,13.2,GO,"[-24.0, 14.0]",date_definition; missed assessments; reader,3,Partially comparable,True,"[-20.1, 14.9]",Partially comparable
+STELLAR_lom1,Ballman2007_NCCTG,28.249999999999996,9.0,19.2,GO,"[-23.8, 17.3]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,False,"[-23.1, 16.6]",Partially comparable
+STELLAR_sun1,Lamborn2008_NABTC,7.470000000000001,15.0,-7.5,NO-GO,"[-18.7, 5.4]",date_definition; missed assessments; reader,3,Partially comparable,True,"[-15.1, 5.9]",Partially comparable
+STELLAR_sun1,Ballman2007_NCCTG,7.470000000000001,9.0,-1.5,NO-GO,"[-18.8, 6.5]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[-17.7, 6.3]",Partially comparable
+STELLAR_lom2,Lamborn2008_NABTC,16.56,15.0,1.6,GO,"[-23.3, 10.2]",date_definition; missed assessments; reader,3,Partially comparable,True,"[-18.6, 11.3]",Partially comparable
+STELLAR_lom2,Ballman2007_NCCTG,16.56,9.0,7.6,GO,"[-27.4, 8.0]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[-25.6, 7.9]",Partially comparable
+STELLAR_sun2,Lamborn2008_NABTC,12.989999999999998,15.0,-2.0,NO-GO,"[-21.9, 8.5]",date_definition; missed assessments; reader,3,Partially comparable,True,"[-17.4, 9.3]",Partially comparable
+STELLAR_sun2,Ballman2007_NCCTG,12.989999999999998,9.0,4.0,GO,"[-22.1, 10.3]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[-21.1, 10.0]",Partially comparable
+Axi_Avel_1,Lamborn2008_NABTC,22.338000000000008,15.0,7.3,GO,"[-18.4, 15.3]",date_definition; missed assessments,2,Partially comparable,True,"[-16.5, 14.8]",Partially comparable
+Axi_Avel_1,Ballman2007_NCCTG,22.338000000000008,9.0,13.3,GO,"[-26.7, 9.6]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,False,"[-25.1, 9.5]",Partially comparable
+Axi_Avel_2,Lamborn2008_NABTC,14.919142857142855,15.0,-0.1,NO-GO,"[-16.8, 11.3]",date_definition; missed assessments,2,Partially comparable,True,"[-15.2, 11.1]",Partially comparable
+Axi_Avel_2,Ballman2007_NCCTG,14.919142857142855,9.0,5.9,GO,"[-22.0, 8.0]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[-21.3, 8.0]",Partially comparable
+Pembro_Bev,Lamborn2008_NABTC,26.05,15.0,11.1,GO,"[-24.6, 16.0]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[0.0, 0.0]",Comparable
+Pembro_Bev,Ballman2007_NCCTG,26.05,9.0,17.1,GO,"[-34.6, 11.4]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,False,"[-8.2, -8.2]",Not directly comparable
+Pembro,Lamborn2008_NABTC,6.510000000000001,15.0,-8.5,NO-GO,"[-18.2, 5.5]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[0.0, 0.0]",Comparable
+Pembro,Ballman2007_NCCTG,6.510000000000001,9.0,-2.5,NO-GO,"[-22.8, 4.8]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[-1.3, -1.3]",Comparable
+GLOBE_VB111,Lamborn2008_NABTC,22.466,15.0,7.5,GO,"[-32.1, -2.1]",date_definition; missed assessments; reader,3,Partially comparable,False,"[-27.9, -0.5]",Partially comparable
+GLOBE_VB111,Ballman2007_NCCTG,22.466,9.0,13.5,GO,"[-43.8, -3.6]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,False,"[-42.3, -6.1]",Not directly comparable
+GLOBE_Bev,Lamborn2008_NABTC,30.880000000000003,15.0,15.9,GO,"[-31.3, -2.2]",date_definition; missed assessments; reader,3,Partially comparable,False,"[-27.1, -0.8]",Partially comparable
+GLOBE_Bev,Ballman2007_NCCTG,30.880000000000003,9.0,21.9,GO,"[-46.4, -8.1]",confirmation; criteria; date_definition; missed assessments; reader,5,Not directly comparable,False,"[-45.8, -10.8]",Not directly comparable
+BNCT,Lamborn2008_NABTC,5.11,15.0,-9.9,NO-GO,"[-25.3, -1.0]",MRI interval; date_definition; missed assessments; reader,4,Partially comparable,True,"[-20.0, -0.3]",Partially comparable
+BNCT,Ballman2007_NCCTG,5.11,9.0,-3.9,NO-GO,"[-31.1, 1.2]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,True,"[-29.3, 0.0]",Partially comparable
+Bev_Japan,Lamborn2008_NABTC,32.85342857142858,15.0,17.9,GO,"[-14.0, 6.9]",MRI interval; date_definition; missed assessments,3,Partially comparable,False,"[-11.7, -0.6]",Partially comparable
+Bev_Japan,Ballman2007_NCCTG,32.85342857142858,9.0,23.9,GO,"[-30.0, 12.4]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,False,"[-24.1, 17.0]",Partially comparable
+Bev_Fote,Lamborn2008_NABTC,41.66257142857143,15.0,26.7,GO,"[-21.9, 9.1]",MRI interval; date_definition; missed assessments,3,Partially comparable,False,"[-21.8, 0.6]",Partially comparable
+Bev_Fote,Ballman2007_NCCTG,41.66257142857143,9.0,32.7,GO,"[-37.5, 3.7]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,False,"[-27.8, 8.4]",Partially comparable
+Imatinib_HU,Lamborn2008_NABTC,10.100000000000001,15.0,-4.9,NO-GO,"[-9.0, 9.8]",MRI interval; confirmation; date_definition; missed assessments,4,Partially comparable,True,"[-8.9, -0.4]",Partially comparable
+Imatinib_HU,Ballman2007_NCCTG,10.100000000000001,9.0,1.1,GO,"[-21.1, 7.2]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,True,"[-7.5, 8.3]",Partially comparable
+Erlo_Siro,Lamborn2008_NABTC,3.37,15.0,-11.6,NO-GO,"[-13.1, 4.4]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[1.3, 1.3]",Comparable
+Erlo_Siro,Ballman2007_NCCTG,3.37,9.0,-5.6,NO-GO,"[-15.6, 3.3]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[0.0, 0.0]",Comparable
+Metro_Etop,Lamborn2008_NABTC,7.720000000000001,15.0,-7.3,NO-GO,"[-19.6, 6.6]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,True,"[0.0, 0.0]",Comparable
+Metro_Etop,Ballman2007_NCCTG,7.720000000000001,9.0,-1.3,NO-GO,"[-21.7, 7.3]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,True,"[0.0, 0.0]",Comparable
+Metro_Temo,Lamborn2008_NABTC,10.18,15.0,-4.8,NO-GO,"[-21.0, 8.2]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,True,"[0.0, 0.0]",Comparable
+Metro_Temo,Ballman2007_NCCTG,10.18,9.0,1.2,GO,"[-22.8, 9.4]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,True,"[0.0, 0.0]",Comparable
+Bosutinib,Lamborn2008_NABTC,0.79,15.0,-14.2,NO-GO,"[-7.7, 0.8]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,False,"[0.0, 0.0]",Comparable
+Bosutinib,Ballman2007_NCCTG,0.79,9.0,-8.2,NO-GO,"[-9.7, 0.8]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,True,"[0.0, 0.0]",Comparable
+Cabo_prior100,Lamborn2008_NABTC,3.06,15.0,-11.9,NO-GO,"[-20.6, 1.0]",MRI interval; date_definition; missed assessments,3,Partially comparable,True,"[-20.4, -1.3]",Partially comparable
+Cabo_prior100,Ballman2007_NCCTG,3.06,9.0,-5.9,NO-GO,"[-30.2, -1.2]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,True,"[-26.4, 0.0]",Partially comparable
+Cabo_naive100,Lamborn2008_NABTC,26.354285714285712,15.0,11.4,GO,"[-30.9, -0.0]",MRI interval; date_definition; missed assessments,3,Partially comparable,False,"[-30.8, -4.0]",Partially comparable
+Cabo_naive100,Ballman2007_NCCTG,26.354285714285712,9.0,17.4,GO,"[-41.8, -0.7]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,False,"[-35.5, 0.0]",Partially comparable
+Cabo_naive140,Lamborn2008_NABTC,22.32,15.0,7.3,GO,"[-30.9, 2.1]",MRI interval; date_definition; missed assessments,3,Partially comparable,False,"[-31.3, -4.1]",Partially comparable
+Cabo_naive140,Ballman2007_NCCTG,22.32,9.0,13.3,GO,"[-44.8, -1.5]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,False,"[-37.6, 0.0]",Partially comparable
+Toci_Atezo,Lamborn2008_NABTC,20.384857142857143,15.0,5.4,GO,"[-20.0, 16.1]",MRI interval; date_definition; missed assessments; reader,4,Partially comparable,True,"[-16.4, 13.9]",Partially comparable
+Toci_Atezo,Ballman2007_NCCTG,20.384857142857143,9.0,11.4,GO,"[-26.6, 11.4]",MRI interval; confirmation; criteria; date_definition; missed assessments; reader,6,Partially comparable,True,"[-19.3, 14.7]",Partially comparable
+TRC102,Lamborn2008_NABTC,11.09,15.0,-3.9,NO-GO,"[-21.2, 9.1]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[0.0, 0.0]",Comparable
+TRC102,Ballman2007_NCCTG,11.09,9.0,2.1,GO,"[-31.2, 3.1]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,True,"[-6.8, -6.8]",Not directly comparable
+Anlotinib,Lamborn2008_NABTC,40.050000000000004,15.0,25.1,GO,"[-23.9, 2.2]",date_definition; missed assessments,2,Partially comparable,False,"[-22.1, 0.3]",Partially comparable
+Anlotinib,Ballman2007_NCCTG,40.050000000000004,9.0,31.1,GO,"[-41.4, -2.6]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,False,"[-40.0, -3.1]",Partially comparable
+ON01,Lamborn2008_NABTC,23.330000000000002,15.0,8.3,GO,"[-27.7, 11.7]",confirmation; date_definition; missed assessments,3,Partially comparable,True,"[-28.3, -1.1]",Partially comparable
+ON01,Ballman2007_NCCTG,23.330000000000002,9.0,14.3,GO,"[-39.1, 6.1]",confirmation; criteria; date_definition; missed assessments; reader,5,Partially comparable,False,"[-31.0, -5.4]",Not directly comparable

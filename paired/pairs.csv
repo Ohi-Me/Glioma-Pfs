@@ -1,0 +1,27 @@
+study,source,setting,class,ref_label,alt_label,measure,ref_value,alt_value,unit,n,verification,notes
+Gallego2012,PMC3337315,rGBM bevacizumab+irinotecan single-centre,criteria,RANO,Macdonald,median,11.7,12.7,weeks,68,verbatim,n=68 progressors only; MRI at least q4wk
+Gallego2012,PMC3337315,rGBM bevacizumab+irinotecan single-centre,criteria,RANO,Macdonald,PFS6,23.5,29.4,percent,68,verbatim,RANO=RECIST+F 23.5; Macdonald=RECIST 29.4
+JG002_BNCT,PMC10122211 (review); RANO values also in PMC8209606,rGBM BNCT phase II central review,criteria,RANO,RECIST,median,0.9,1.8,months,,secondary,central review; n not in snippet
+JG002_BNCT,PMC10122211 (review); RANO values also in PMC8209606,rGBM BNCT phase II central review,criteria,RANO,RECIST,PFS6,5.3,7.9,percent,,secondary,
+Audencel_DC,PMC8946797,ndGBM dendritic-cell vaccine trial post hoc,confirmation,RANO,mRANO,median,4.2,8.6,months,76,verbatim,Vol-mRANO 8.6; iRANO (vaccine arm) 6.2
+Audencel_DC,PMC8946797,ndGBM dendritic-cell vaccine trial post hoc,criteria,RANO,Macdonald,median,4.2,4.0,months,76,verbatim,
+Audencel_DC,PMC8946797,ndGBM dendritic-cell vaccine trial post hoc,volumetric,RANO,Vol-RANO,median,4.2,5.4,months,76,verbatim,
+ICB_iRANO,PMC8268004,GBM immune checkpoint blockade retrospective,confirmation,RANO,iRANO,median,2.7,3.7,months,,verbatim,mixed nd/recurrent cohort
+BNCT_mRANO,PMC12719081,recurrent HGG BNCT central imaging,confirmation,RANO,mRANO,median,1.87,NR,months,,verbatim,mRANO median not reached (range 1.91-5.75); sign only
+ERP_consensus,PMC6132963,ndGBM progression-date definition,date_definition,earliest radiological progression,RANO progression date,median,8.8,11.8,months,,verbatim,consensus date 9.5; PFS12 29/40/47%
+ERP_consensus,PMC6132963,ndGBM progression-date definition,date_definition,earliest radiological progression,RANO progression date,PFS12,29,47,percent,,verbatim,
+AVAglio_bev,Chinot 2014 abstract (investigator); PMC3682734 (IRF),ndGBM phase III bevacizumab arm,reader,central IRF,investigator,median,8.4,10.6,months,458,secondary,investigator medians and HR 0.64 in primary report abstract; IRF medians 8.4/4.3 and HR 0.61 from secondary publications
+AVAglio_pbo,Chinot 2014 abstract (investigator); PMC3682734 (IRF),ndGBM phase III placebo arm,reader,central IRF,investigator,median,4.3,6.2,months,463,secondary,IRF median from secondary publications
+CheckMate548_nivo,PMC9629431,ndGBM MGMT-methylated phase III nivolumab arm,reader,BICR,investigator,median,10.6,14.1,months,358,verbatim,HR inv 1.0 vs BICR 1.1
+CheckMate548_pbo,PMC9629431,ndGBM MGMT-methylated phase III placebo arm,reader,BICR,investigator,median,10.3,15.2,months,358,verbatim,
+CABARET,Austin repository abstract (Field et al.),rGBM bevacizumab+carboplatin phase II,reader,central,site,median,3.6,3.9,months,89,abstract,central shorter PFS in 45% of patients; HR 1.5
+ACRIN6677,NCT00433381 registry,rGBM bevacizumab+TMZ/irinotecan phase II,reader,central,local,PFS6,46.6,39.8,percent,103,registry-derived,48/103 vs 41/103 progression-free at 6 mo; kappa 0.39; direction resolved from sens 0.60/spec 0.78
+RTOG0837,PMC10660192,ndGBM cediranib vs placebo phase II,reader,central,local,PFS6,39.0,60.6,percent,137,derived,local 83/137 progression-free at 6 mo (60.6%); central 46.6% (cediranib) and 24.5% (placebo) of about 88-90 and 47-49 evaluable gives about 53/137 (39%); 49 of the 83 confirmed centrally and about 4 locally progressed patients were progression-free centrally
+Dabrafenib_pHGG,PMC12741824,paediatric BRAF V600 HGG phase 1/2a single-arm,reader,independent review,investigator,median,9.3,4.2,months,35,verbatim,opposite direction: independent review longer; ORR inv 29% vs IRC 46%
+DabTram_pLGG_dt,NCT02684058 registry,paediatric BRAF V600 LGG phase II randomised dabrafenib+trametinib arm,reader,central independent,investigator,median,24.9,46.0,months,73,registry,4.2-year analysis; RANO
+DabTram_pLGG_chemo,NCT02684058 registry,paediatric BRAF V600 LGG phase II randomised carboplatin+vincristine arm,reader,central independent,investigator,median,7.2,30.8,months,37,registry,4.2-year analysis; treatment median ratio central 3.46 vs investigator 1.49
+DabTram_pHGG,NCT02684058 registry,paediatric BRAF V600 HGG single-arm cohort,reader,central independent,investigator,median,9.0,24.0,months,41,registry,
+INDIGO_pbo,NCT04164901 registry + PMC11628568,IDH-mutant grade 2 glioma phase III placebo arm,reader,BIRC,investigator,median,11.1,14.1,months,163,registry,BIRC medians and HR 0.39 in primary report; investigator placebo median from registry; investigator HR 0.35 from secondary drug profile; HR_PAIR 0.35 0.39
+Volumetric_RANO2_ndGBM,PMC12986764,ndGBM volumetric response study 2026,confirmation,RANO,mRANO,median,7.9,11.3,months,,verbatim,RANO 2.0 median 9.7
+Volumetric_RANO2_ndGBM,PMC12986764,ndGBM volumetric response study 2026,confirmation,RANO,RANO 2.0,median,7.9,9.7,months,,verbatim,RANO 2.0 requires confirmation within 12 wk of RT
+A071401_meningioma,PMC12920099,meningioma abemaciclib phase II central review,volumetric,Macdonald (2D),volumetric,PFS6,57,57,percent,21,verbatim,12/21 under both
