@@ -1,0 +1,836 @@
+{
+ "controls": {
+  "arms": [
+   {
+    "source": "literature",
+    "id": "20124186",
+    "n": 92.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 7.432544468767007,
+    "type": "lomustine without bevacizumab",
+    "gbm": true,
+    "derived": true,
+    "year": 2010.0
+   },
+   {
+    "source": "literature",
+    "id": "25338498",
+    "n": 26.0,
+    "pfs6_rep": 3.8,
+    "pfs6_any": 3.8,
+    "type": "other",
+    "gbm": true,
+    "derived": false,
+    "year": 2014.0
+   },
+   {
+    "source": "literature",
+    "id": "26902851",
+    "n": 40.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 12.5,
+    "type": "lomustine without bevacizumab",
+    "gbm": true,
+    "derived": true,
+    "year": 2016.0
+   },
+   {
+    "source": "literature",
+    "id": "27232884",
+    "n": 19.0,
+    "pfs6_rep": 15.8,
+    "pfs6_any": 15.8,
+    "type": "other",
+    "gbm": true,
+    "derived": false,
+    "year": 2016.0
+   },
+   {
+    "source": "literature",
+    "id": "27406589",
+    "n": 36.0,
+    "pfs6_rep": 23.6,
+    "pfs6_any": 23.6,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": false,
+    "year": 2016.0
+   },
+   {
+    "source": "literature",
+    "id": "27918718",
+    "n": 65.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 23.833033273665848,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": true,
+    "year": 2017.0
+   },
+   {
+    "source": "literature",
+    "id": "28988341",
+    "n": 50.0,
+    "pfs6_rep": 26.0,
+    "pfs6_any": 26.0,
+    "type": "other",
+    "gbm": true,
+    "derived": false,
+    "year": 2018.0
+   },
+   {
+    "source": "literature",
+    "id": "30157683",
+    "n": 4.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 46.29373561436453,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": true,
+    "year": 2018.0
+   },
+   {
+    "source": "literature",
+    "id": "30266892",
+    "n": 62.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 9.921256574801248,
+    "type": "lomustine without bevacizumab",
+    "gbm": true,
+    "derived": true,
+    "year": 2019.0
+   },
+   {
+    "source": "literature",
+    "id": "31290996",
+    "n": 38.0,
+    "pfs6_rep": 18.4,
+    "pfs6_any": 18.4,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": false,
+    "year": 2019.0
+   },
+   {
+    "source": "literature",
+    "id": "31747009",
+    "n": 86.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 11.204151201723198,
+    "type": "lomustine without bevacizumab",
+    "gbm": true,
+    "derived": true,
+    "year": 2020.0
+   },
+   {
+    "source": "literature",
+    "id": "31844890",
+    "n": 128.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 32.496998493544766,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": true,
+    "year": 2020.0
+   },
+   {
+    "source": "literature",
+    "id": "32154928",
+    "n": 58.0,
+    "pfs6_rep": 41.1,
+    "pfs6_any": 41.1,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": false,
+    "year": 2020.0
+   },
+   {
+    "source": "literature",
+    "id": "32166308",
+    "n": 41.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 34.42523627985673,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": true,
+    "year": 2020.0
+   },
+   {
+    "source": "literature",
+    "id": "32437507",
+    "n": 185.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 30.47534135511189,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": true,
+    "year": 2020.0
+   },
+   {
+    "source": "literature",
+    "id": "37000452",
+    "n": 45.0,
+    "pfs6_rep": 24.0,
+    "pfs6_any": 24.0,
+    "type": "lomustine without bevacizumab",
+    "gbm": true,
+    "derived": false,
+    "year": 2023.0
+   },
+   {
+    "source": "literature",
+    "id": "40110057",
+    "n": 149.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 6.25,
+    "type": "lomustine without bevacizumab",
+    "gbm": true,
+    "derived": true,
+    "year": 2025.0
+   },
+   {
+    "source": "literature",
+    "id": "41325560",
+    "n": 171.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 56.12310241546865,
+    "type": "lomustine without bevacizumab",
+    "gbm": false,
+    "derived": true,
+    "year": 2026.0
+   },
+   {
+    "source": "literature",
+    "id": "41821581",
+    "n": 41.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 2.2804376651272604,
+    "type": "other",
+    "gbm": false,
+    "derived": true,
+    "year": 2026.0
+   },
+   {
+    "source": "ctgov",
+    "id": "NCT00154375",
+    "n": 120.0,
+    "pfs6_rep": 6.6,
+    "pfs6_any": 6.6,
+    "type": "other",
+    "gbm": false,
+    "derived": false,
+    "year": NaN
+   },
+   {
+    "source": "ctgov",
+    "id": "NCT01310855",
+    "n": 19.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 31.49802624737183,
+    "type": "other",
+    "gbm": true,
+    "derived": true,
+    "year": NaN
+   },
+   {
+    "source": "ctgov",
+    "id": "NCT01730950",
+    "n": 79.0,
+    "pfs6_rep": 29.1,
+    "pfs6_any": 29.1,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": false,
+    "year": NaN
+   },
+   {
+    "source": "ctgov",
+    "id": "NCT01814813",
+    "n": 31.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 45.62588753792482,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": true,
+    "year": NaN
+   },
+   {
+    "source": "ctgov",
+    "id": "NCT02684058",
+    "n": 37.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 57.006138698867126,
+    "type": "other",
+    "gbm": false,
+    "derived": true,
+    "year": NaN
+   },
+   {
+    "source": "ctgov",
+    "id": "NCT03149003",
+    "n": 108.0,
+    "pfs6_rep": 35.4,
+    "pfs6_any": 35.4,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": false,
+    "year": NaN
+   },
+   {
+    "source": "ctgov",
+    "id": "NCT03345095",
+    "n": 307.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 50.62785523664185,
+    "type": "other",
+    "gbm": true,
+    "derived": true,
+    "year": NaN
+   },
+   {
+    "source": "ctgov",
+    "id": "NCT04406272",
+    "n": 4.0,
+    "pfs6_rep": 25.0,
+    "pfs6_any": 25.0,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": false,
+    "year": NaN
+   },
+   {
+    "source": "ctgov",
+    "id": "NCT04406272",
+    "n": 5.0,
+    "pfs6_rep": 0.0,
+    "pfs6_any": 0.0,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": false,
+    "year": NaN
+   },
+   {
+    "source": "ctgov",
+    "id": "NCT05718466",
+    "n": 17.0,
+    "pfs6_rep": NaN,
+    "pfs6_any": 9.921256574801248,
+    "type": "bevacizumab-containing",
+    "gbm": true,
+    "derived": true,
+    "year": NaN
+   }
+  ],
+  "population": {
+   "glioblastoma only": {
+    "k": 25,
+    "patients": 1694,
+    "pooled": 23.0,
+    "ci95": [
+     17.6,
+     29.6
+    ],
+    "pi95": [
+     6.2,
+     57.4
+    ],
+    "tau": 0.708,
+    "I2": 0.85
+   },
+   "mixed high-grade glioma": {
+    "k": 4,
+    "patients": 369,
+    "pooled": 21.9,
+    "ci95": [
+     1.2,
+     86.9
+    ],
+    "pi95": [
+     0.0,
+     99.9
+    ],
+    "tau": 1.522,
+    "I2": 0.95
+   }
+  },
+  "type_by_population": {
+   "bevacizumab-containing | GBM only": {
+    "k": 14,
+    "patients": 799,
+    "pooled": 31.4,
+    "ci95": [
+     27.1,
+     36.0
+    ],
+    "pi95": [
+     23.6,
+     40.3
+    ],
+    "tau": 0.15,
+    "I2": 0.2
+   },
+   "lomustine without bevacizumab | mixed HGG": {
+    "k": 1,
+    "patients": 171,
+    "values": [
+     56.1
+    ]
+   },
+   "lomustine without bevacizumab | GBM only": {
+    "k": 6,
+    "patients": 474,
+    "pooled": 10.9,
+    "ci95": [
+     6.4,
+     18.1
+    ],
+    "pi95": [
+     2.9,
+     33.1
+    ],
+    "tau": 0.448,
+    "I2": 0.58
+   },
+   "other | mixed HGG": {
+    "k": 3,
+    "patients": 198,
+    "pooled": 12.7,
+    "ci95": [
+     0.1,
+     96.3
+    ],
+    "pi95": [
+     0.0,
+     100.0
+    ],
+    "tau": 2.043,
+    "I2": 0.95
+   },
+   "other | GBM only": {
+    "k": 5,
+    "patients": 421,
+    "pooled": 25.7,
+    "ci95": [
+     8.3,
+     56.8
+    ],
+    "pi95": [
+     1.5,
+     88.9
+    ],
+    "tau": 0.863,
+    "I2": 0.85
+   }
+  },
+  "by_type": {
+   "bevacizumab-containing": {
+    "k": 14,
+    "patients": 799,
+    "pooled": 31.4,
+    "ci95": [
+     27.1,
+     36.0
+    ],
+    "pi95": [
+     23.6,
+     40.3
+    ],
+    "tau": 0.15,
+    "I2": 0.2
+   },
+   "lomustine without bevacizumab": {
+    "k": 7,
+    "patients": 645,
+    "pooled": 14.8,
+    "ci95": [
+     6.3,
+     31.2
+    ],
+    "pi95": [
+     0.4,
+     88.8
+    ],
+    "tau": 1.431,
+    "I2": 0.95
+   },
+   "other": {
+    "k": 8,
+    "patients": 619,
+    "pooled": 20.2,
+    "ci95": [
+     7.1,
+     45.4
+    ],
+    "pi95": [
+     1.1,
+     84.6
+    ],
+    "tau": 1.155,
+    "I2": 0.91
+   }
+  },
+  "all": {
+   "k": 29,
+   "patients": 2063,
+   "pooled": 23.3,
+   "ci95": [
+    17.2,
+    30.6
+   ],
+   "pi95": [
+    5.2,
+    62.5
+   ],
+   "tau": 0.81,
+   "I2": 0.88
+  },
+  "counts": {
+   "arms": 29,
+   "gbm_only": 25,
+   "mixed": 4,
+   "registry": 10,
+   "derived": 17
+  },
+  "meta_regression": {
+   "reference": "other control, mixed high-grade glioma, literature, reported value",
+   "tau2_total": 0.656,
+   "tau2_residual": 0.7,
+   "share_explained": -0.07,
+   "terms": {
+    "bevacizumab-containing": {
+     "odds_ratio": 1.91,
+     "ci95": [
+      0.73,
+      5.0
+     ],
+     "p": 0.188
+    },
+    "lomustine without bevacizumab": {
+     "odds_ratio": 0.79,
+     "ci95": [
+      0.25,
+      2.46
+     ],
+     "p": 0.684
+    },
+    "glioblastoma only": {
+     "odds_ratio": 0.68,
+     "ci95": [
+      0.22,
+      2.13
+     ],
+     "p": 0.507
+    },
+    "registry source": {
+     "odds_ratio": 1.5,
+     "ci95": [
+      0.63,
+      3.56
+     ],
+     "p": 0.357
+    },
+    "derived from median": {
+     "odds_ratio": 1.39,
+     "ci95": [
+      0.65,
+      2.98
+     ],
+     "p": 0.394
+    }
+   }
+  },
+  "era_literature": {
+   "k": 19,
+   "odds_ratio_per_decade": 2.17,
+   "ci95": [
+    0.83,
+    5.7
+   ],
+   "p": 0.115
+  }
+ },
+ "observed_thresholds": {
+  "15": {
+   "go_drugs": 54,
+   "tested_recurrent": 12,
+   "success_recurrent": 0,
+   "tested_any": 22,
+   "success_any": 1,
+   "pair_ratio": {
+    "pairs": 22,
+    "drugs": 9,
+    "ratio": 0.46,
+    "ci95": [
+     0.3,
+     0.74
+    ]
+   }
+  },
+  "20": {
+   "go_drugs": 44,
+   "tested_recurrent": 12,
+   "success_recurrent": 0,
+   "tested_any": 20,
+   "success_any": 0,
+   "pair_ratio": {
+    "pairs": 19,
+    "drugs": 9,
+    "ratio": 0.41,
+    "ci95": [
+     0.3,
+     0.67
+    ]
+   }
+  },
+  "25": {
+   "go_drugs": 33,
+   "tested_recurrent": 10,
+   "success_recurrent": 0,
+   "tested_any": 16,
+   "success_any": 0,
+   "pair_ratio": {
+    "pairs": 14,
+    "drugs": 7,
+    "ratio": 0.32,
+    "ci95": [
+     0.23,
+     0.48
+    ]
+   }
+  },
+  "30": {
+   "go_drugs": 22,
+   "tested_recurrent": 5,
+   "success_recurrent": 0,
+   "tested_any": 7,
+   "success_any": 0,
+   "pair_ratio": {
+    "pairs": 10,
+    "drugs": 4,
+    "ratio": 0.35,
+    "ci95": [
+     0.23,
+     0.57
+    ]
+   }
+  }
+ },
+ "simulated_thresholds": [
+  {
+   "control_pfs6": 0.15,
+   "bar": 0.15,
+   "assessment": "matched",
+   "p_go": 0.195,
+   "false_go_share": 0.695,
+   "rand_success": 0.262,
+   "active_drugs_stopped": 0.464
+  },
+  {
+   "control_pfs6": 0.15,
+   "bar": 0.2,
+   "assessment": "matched",
+   "p_go": 0.088,
+   "false_go_share": 0.561,
+   "rand_success": 0.365,
+   "active_drugs_stopped": 0.659
+  },
+  {
+   "control_pfs6": 0.15,
+   "bar": 0.25,
+   "assessment": "matched",
+   "p_go": 0.039,
+   "false_go_share": 0.429,
+   "rand_success": 0.468,
+   "active_drugs_stopped": 0.803
+  },
+  {
+   "control_pfs6": 0.15,
+   "bar": 0.3,
+   "assessment": "matched",
+   "p_go": 0.017,
+   "false_go_share": 0.316,
+   "rand_success": 0.555,
+   "active_drugs_stopped": 0.894
+  },
+  {
+   "control_pfs6": 0.15,
+   "bar": 0.15,
+   "assessment": "typical",
+   "p_go": 0.453,
+   "false_go_share": 0.811,
+   "rand_success": 0.172,
+   "active_drugs_stopped": 0.209
+  },
+  {
+   "control_pfs6": 0.15,
+   "bar": 0.2,
+   "assessment": "typical",
+   "p_go": 0.299,
+   "false_go_share": 0.746,
+   "rand_success": 0.222,
+   "active_drugs_stopped": 0.339
+  },
+  {
+   "control_pfs6": 0.15,
+   "bar": 0.25,
+   "assessment": "typical",
+   "p_go": 0.194,
+   "false_go_share": 0.668,
+   "rand_success": 0.282,
+   "active_drugs_stopped": 0.466
+  },
+  {
+   "control_pfs6": 0.15,
+   "bar": 0.3,
+   "assessment": "typical",
+   "p_go": 0.126,
+   "false_go_share": 0.584,
+   "rand_success": 0.347,
+   "active_drugs_stopped": 0.582
+  },
+  {
+   "control_pfs6": 0.2,
+   "bar": 0.15,
+   "assessment": "matched",
+   "p_go": 0.406,
+   "false_go_share": 0.8,
+   "rand_success": 0.18,
+   "active_drugs_stopped": 0.231
+  },
+  {
+   "control_pfs6": 0.2,
+   "bar": 0.2,
+   "assessment": "matched",
+   "p_go": 0.234,
+   "false_go_share": 0.717,
+   "rand_success": 0.244,
+   "active_drugs_stopped": 0.395
+  },
+  {
+   "control_pfs6": 0.2,
+   "bar": 0.25,
+   "assessment": "matched",
+   "p_go": 0.128,
+   "false_go_share": 0.613,
+   "rand_success": 0.325,
+   "active_drugs_stopped": 0.56
+  },
+  {
+   "control_pfs6": 0.2,
+   "bar": 0.3,
+   "assessment": "matched",
+   "p_go": 0.067,
+   "false_go_share": 0.502,
+   "rand_success": 0.411,
+   "active_drugs_stopped": 0.705
+  },
+  {
+   "control_pfs6": 0.2,
+   "bar": 0.15,
+   "assessment": "typical",
+   "p_go": 0.658,
+   "false_go_share": 0.858,
+   "rand_success": 0.135,
+   "active_drugs_stopped": 0.088
+  },
+  {
+   "control_pfs6": 0.2,
+   "bar": 0.2,
+   "assessment": "typical",
+   "p_go": 0.5,
+   "false_go_share": 0.823,
+   "rand_success": 0.162,
+   "active_drugs_stopped": 0.165
+  },
+  {
+   "control_pfs6": 0.2,
+   "bar": 0.25,
+   "assessment": "typical",
+   "p_go": 0.367,
+   "false_go_share": 0.777,
+   "rand_success": 0.198,
+   "active_drugs_stopped": 0.26
+  },
+  {
+   "control_pfs6": 0.2,
+   "bar": 0.3,
+   "assessment": "typical",
+   "p_go": 0.264,
+   "false_go_share": 0.72,
+   "rand_success": 0.242,
+   "active_drugs_stopped": 0.364
+  },
+  {
+   "control_pfs6": 0.25,
+   "bar": 0.15,
+   "assessment": "matched",
+   "p_go": 0.54,
+   "false_go_share": 0.832,
+   "rand_success": 0.155,
+   "active_drugs_stopped": 0.153
+  },
+  {
+   "control_pfs6": 0.25,
+   "bar": 0.2,
+   "assessment": "matched",
+   "p_go": 0.36,
+   "false_go_share": 0.771,
+   "rand_success": 0.202,
+   "active_drugs_stopped": 0.276
+  },
+  {
+   "control_pfs6": 0.25,
+   "bar": 0.25,
+   "assessment": "matched",
+   "p_go": 0.227,
+   "false_go_share": 0.692,
+   "rand_success": 0.263,
+   "active_drugs_stopped": 0.417
+  },
+  {
+   "control_pfs6": 0.25,
+   "bar": 0.3,
+   "assessment": "matched",
+   "p_go": 0.136,
+   "false_go_share": 0.6,
+   "rand_success": 0.335,
+   "active_drugs_stopped": 0.557
+  },
+  {
+   "control_pfs6": 0.25,
+   "bar": 0.15,
+   "assessment": "typical",
+   "p_go": 0.777,
+   "false_go_share": 0.875,
+   "rand_success": 0.122,
+   "active_drugs_stopped": 0.049
+  },
+  {
+   "control_pfs6": 0.25,
+   "bar": 0.2,
+   "assessment": "typical",
+   "p_go": 0.65,
+   "false_go_share": 0.853,
+   "rand_success": 0.139,
+   "active_drugs_stopped": 0.095
+  },
+  {
+   "control_pfs6": 0.25,
+   "bar": 0.25,
+   "assessment": "typical",
+   "p_go": 0.529,
+   "false_go_share": 0.824,
+   "rand_success": 0.162,
+   "active_drugs_stopped": 0.157
+  },
+  {
+   "control_pfs6": 0.25,
+   "bar": 0.3,
+   "assessment": "typical",
+   "p_go": 0.421,
+   "false_go_share": 0.788,
+   "rand_success": 0.19,
+   "active_drugs_stopped": 0.23
+  }
+ ]
+}

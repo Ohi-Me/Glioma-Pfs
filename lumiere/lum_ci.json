@@ -1,0 +1,138 @@
+{
+ "L0=0 | 26 wk | KM (event at detecting scan)": {
+  "n": 81,
+  "estimate": 60.0,
+  "ci95": [
+   49.1,
+   70.8
+  ]
+ },
+ "L0=0 | 26 wk | Midpoint KM": {
+  "n": 81,
+  "estimate": 39.2,
+  "ci95": [
+   28.4,
+   50.8
+  ]
+ },
+ "L0=0 | 26 wk | Turnbull NPMLE": {
+  "n": 81,
+  "estimate": 28.8,
+  "ci95": [
+   14.0,
+   47.7
+  ]
+ },
+ "L0=0 | 26 wk | Interval-censored Weibull": {
+  "n": 81,
+  "estimate": 44.1,
+  "ci95": [
+   35.6,
+   52.1
+  ]
+ },
+ "L0=0 | 52 wk | KM (event at detecting scan)": {
+  "n": 81,
+  "estimate": 17.3,
+  "ci95": [
+   9.7,
+   26.3
+  ]
+ },
+ "L0=0 | 52 wk | Midpoint KM": {
+  "n": 81,
+  "estimate": 12.2,
+  "ci95": [
+   5.3,
+   19.8
+  ]
+ },
+ "L0=0 | 52 wk | Turnbull NPMLE": {
+  "n": 81,
+  "estimate": 13.1,
+  "ci95": [
+   4.9,
+   21.0
+  ]
+ },
+ "L0=0 | 52 wk | Interval-censored Weibull": {
+  "n": 81,
+  "estimate": 17.6,
+  "ci95": [
+   7.6,
+   25.7
+  ]
+ },
+ "L0=12 | 26 wk | KM (event at detecting scan)": {
+  "n": 81,
+  "estimate": 60.0,
+  "ci95": [
+   49.1,
+   70.8
+  ]
+ },
+ "L0=12 | 26 wk | Midpoint KM": {
+  "n": 81,
+  "estimate": 41.7,
+  "ci95": [
+   30.4,
+   53.3
+  ]
+ },
+ "L0=12 | 26 wk | Turnbull NPMLE": {
+  "n": 81,
+  "estimate": 29.2,
+  "ci95": [
+   13.9,
+   48.3
+  ]
+ },
+ "L0=12 | 26 wk | Interval-censored Weibull": {
+  "n": 81,
+  "estimate": 51.2,
+  "ci95": [
+   43.2,
+   57.8
+  ]
+ },
+ "L0=12 | 52 wk | KM (event at detecting scan)": {
+  "n": 81,
+  "estimate": 17.3,
+  "ci95": [
+   9.7,
+   26.3
+  ]
+ },
+ "L0=12 | 52 wk | Midpoint KM": {
+  "n": 81,
+  "estimate": 12.1,
+  "ci95": [
+   5.3,
+   19.7
+  ]
+ },
+ "L0=12 | 52 wk | Turnbull NPMLE": {
+  "n": 81,
+  "estimate": 13.1,
+  "ci95": [
+   4.9,
+   21.0
+  ]
+ },
+ "L0=12 | 52 wk | Interval-censored Weibull": {
+  "n": 81,
+  "estimate": 19.1,
+  "ci95": [
+   6.5,
+   28.7
+  ]
+ },
+ "records": {
+  "n": 81,
+  "progression_events": 73,
+  "death_events": 2,
+  "censored": 6,
+  "patients_in_demographics": 91,
+  "survival_missing": 5
+ }
+}

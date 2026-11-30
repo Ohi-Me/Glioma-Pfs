@@ -1,0 +1,667 @@
+{
+ "note": "PROVISIONAL: model-assisted extraction, not yet verified by human reviewers",
+ "counts": {
+  "phase2_docs": 219,
+  "included": 128,
+  "included_fulltext": 42,
+  "rand_docs": 247,
+  "fields_adjudicated_phase2": 495,
+  "fields_adjudicated_rand": 281
+ },
+ "reporting_fulltext": {
+  "items": {
+   "interval_stated": {
+    "n": 42,
+    "k": 36,
+    "pct": 85.7,
+    "ci95": [
+     72.2,
+     93.3
+    ]
+   },
+   "criteria_stated": {
+    "n": 42,
+    "k": 41,
+    "pct": 97.6,
+    "ci95": [
+     87.7,
+     99.6
+    ]
+   },
+   "reader_stated": {
+    "n": 42,
+    "k": 22,
+    "pct": 52.4,
+    "ci95": [
+     37.7,
+     66.6
+    ]
+   },
+   "confirm_stated": {
+    "n": 42,
+    "k": 10,
+    "pct": 23.8,
+    "ci95": [
+     13.5,
+     38.5
+    ]
+   },
+   "date_stated": {
+    "n": 42,
+    "k": 20,
+    "pct": 47.6,
+    "ci95": [
+     33.4,
+     62.3
+    ]
+   },
+   "benchmark_stated": {
+    "n": 42,
+    "k": 30,
+    "pct": 71.4,
+    "ci95": [
+     56.4,
+     82.8
+    ]
+   }
+  },
+  "by_era": {
+   "<=2009": {
+    "interval_stated": 85.7,
+    "criteria_stated": 100.0,
+    "reader_stated": 42.9,
+    "confirm_stated": 28.6,
+    "date_stated": 42.9,
+    "benchmark_stated": 85.7,
+    "n": 7
+   },
+   "2010-2016": {
+    "interval_stated": 93.3,
+    "criteria_stated": 100.0,
+    "reader_stated": 53.3,
+    "confirm_stated": 26.7,
+    "date_stated": 46.7,
+    "benchmark_stated": 93.3,
+    "n": 15
+   },
+   ">=2017": {
+    "interval_stated": 80.0,
+    "criteria_stated": 95.0,
+    "reader_stated": 55.0,
+    "confirm_stated": 20.0,
+    "date_stated": 50.0,
+    "benchmark_stated": 50.0,
+    "n": 20
+   }
+  },
+  "all_six_reported": {
+   "k": 2,
+   "n": 42
+  },
+  "mean_items_reported": 3.79
+ },
+ "pfs6_vs_procedures": {
+  "model_reader_criteria_year": {
+   "n": 128,
+   "coef": {
+    "intercept": {
+     "b": 899.79,
+     "ci95": [
+      -84.33,
+      1883.91
+     ],
+     "p": 0.0756
+    },
+    "central": {
+     "b": -1.29,
+     "ci95": [
+      -8.6,
+      6.02
+     ],
+     "p": 0.7307
+    },
+    "rano_era": {
+     "b": 5.67,
+     "ci95": [
+      -3.36,
+      14.69
+     ],
+     "p": 0.2207
+    },
+    "year": {
+     "b": -0.44,
+     "ci95": [
+      -0.93,
+      0.05
+     ],
+     "p": 0.0823
+    }
+   }
+  },
+  "model_with_interval": {
+   "n": 58,
+   "coef": {
+    "intercept": {
+     "b": 1047.47,
+     "ci95": [
+      -574.21,
+      2669.14
+     ],
+     "p": 0.2111
+    },
+    "long_interval": {
+     "b": -1.38,
+     "ci95": [
+      -12.16,
+      9.4
+     ],
+     "p": 0.8028
+    },
+    "central": {
+     "b": -2.08,
+     "ci95": [
+      -11.99,
+      7.83
+     ],
+     "p": 0.6822
+    },
+    "rano_era": {
+     "b": 7.62,
+     "ci95": [
+      -5.47,
+      20.71
+     ],
+     "p": 0.2591
+    },
+    "year": {
+     "b": -0.51,
+     "ci95": [
+      -1.32,
+      0.3
+     ],
+     "p": 0.2202
+    }
+   }
+  },
+  "median_pfs6_by_reader": {
+   "False": 19.0,
+   "True": 20.0
+  }
+ },
+ "agent_level": {
+  "go15_recurrent": {
+   "go_agents": 54,
+   "later_randomised": 12,
+   "pct_tested": 22.2,
+   "succeeded": 0,
+   "pct_success": 0.0,
+   "success_ci95": [
+    0.0,
+    24.3
+   ],
+   "failed_agents": [
+    "carboplatin",
+    "cediranib",
+    "cyclophosphamide",
+    "depatuxizumab",
+    "erlotinib",
+    "etoposide",
+    "fotemustine",
+    "hydroxyurea",
+    "imatinib",
+    "pembrolizumab",
+    "trebananib",
+    "vorinostat"
+   ],
+   "succeeded_agents": []
+  },
+  "go15_any": {
+   "go_agents": 54,
+   "later_randomised": 22,
+   "pct_tested": 40.7,
+   "succeeded": 1,
+   "pct_success": 4.5,
+   "success_ci95": [
+    0.8,
+    21.8
+   ],
+   "failed_agents": [
+    "13-cis-retinoic acid",
+    "atezolizumab",
+    "bcnu",
+    "carboplatin",
+    "cediranib",
+    "celecoxib",
+    "cisplatin",
+    "cyclophosphamide",
+    "cytosine arabinoside",
+    "depatuxizumab",
+    "erlotinib",
+    "etoposide",
+    "fotemustine",
+    "hydroxyurea",
+    "imatinib",
+    "marizomib",
+    "pembrolizumab",
+    "thalidomide",
+    "trebananib",
+    "vandetanib",
+    "vorinostat"
+   ],
+   "succeeded_agents": [
+    "temsirolimus"
+   ]
+  },
+  "go9_recurrent": {
+   "go_agents": 63,
+   "later_randomised": 13,
+   "pct_tested": 20.6,
+   "succeeded": 0,
+   "pct_success": 0.0,
+   "success_ci95": [
+    0.0,
+    22.8
+   ],
+   "failed_agents": [
+    "carboplatin",
+    "cediranib",
+    "cyclophosphamide",
+    "depatuxizumab",
+    "erlotinib",
+    "etoposide",
+    "fotemustine",
+    "gefitinib",
+    "hydroxyurea",
+    "imatinib",
+    "pembrolizumab",
+    "trebananib",
+    "vorinostat"
+   ],
+   "succeeded_agents": []
+  },
+  "go9_any": {
+   "go_agents": 63,
+   "later_randomised": 23,
+   "pct_tested": 36.5,
+   "succeeded": 1,
+   "pct_success": 4.3,
+   "success_ci95": [
+    0.8,
+    21.0
+   ],
+   "failed_agents": [
+    "13-cis-retinoic acid",
+    "atezolizumab",
+    "bcnu",
+    "carboplatin",
+    "cediranib",
+    "celecoxib",
+    "cisplatin",
+    "cyclophosphamide",
+    "cytosine arabinoside",
+    "depatuxizumab",
+    "erlotinib",
+    "etoposide",
+    "fotemustine",
+    "gefitinib",
+    "hydroxyurea",
+    "imatinib",
+    "marizomib",
+    "pembrolizumab",
+    "thalidomide",
+    "trebananib",
+    "vandetanib",
+    "vorinostat"
+   ],
+   "succeeded_agents": [
+    "temsirolimus"
+   ]
+  },
+  "promising_recurrent": {
+   "go_agents": 31,
+   "later_randomised": 7,
+   "pct_tested": 22.6,
+   "succeeded": 0,
+   "pct_success": 0.0,
+   "success_ci95": [
+    0.0,
+    35.4
+   ],
+   "failed_agents": [
+    "carboplatin",
+    "cediranib",
+    "etoposide",
+    "fotemustine",
+    "hydroxyurea",
+    "imatinib",
+    "pembrolizumab"
+   ],
+   "succeeded_agents": []
+  },
+  "promising_any": {
+   "go_agents": 31,
+   "later_randomised": 13,
+   "pct_tested": 41.9,
+   "succeeded": 1,
+   "pct_success": 7.7,
+   "success_ci95": [
+    1.4,
+    33.3
+   ],
+   "failed_agents": [
+    "13-cis-retinoic acid",
+    "carboplatin",
+    "cediranib",
+    "celecoxib",
+    "cisplatin",
+    "etoposide",
+    "fotemustine",
+    "hydroxyurea",
+    "imatinib",
+    "pembrolizumab",
+    "thalidomide",
+    "vandetanib"
+   ],
+   "succeeded_agents": [
+    "temsirolimus"
+   ]
+  }
+ },
+ "go_agents_failed_vs_succeeded": {
+  "phase2_central_any": {
+   "table": [
+    [
+     1,
+     0
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "fisher_p": 1.0
+  },
+  "phase2_rano": {
+   "table": [
+    [
+     1,
+     0
+    ],
+    [
+     14,
+     7
+    ]
+   ],
+   "fisher_p": 1.0
+  },
+  "phase2_pfs6_max_median": {
+   "succeeded": 17.1,
+   "failed": 27.0
+  }
+ },
+ "audit": {
+  "reporting_raw": {
+   "reader": {
+    "not stated": 19,
+    "investigator/local": 11,
+    "central/independent": 9,
+    "both": 2
+   },
+   "response_criteria": {
+    "Macdonald": 17,
+    "RANO": 16,
+    "mRANO": 4,
+    "other": 3,
+    "not stated": 1,
+    "iRANO": 1
+   },
+   "confirmation_required": {
+    "not stated": 32,
+    "yes": 10
+   },
+   "progression_date_definition": {
+    "date of disease progression or death": 2,
+    "time from first cabozantinib dose to the earlier of document": 2,
+    "interval from treatment start to progression or death from a": 1,
+    "date of the first scan documenting \u226525% increase in tumour s": 1,
+    "time from study enrollment to disease progression or death f": 1,
+    "time in weeks from the first dose of bosutinib to disease pr": 1,
+    "start of study therapy to progression or death respectively": 1,
+    "date of disease progression": 1,
+    "defined by MRI assessment, increased corticosteroid use, or ": 1,
+    "earliest of either date of radiographic progression, date of": 1,
+    "time from the start of therapy to disease progression or dea": 1,
+    "date of progression or death": 1
+   },
+   "historical_benchmark_source": {
+    "historical data": 1,
+    "Wong et al.": 1,
+    "pooled database of patients with recurrent GBM": 1,
+    "database study of NCCTG studies 967251, 987254, and N997B": 1,
+    "available relevant literatures": 1,
+    "Wong et al (1999)": 1,
+    "temozolomide at first recurrence": 1,
+    "Yung": 1,
+    "bevacizumab and irinotecan [21]": 1,
+    "eight consecutive phase II clinical trials for recurrent mal": 1,
+    "Vredenburgh et al.": 1,
+    "Vredenburgh": 1
+   },
+   "historical_benchmark_percent": {
+    "15.0": 6,
+    "10.0": 5,
+    "21.0": 4,
+    "5.0": 3,
+    "50.0": 2,
+    "20.0": 1,
+    "30.0": 1,
+    "9.0": 1,
+    "8.0": 1,
+    "46.0": 1,
+    "40.0": 1,
+    "42.6": 1
+   }
+  },
+  "rand_eligible": 183,
+  "rand_met_raw": 40,
+  "rand_met_kept": 28,
+  "successes": [
+   {
+    "pmid": "12672279",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['carmustine']",
+    "quote_primary_result": "Median survival in the intent-to-treat group was 13.9 months for the BCNU wafer-treated group and 11.6 months for the placebo-treated group"
+   },
+   {
+    "pmid": "16735709",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['temozolomide']",
+    "quote_primary_result": "Survival with combined TMZ/RT was higher in RPA class III, with 21 months median survival time and a 43% 2-year survival rate, versus 15 months and 20% for RT alone (P = .006)."
+   },
+   {
+    "pmid": "19269895",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['temozolomide']",
+    "quote_primary_result": "Overall survival was 27.2% (95% CI 22.2-32.5) at 2 years... with temozolomide, versus 10.9% (7.6-14.8)... with radiotherapy alone (hazard ratio 0.6, 95% CI 0.5-0.7; p<0.0001)."
+   },
+   {
+    "pmid": "20694068",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['temozolomide']",
+    "quote_primary_result": "unadjusted hazard ratio for death was 0.63 (95% CI 0.52, 0.75; P < 0.007 by the log-rank test)"
+   },
+   {
+    "pmid": "21051962",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "[]",
+    "quote_primary_result": "concluded that the omission of whole brain radiotherapy from first-line treatment does not compromise survival"
+   },
+   {
+    "pmid": "22517399",
+    "phase": "II",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['cilengitide']",
+    "quote_primary_result": "The trial achieved a 61% reduction in the hazard rate of death compared to NABTT historical control, which exceeded the protocol decision rule of a 30% or greater reduction in the failure rate."
+   },
+   {
+    "pmid": "22578793",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['temozolomide']",
+    "quote_primary_result": "Median overall survival was 8\u00b76 months (95% CI 7\u00b73-10\u00b72) in the temozolomide group versus 9\u00b76 months (8\u00b72-10\u00b78) in the radiotherapy group (hazard ratio [HR] 1\u00b709, 95% CI 0\u00b784-1\u00b742, p(non-inferiority)=0\u00b7033)."
+   },
+   {
+    "pmid": "22877848",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['temozolomide', 'hypofractionated radiotherapy']",
+    "quote_primary_result": "median overall survival was significantly longer with temozolomide (8\u00b73 months [95% CI 7\u00b71-9\u00b75; n=93] vs 6\u00b70 months [95% CI 5\u00b71-6\u00b78; n=100], hazard ratio [HR] 0\u00b770; 95% CI 0\u00b752-0\u00b793, p=0\u00b701)"
+   },
+   {
+    "pmid": "23850491",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['sitimagene ceradenovec', 'ganciclovir']",
+    "quote_primary_result": "Median time to death or re-intervention was longer in the experimental group (308 days, 95% CI 283-373) than in the control group (268 days, 210-313; hazard ratio [HR] 1\u00b753, 95% CI 1\u00b713-2\u00b707; p=0\u00b7006)."
+   },
+   {
+    "pmid": "24456504",
+    "phase": "II",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['bevacizumab', 'irinotecan']",
+    "quote_primary_result": "The response rate was 32% (95% CI 17-51%) for Bev-Tem (n = 32) and 23% (95% CI 9-44%) for Bev-Iri (n = 31) (p = 0.56)."
+   },
+   {
+    "pmid": "25035291",
+    "phase": "II",
+    "setting": "recurrent",
+    "experimental_agents": "['bevacizumab', 'lomustine']",
+    "quote_primary_result": "The combination of bevacizumab and lomustine met prespecified criteria for assessment of this treatment in further phase 3 studies."
+   },
+   {
+    "pmid": "25338498",
+    "phase": "II",
+    "setting": "recurrent",
+    "experimental_agents": "['apg101']",
+    "quote_primary_result": "Progression-free survival at 6 months (PFS-6) rates were 3.8% [95% confidence interval (CI), 0.1-19.6] for rRT and 20.7% (95% CI, 11.2-33.4) for rRT+APG101 (P = 0.048)."
+   },
+   {
+    "pmid": "26042933",
+    "phase": "II",
+    "setting": "recurrent",
+    "experimental_agents": "['bevacizumab', 'lomustine']",
+    "quote_primary_result": "the primary end point (OS at 9 months) was reached to justify the exploration of this combination treatment in a phase III trial"
+   },
+   {
+    "pmid": "26481741",
+    "phase": "II",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['temozolomide']",
+    "quote_primary_result": "Median OS time was 17.6 months in the early TMZ group and 13.2 months in the control group. The difference between the two treatment groups was statistically significant [log-rank test P = 0.021]"
+   },
+   {
+    "pmid": "26847813",
+    "phase": "II",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['bevacizumab', 'temozolomide']",
+    "quote_primary_result": "Results favored the TMZ + BEV arm in terms of objective response (3 [6.7 %] vs. 11 [22.9 %]; odds ratio 4.2; P = 0.04)."
+   },
+   {
+    "pmid": "26976423",
+    "phase": "II",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['bevacizumab', 'irinotecan']",
+    "quote_primary_result": "PFS-6 was increased from 42.6% with TMZ (95% CI, 29.4% to 55.8%) to 79.3% with BEV+IRI (95% CI, 71.9% to 86.7%; P <.001)."
+   },
+   {
+    "pmid": "27770279",
+    "phase": "II",
+    "setting": "recurrent",
+    "experimental_agents": "['bevacizumab', 'irinotecan', 'temozolomide']",
+    "quote_primary_result": "The 6-m-PFS surpassed the predetermined efficacy threshold for both arms"
+   },
+   {
+    "pmid": "28849310",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['tumor treating fields', 'temozolomide']",
+    "quote_primary_result": NaN
+   },
+   {
+    "pmid": "30522967",
+    "phase": "II",
+    "setting": "recurrent",
+    "experimental_agents": "['regorafenib']",
+    "quote_primary_result": "Overall survival was significantly improved in the regorafenib group compared with the lomustine group... (hazard ratio 0\u00b750, 95% CI 0\u00b733-0\u00b775; log-rank p=0\u00b70009)."
+   },
+   {
+    "pmid": "30782343",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['lomustine', 'temozolomide']",
+    "quote_primary_result": "Median overall survival was improved from 31\u00b74 months... to 48\u00b71 months... with lomustine-temozolomide (hazard ratio [HR] 0\u00b760... p=0\u00b70492 for log-rank analysis)."
+   },
+   {
+    "pmid": "31488360",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['lomustine', 'temozolomide']",
+    "quote_primary_result": "The CeTeG/NOA-09 trial showed significantly longer overall survival with combined lomustine-temozolomide therapy compared with standard temozolomide"
+   },
+   {
+    "pmid": "32750703",
+    "phase": "II",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['proton therapy']",
+    "quote_primary_result": "Rates of G3+L were lower... for PT (4/28 [14%]) versus XRT (22/56 [39%]) (P = 0.024)."
+   },
+   {
+    "pmid": "34692470",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['tumor treating fields', 'temozolomide']",
+    "quote_primary_result": "The PFS was 6.5 months in patients randomized to the treatment group with TTFields/TMZ combination versus 3.9 months in patients treated with TMZ monotherapy (HR, 0.47; 95% CI, 0.30-0.74; P=0.0236)."
+   },
+   {
+    "pmid": "36394838",
+    "phase": "III",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['dcvax-l', 'temozolomide']",
+    "quote_primary_result": "Median OS (mOS) for the 232 patients with nGBM receiving DCVax-L was 19.3 (95% CI, 17.5-21.3) months from randomization... vs 16.5 (95% CI, 16.0-17.5) months from randomization in control patients (HR = 0.80; 98% CI, 0.00-0.94; P = .002)."
+   },
+   {
+    "pmid": "37093199",
+    "phase": "II",
+    "setting": "recurrent",
+    "experimental_agents": "['tvb-2640', 'bevacizumab']",
+    "quote_primary_result": "PFS6 for TVB-2640 plus bevacizumab was 31.4%. This represented a statistically significant improvement in PFS6 over historical bevacizumab monotherapy (BELOB 16%; P = 0.008) and met the primary study endpoint."
+   },
+   {
+    "pmid": "38719809",
+    "phase": "II",
+    "setting": "other",
+    "experimental_agents": "['poly-iclc', 'resiquimod']",
+    "quote_primary_result": "The combination of ATL-DC vaccination and TLR agonist was safe and found to enhance systemic immune responses"
+   },
+   {
+    "pmid": "40913172",
+    "phase": "II",
+    "setting": "newly diagnosed",
+    "experimental_agents": "['alectinib', 'idasanutlin', 'palbociclib', 'vismodegib', 'temsirolimus', 'atezolizumab', 'asunercept']",
+    "quote_primary_result": "The temsirolimus subtrial (n = 46) demonstrated a PFS-6 of 39.1% ... compared to a PFS-6 at 18.5% in the SOC group (n = 54), meeting the primary endpoint."
+   },
+   {
+    "pmid": "41821581",
+    "phase": "III",
+    "setting": "recurrent",
+    "experimental_agents": "['vebreltinib']",
+    "quote_primary_result": "Median OS was significantly longer in the vebreltinib group than in the control group (6.3 months versus 3.4 months; hazard ratio [HR], 0.52; 95% confidence interval [CI], 0.32 to 0.85; stratified log-rank P = 0.007)."
+   }
+  ]
+ }
+}

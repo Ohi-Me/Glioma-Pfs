@@ -1,0 +1,8 @@
+lumiere/data/
+real_curves/figs/
+real_curves/pdf/
+real_curves/supp/
+real_curves/overlay/
+real_curves/overlay2/
+real_curves/ruler/
+__pycache__/

@@ -1,0 +1,45 @@
+source,id,n,pfs6_rep,median,pfs6_any,ctype,gbm_only,duplicate_of_literature,year,type
+literature,20124186,92.0,,1.6,7.432544468767007,lomustine,True,False,2010.0,lomustine without bevacizumab
+literature,25035291,47.0,,,,lomustine,True,False,2014.0,lomustine without bevacizumab
+literature,25338498,26.0,3.8,2.5,3.8,other,True,False,2014.0,other
+literature,26042933,42.0,,,,lomustine,True,False,2015.0,lomustine without bevacizumab
+literature,26902851,40.0,,2.0,12.5,lomustine,True,False,2016.0,lomustine without bevacizumab
+literature,27232884,19.0,15.8,2.8,15.8,other,True,False,2016.0,other
+literature,27406589,36.0,23.6,4.1,23.6,bevacizumab,True,False,2016.0,bevacizumab-containing
+literature,27918718,65.0,,2.9,23.833033273665848,bevacizumab,True,False,2017.0,bevacizumab-containing
+literature,28988341,50.0,26.0,,26.0,other,True,False,2018.0,other
+literature,29298660,81.0,,,,other,True,False,2018.0,other
+literature,30157683,4.0,,5.4,46.29373561436453,bevacizumab,True,False,2018.0,bevacizumab-containing
+literature,30266892,62.0,,1.8,9.921256574801248,lomustine,True,False,2019.0,lomustine without bevacizumab
+literature,30500939,30.0,,,,other,True,False,2019.0,other
+literature,30522967,60.0,,,,lomustine,True,False,2019.0,lomustine without bevacizumab
+literature,31290996,38.0,18.4,3.2,18.4,bevacizumab,True,False,2019.0,bevacizumab-containing
+literature,31747009,86.0,,1.9,11.204151201723198,lomustine,True,False,2020.0,lomustine without bevacizumab
+literature,31844890,128.0,,3.7,32.496998493544766,bevacizumab,True,False,2020.0,bevacizumab-containing
+literature,32154928,58.0,41.1,4.8,41.1,bevacizumab,True,False,2020.0,bevacizumab-containing
+literature,32166308,41.0,,3.9,34.42523627985673,bevacizumab,True,False,2020.0,bevacizumab-containing
+literature,32437507,185.0,,3.5,30.47534135511189,bevacizumab,True,False,2020.0,bevacizumab-containing
+literature,32518098,60.0,,,,lomustine,True,False,2020.0,lomustine without bevacizumab
+literature,33119048,202.0,,,,lomustine+bevacizumab,False,False,2020.0,bevacizumab-containing
+literature,34377989,80.0,,,,bevacizumab,True,False,2021.0,bevacizumab-containing
+literature,34388515,60.0,,,,lomustine,True,False,2021.0,lomustine without bevacizumab
+literature,35045869,30.0,,,,other,True,False,2022.0,other
+literature,36807048,15.0,,,,other,False,False,2023.0,other
+literature,37000452,45.0,24.0,2.6,24.0,lomustine,True,False,2023.0,lomustine without bevacizumab
+literature,37093199,12.0,,,,bevacizumab,False,False,2023.0,bevacizumab-containing
+literature,37494539,149.0,,,,lomustine,True,False,2023.0,lomustine without bevacizumab
+literature,38279087,33.0,,,,other,True,False,2024.0,other
+literature,40110057,149.0,,1.5,6.25,lomustine,True,False,2025.0,lomustine without bevacizumab
+literature,41325560,171.0,,7.2,56.12310241546865,lomustine,False,False,2026.0,lomustine without bevacizumab
+literature,41533333,59.0,,,,other,True,False,2026.0,other
+literature,41821581,41.0,,1.1,2.2804376651272604,other,False,False,2026.0,other
+ctgov,NCT00154375,120.0,6.6,,6.6,other,False,False,,other
+ctgov,NCT01310855,19.0,,3.6,31.49802624737183,other,True,False,,other
+ctgov,NCT01730950,79.0,29.1,,29.1,bevacizumab,True,False,,bevacizumab-containing
+ctgov,NCT01814813,31.0,,5.3,45.62588753792482,bevacizumab,True,False,,bevacizumab-containing
+ctgov,NCT02684058,37.0,,7.4,57.006138698867126,other,False,False,,other
+ctgov,NCT03149003,108.0,35.4,3.8,35.4,bevacizumab,True,False,,bevacizumab-containing
+ctgov,NCT03345095,307.0,,6.11,50.62785523664185,other,True,False,,other
+ctgov,NCT04406272,4.0,25.0,,25.0,bevacizumab,True,False,,bevacizumab-containing
+ctgov,NCT04406272,5.0,0.0,,0.0,bevacizumab,True,False,,bevacizumab-containing
+ctgov,NCT05718466,17.0,,1.8,9.921256574801248,bevacizumab,True,False,,bevacizumab-containing

@@ -1,0 +1,73 @@
+death_rule,earliest_progression_wk,schedule,landmark_wk,all_study_KM,change_mean,ci95
+death window 12 wk (primary),0.0,"16-weekly (tolerance 1 wk, phase 0)",26,60.0,9.4,2.7 to 16.7
+death window 12 wk (primary),0.0,"16-weekly (tolerance 1 wk, phase 0)",52,17.3,8.2,2.7 to 13.6
+death window 12 wk (primary),0.0,"16-weekly, tolerance 0 wk",26,60.0,15.3,6.6 to 24.6
+death window 12 wk (primary),0.0,"16-weekly, tolerance 0 wk",52,17.3,9.8,3.9 to 17.8
+death window 12 wk (primary),0.0,"16-weekly, tolerance 3 wk",26,60.0,13.8,6.4 to 21.4
+death window 12 wk (primary),0.0,"16-weekly, tolerance 3 wk",52,17.3,8.7,3.7 to 14.5
+death window 12 wk (primary),0.0,"16-weekly, grid starts +4 wk",26,60.0,18.7,11.1 to 27.6
+death window 12 wk (primary),0.0,"16-weekly, grid starts +4 wk",52,17.3,14.8,7.0 to 23.1
+death window 12 wk (primary),0.0,"16-weekly, grid starts +8 wk",26,60.0,25.9,16.8 to 36.8
+death window 12 wk (primary),0.0,"16-weekly, grid starts +8 wk",52,17.3,10.6,4.5 to 16.8
+death window 12 wk (primary),0.0,"24-weekly (tolerance 1 wk, phase 0)",26,60.0,25.9,16.8 to 36.8
+death window 12 wk (primary),0.0,"24-weekly (tolerance 1 wk, phase 0)",52,17.3,12.1,5.9 to 20.2
+death window 12 wk (primary),0.0,"24-weekly, grid starts +8 wk",26,60.0,39.8,28.7 to 52.6
+death window 12 wk (primary),0.0,"24-weekly, grid starts +8 wk",52,17.3,17.6,10.3 to 26.2
+death window 12 wk (primary),0.0,every 2nd study,26,60.0,23.7,13.5 to 34.1
+death window 12 wk (primary),0.0,every 2nd study,52,17.3,11.6,4.8 to 19.9
+death window 12 wk (primary),0.0,every 3rd study,26,60.0,36.1,25.0 to 49.1
+death window 12 wk (primary),0.0,every 3rd study,52,17.3,21.6,11.3 to 31.5
+death window 12 wk (primary),0.0,10% random loss,26,60.0,2.7,-1.2 to 9.2
+death window 12 wk (primary),0.0,10% random loss,52,17.3,2.3,-1.2 to 8.3
+death window 12 wk (primary),0.0,25% random loss,26,60.0,7.2,-0.4 to 18.1
+death window 12 wk (primary),0.0,25% random loss,52,17.3,6.3,-0.9 to 14.7
+death window 12 wk (primary),0.0,40% random loss,26,60.0,11.3,1.4 to 22.3
+death window 12 wk (primary),0.0,40% random loss,52,17.3,10.8,0.2 to 22.3
+death window 12 wk (primary),12.0,"16-weekly (tolerance 1 wk, phase 0)",26,60.0,9.4,2.7 to 16.7
+death window 12 wk (primary),12.0,"16-weekly (tolerance 1 wk, phase 0)",52,17.3,8.2,2.7 to 13.6
+death window 12 wk (primary),12.0,"16-weekly, tolerance 0 wk",26,60.0,15.3,6.6 to 24.6
+death window 12 wk (primary),12.0,"16-weekly, tolerance 0 wk",52,17.3,9.8,3.9 to 17.8
+death window 12 wk (primary),12.0,"16-weekly, tolerance 3 wk",26,60.0,13.8,6.4 to 21.4
+death window 12 wk (primary),12.0,"16-weekly, tolerance 3 wk",52,17.3,8.7,3.7 to 14.5
+death window 12 wk (primary),12.0,"16-weekly, grid starts +4 wk",26,60.0,18.7,11.1 to 27.6
+death window 12 wk (primary),12.0,"16-weekly, grid starts +4 wk",52,17.3,14.8,7.0 to 23.1
+death window 12 wk (primary),12.0,"16-weekly, grid starts +8 wk",26,60.0,25.9,16.8 to 36.8
+death window 12 wk (primary),12.0,"16-weekly, grid starts +8 wk",52,17.3,10.6,4.5 to 16.8
+death window 12 wk (primary),12.0,"24-weekly (tolerance 1 wk, phase 0)",26,60.0,25.9,16.8 to 36.8
+death window 12 wk (primary),12.0,"24-weekly (tolerance 1 wk, phase 0)",52,17.3,12.1,5.9 to 20.2
+death window 12 wk (primary),12.0,"24-weekly, grid starts +8 wk",26,60.0,39.8,28.7 to 52.6
+death window 12 wk (primary),12.0,"24-weekly, grid starts +8 wk",52,17.3,17.6,10.3 to 26.2
+death window 12 wk (primary),12.0,every 2nd study,26,60.0,23.7,13.5 to 34.1
+death window 12 wk (primary),12.0,every 2nd study,52,17.3,11.6,4.8 to 19.9
+death window 12 wk (primary),12.0,every 3rd study,26,60.0,36.1,25.0 to 49.1
+death window 12 wk (primary),12.0,every 3rd study,52,17.3,21.6,11.3 to 31.5
+death window 12 wk (primary),12.0,10% random loss,26,60.0,2.7,-1.2 to 9.2
+death window 12 wk (primary),12.0,10% random loss,52,17.3,2.3,-1.2 to 8.3
+death window 12 wk (primary),12.0,25% random loss,26,60.0,7.2,-0.4 to 18.1
+death window 12 wk (primary),12.0,25% random loss,52,17.3,6.3,-0.9 to 14.7
+death window 12 wk (primary),12.0,40% random loss,26,60.0,11.3,1.4 to 22.3
+death window 12 wk (primary),12.0,40% random loss,52,17.3,10.8,0.2 to 22.3
+death window 8 wk,0.0,"16-weekly (tolerance 1 wk, phase 0)",26,60.9,8.5,1.9 to 15.9
+death window 8 wk,0.0,"16-weekly (tolerance 1 wk, phase 0)",52,17.6,7.9,2.5 to 13.5
+death window 8 wk,0.0,"24-weekly (tolerance 1 wk, phase 0)",26,60.9,24.9,15.3 to 35.8
+death window 8 wk,0.0,"24-weekly (tolerance 1 wk, phase 0)",52,17.6,11.8,5.6 to 20.0
+death window 8 wk,0.0,every 2nd study,26,60.9,22.8,12.2 to 32.7
+death window 8 wk,0.0,every 2nd study,52,17.6,11.4,4.4 to 19.7
+death window 8 wk,0.0,25% random loss,26,60.9,7.1,-0.4 to 18.0
+death window 8 wk,0.0,25% random loss,52,17.6,6.3,-1.1 to 15.2
+death window 26 wk,0.0,"16-weekly (tolerance 1 wk, phase 0)",26,60.4,10.4,4.3 to 17.5
+death window 26 wk,0.0,"16-weekly (tolerance 1 wk, phase 0)",52,17.1,6.9,2.1 to 12.6
+death window 26 wk,0.0,"24-weekly (tolerance 1 wk, phase 0)",26,60.4,25.5,16.4 to 36.3
+death window 26 wk,0.0,"24-weekly (tolerance 1 wk, phase 0)",52,17.1,13.0,6.1 to 21.5
+death window 26 wk,0.0,every 2nd study,26,60.4,23.3,13.1 to 33.6
+death window 26 wk,0.0,every 2nd study,52,17.1,12.6,5.4 to 20.6
+death window 26 wk,0.0,25% random loss,26,60.4,7.3,-0.3 to 17.7
+death window 26 wk,0.0,25% random loss,52,17.1,6.2,-1.2 to 14.9
+deaths censored,0.0,"16-weekly (tolerance 1 wk, phase 0)",26,61.7,7.7,0.7 to 14.9
+deaths censored,0.0,"16-weekly (tolerance 1 wk, phase 0)",52,17.8,7.7,2.5 to 13.3
+deaths censored,0.0,"24-weekly (tolerance 1 wk, phase 0)",26,61.7,24.1,14.7 to 35.1
+deaths censored,0.0,"24-weekly (tolerance 1 wk, phase 0)",52,17.8,11.6,5.2 to 19.8
+deaths censored,0.0,every 2nd study,26,61.7,22.0,11.9 to 32.0
+deaths censored,0.0,every 2nd study,52,17.8,11.1,4.4 to 19.3
+deaths censored,0.0,25% random loss,26,61.7,7.0,-0.5 to 17.5
+deaths censored,0.0,25% random loss,52,17.8,6.3,-1.1 to 15.2

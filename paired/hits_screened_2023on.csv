@@ -1,0 +1,594 @@
+pmcid,pmid,title,journal,year,queries,n_snippets,crit_terms
+PMC12875995,41657571,Radioligand therapy for primary brain tumors: a PRISMA-based systematic review of meningiomas and gliomas.,Front Med (Lausanne),2025,4,13,local rano
+PMC12482483,41023740,Unraveling the molecular-pathological characteristics and cellular complexity of the tumor immune microenvironment in metastatic non-small cell lung cancer.,Cell Commun Signal,2025,2,10,bicr locally recist
+PMC12746607,41473743,Assessment of &lt;sup&gt;18&lt;/sup&gt;F-FET PET-based response in patients with gliomas using the PET RANO 1.0 criteria.,Neurooncol Adv,2025,0,7,rano
+PMC12526101,40424588,Postoperative radiotherapy in subtotally resected recurrent WHO grade 1 meningiomas with intermediate-/high-risk molecular profiles.,Neuro Oncol,2025,4,6,independent local
+PMC12554671,41159031,Combination of PD-1/PD-L1 and CTLA-4 inhibitors in the treatment of cancer - a brief update.,Front Immunol,2025,2 3,6,investigator locally
+PMC10594817,37875970,Prognostic value of MRI volumetric parameters in non-small cell lung cancer patients after immune checkpoint inhibitor therapy: comparison with response assessment criteria.,Cancer Imaging,2023,0 2 5,5,irano rano volumetric
+PMC10698634,38075487,"Proceedings to the 61&lt;sup&gt;st&lt;/sup&gt; Annual Conference of the Particle Therapy Cooperative Group: 10 June - 16 June, 2023 Co-organized by the Quironsalud and the Clinica Universidad de Navarra, Madrid, Spain.",Int J Part Ther,2023,4,5,local locally
+PMC10715523,37586872,Detection bias in open-label trials of anticancer drugs: a meta-epidemiological study.,BMJ Evid Based Med,2023,2,5,central local recist
+PMC11564147,39555054,"Clinical immunotherapy in glioma: current concepts, challenges, and future perspectives.",Front Immunol,2024,2,5,central independent local
+PMC12072133,40361515,Exploring the Role of ADCs in Brain Metastases and Primary Brain Tumors: Insight and Future Directions.,Cancers (Basel),2025,0 1 2 5,5,recist
+PMC12719081,41438484,"Boron Neutron Capture Therapy in Recurrent High-Grade Gliomas: Safety, Efficacy, and Pharmacokinetics From a Multicenter, Dose-Escalation Phase 1 Trial.",Adv Radiat Oncol,2026,0,5,central mrano rano
+PMC10773713,38178784,Antibodies to watch in 2024.,MAbs,2024,2,4,bicr independent investigator local locally
+PMC11075475,38721406,Immune Checkpoint Inhibitors and Glioblastoma: A Review on Current State and Future Directions.,J Immunother Precis Oncol,2024,2 3,4,central independent investigator
+PMC11449035,38695575,"Meningioma: International Consortium on Meningiomas consensus review on scientific advances and treatment paradigms for clinicians, researchers, and patients.",Neuro Oncol,2024,1 4,4,local rano
+PMC12104243,40421216,CDK4/6 inhibitors in breast cancer therapy: mechanisms of drug resistance and strategies for treatment.,Front Pharmacol,2025,2 3,4,investigator locally recist
+PMC12920099,41545592,Abemaciclib in meningiomas with somatic NF2 or CDK pathway alterations: the phase 2 Alliance A071401 trial.,Nat Med,2026,4,4,central local macdonald rano volumetric
+PMC12986764,41835953,Volumetric MRI-based response assessment and prognostic value in newly diagnosed glioblastoma: RANO 2.0 versus mRANO versus RANO.,Neurooncol Adv,2026,0 1 5,4,mrano rano
+PMC10007909,36915613,Clinical outcome of biomarker-guided therapies in adult patients with tumors of the nervous system.,Neurooncol Adv,2023,4,3,rano
+PMC10122211,36374236,Initiatives Toward Clinical Boron Neutron Capture Therapy in Japan.,Cancer Biother Radiopharm,2023,2 4,3,central rano recist
+PMC10202803,37059834,Dabrafenib plus trametinib in BRAFV600E-mutated rare cancers: the phase 2 ROAR trial.,Nat Med,2023,0 2 3,3,independent investigator
+PMC10246580,37293256,Analysis of recurrence probability following radiotherapy in patients with CNS WHO grade 2 meningioma using integrated molecular-morphologic classification.,Neurooncol Adv,2023,4,3,local
+PMC10254964,37286304,Society for Immunotherapy of Cancer (SITC) clinical practice guideline on immunotherapy for the treatment of gastrointestinal cancer.,J Immunother Cancer,2023,2 3,3,bicr locally recist
+PMC10666989,37643378,Phase II Trial of Dabrafenib Plus Trametinib in Relapsed/Refractory <i>BRAF</i> V600-Mutant Pediatric High-Grade Glioma.,J Clin Oncol,2023,2 3,3,independent investigator
+PMC10731379,38130295,Therapeutic strategies for HER2-positive breast cancer with central nervous system involvement: a literature review and future perspectives.,Transl Cancer Res,2023,2,3,central independent volumetric
+PMC10852394,37099736,Adagrasib in Advanced Solid Tumors Harboring a <i>KRAS</i><sup><i>G12C</i></sup> Mutation.,J Clin Oncol,2023,2 3,3,bicr central independent
+PMC11491494,39434923,Analysis of safety and efficacy of proton radiotherapy for optic nerve sheath meningioma.,Neurooncol Adv,2024,4,3,local
+PMC11520742,39474492,Effect of bevacizumab on refractory meningiomas: 3D volumetric growth rate versus response assessment in neuro-oncology criteria.,Neurooncol Adv,2024,4,3,rano
+PMC11736593,39830739,The current landscape and prospects of antibody-drug conjugates for lung cancer brain metastases: a narrative review.,Transl Lung Cancer Res,2024,2,3,bicr local
+PMC11844339,39981889,"Telomeres and telomerase in mesothelioma: Pathophysiology, biomarkers and emerging therapeutic strategies (Review).",Int J Oncol,2025,2 3,3,bicr central independent investigator
+PMC11949218,39752606,Comparative Analysis of Intracranial Response Assessment Criteria in Patients With Melanoma Brain Metastases Treated With Combination Nivolumab + Ipilimumab in CheckMate 204.,J Clin Oncol,2025,2 3,3,rano recist
+PMC12167388,40517166,Advances in molecular pathology and therapy of non-small cell lung cancer.,Signal Transduct Target Ther,2025,5,3,central independent
+PMC12347257,40806607,Omics-Mediated Treatment for Advanced Prostate Cancer: Moving Towards Precision Oncology.,Int J Mol Sci,2025,3,3,central local recist volumetric
+PMC12427385,40940847,Stereotactic Radiosurgery for Recurrent Meningioma: A Systematic Review of Risk Factors and Management Approaches.,Cancers (Basel),2025,4,3,local
+PMC12838931,41595216,"Radioligand Therapy in Meningiomas: Today's Evidence, Tomorrow's Possibilities.",Cancers (Basel),2026,4,3,rano
+PMC12839570,41594316,Intra-Arterial Radioligand Therapy in Brain Cancer: Bridging Nuclear Medicine and Interventional Neuroradiology.,Diagnostics (Basel),2026,4,3,rano volumetric
+PMC12913551,41716387,Synergistic effects of radiotherapy and immunotherapy: improving oncological outcomes.,Front Immunol,2026,2,3,independent locally
+PMC10213810,37137304,Cancer stem cell assay-guided chemotherapy improves survival of patients with recurrent glioblastoma in a randomized trial.,Cell Rep Med,2023,2,2,investigator rano
+PMC10498143,37711972,Radiotherapy and radiosurgery for meningiomas.,Neurooncol Adv,2023,2 4,2,local
+PMC10660192,38024244,"NRG/RTOG 0837: Randomized, phase II, double-blind, placebo-controlled trial of chemoradiation with or without cediranib in newly diagnosed glioblastoma.",Neurooncol Adv,2023,2,2,central local
+PMC10826080,38291372,"LOGGIC/FIREFLY-2: a phase 3, randomized trial of tovorafenib vs. chemotherapy in pediatric and young adult patients with newly diagnosed low-grade glioma harboring an activating RAF alteration.",BMC Cancer,2024,2,2,rano
+PMC10978619,38294638,The effectiveness and safety of proton beam radiation therapy in children and young adults with Central Nervous System (CNS) tumours: a systematic review.,J Neurooncol,2024,4,2,local
+PMC11095894,38335473,ONC201 (Dordaviprone) in Recurrent H3 K27M-Mutant Diffuse Midline Glioma.,J Clin Oncol,2024,1 2 3,2,rano
+PMC11283588,39070179,Antibody-drug conjugates in cancer therapy: mechanisms and clinical studies.,MedComm (2020),2024,2,2,central independent locally
+PMC11555435,39534539,The landscape of immune checkpoint inhibitor clinical trials in glioblastoma: A systematic review.,Neurooncol Adv,2024,0 2 3,2,bicr central independent rano
+PMC11625063,39352649,Clinical research progress of fruquintinib in the treatment of malignant tumors.,Invest New Drugs,2024,2,2,central independent local
+PMC11628568,39375303,Vorasidenib: First Approval.,Drugs,2024,2,2,independent investigator
+PMC11631075,38702966,Radioligand therapies in meningioma: Evidence and future directions.,Neuro Oncol,2024,1 4,2,rano
+PMC11877643,40041202,Clinical value of the &lt;i&gt;MGMT&lt;/i&gt; promoter methylation score in IDHmt low-grade glioma for predicting benefit from temozolomide treatment.,Neurooncol Adv,2025,2,2,rano
+PMC11919479,40064181,Peptide receptor radionuclide therapy with somatostatin analogs beyond gastroenteropancreatic neuroendocrine tumors.,J Neuroendocrinol,2025,4,2,recist
+PMC12109687,40422539,Precision Medicine for Pediatric Glioma and NF1-Associated Tumors: The Role of Small Molecule Inhibitors.,Curr Oncol,2025,2 3,2,central rano
+PMC12389621,40872551,Emerging Strategies for Targeting Angiogenesis and the Tumor Microenvironment in Gastrointestinal Malignancies: A Comprehensive Review.,Pharmaceuticals (Basel),2025,2,2,central independent
+PMC12391435,40896460,"Efficacy and safety of tazemetostat, an EZH2 inhibitor, in Chinese patients with relapsed/refractory follicular lymphoma: a multicentre, single-arm, phase 2 study.",EClinicalMedicine,2025,2 3,2,investigator
+PMC12406617,40898324,"The role of neoantigens and tumor mutational burden in cancer immunotherapy: advances, mechanisms, and perspectives.",J Hematol Oncol,2025,2,2,local recist
+PMC12537385,41127014,MicroRNAs and lung cancer: overview of essential pathways and somatic mutations in cancer progression.,Front Oncol,2025,3,2,investigator
+PMC12552385,41134468,Long-term outcomes and toxicity of radiotherapy for WHO Grade II and III meningiomas: a retrospective analysis of 98 patients.,J Neurooncol,2025,4,2,local
+PMC12628604,41257786,Emerging advances in CAR-T therapy for solid tumors: latest clinical trial updates from 2025 ASCO annual meeting.,J Hematol Oncol,2025,0,2,central recist
+PMC12651392,41300999,Emerging Diagnostics and Therapies in Neuroendocrine Neoplasms: A Critical Review.,Cancers (Basel),2025,2,2,central
+PMC12705829,41396538,"Synergy of radiotherapy, focused ultrasound, and immunotherapy in the treatment of brain metastases.",J Neurooncol,2025,0 2 4,2,rano recist
+PMC12708261,41415542,Unraveling the synergy of radiotherapy and immune checkpoint inhibitors in NSCLC: emerging clinical evidence and novel therapeutic strategies.,Front Oncol,2025,2,2,local
+PMC12741824,41458923,Dabrafenib in pediatric patients with &lt;i&gt;BRAF&lt;/i&gt; V600 mutation-positive high-grade glioma: Results from a phase 1/2a single-arm study.,Neurooncol Pract,2025,2 3,2,independent investigator
+PMC12766886,40774695,"[&lt;sup&gt;177&lt;/sup&gt;Lu]Lu-DOTATATE for Recurrent Meningioma (LUMEN-1, EORTC-2334-BTG): Study Protocol for a Randomized Phase II Trial.",J Nucl Med,2026,4,2,local macdonald
+PMC12907153,41704605,&lt;i&gt;ROS1&lt;/i&gt;-positive non-small cell lung cancer: from genomics to treatment decisions.,Front Oncol,2026,2,2,bicr independent
+PMC12955345,41630007,Tumor microenvironment dynamics in gastric cancer pathogenesis and therapeutic resistance.,Mol Cancer,2026,2,2,bicr local
+PMC12963156,41619151,First Line and Treatment Sequencing in EGFR-Mutated Metastatic NSCLC: What is Right for Which Patient?,Drugs,2026,3,2,investigator local
+PMC12985277,41827789,Evaluating Tissue-Agnostic Approvals in Thoracic and Head and Neck Malignancies.,Cancers (Basel),2026,2 3,2,central
+PMC10025810,36950217,Phase II study of everolimus for recurrent or progressive pediatric ependymoma.,Neurooncol Adv,2023,4,1,independent
+PMC10046386,36980630,Overview of Trop-2 in Cancer: From Pre-Clinical Studies to Future Directions in Clinical Settings.,Cancers (Basel),2023,2,1,bicr
+PMC10048191,36980956,Personalized Systemic Therapies in Hereditary Cancer Syndromes.,Genes (Basel),2023,3,1,investigator
+PMC10136999,37190598,TTFields Prolonged the PFS of Epithelioid Glioblastoma Patient: A Case Report.,Brain Sci,2023,3,1,central
+PMC10144220,37111371,Agnostic Approvals in Oncology: Getting the Right Drug to the Right Patient with the Right Genomics.,Pharmaceuticals (Basel),2023,2,1,independent
+PMC10165177,37168253,Outcomes and predictors of response to fractionated radiotherapy as primary treatment for intracranial meningiomas.,Clin Transl Radiat Oncol,2023,4,1,volumetric
+PMC10237418,36640127,Targeting the IL4 receptor with MDNA55 in patients with recurrent glioblastoma: Results of a phase IIb trial.,Neuro Oncol,2023,0,1,mrano
+PMC10242329,36807772,Role of tumor microenvironment in cancer progression and therapeutic strategy.,Cancer Med,2023,2,1,bicr
+PMC10478462,37670328,"Targeting LAG-3, TIM-3, and TIGIT for cancer immunotherapy.",J Hematol Oncol,2023,2,1,independent
+PMC10571921,37835599,Stress Keratin 17 Is a Predictive Biomarker Inversely Associated with Response to Immune Check-Point Blockade in Head and Neck Squamous Cell Carcinomas and Beyond.,Cancers (Basel),2023,3,1,independent
+PMC10587763,37844479,The co-inhibitory immune checkpoint proteins B7-H1(PD-L1) and B7-H4 in high grade glioma: From bench to bedside.,Transl Oncol,2024,2,1,central independent
+PMC10628593,37390492,"Futibatinib, an Irreversible FGFR1-4 Inhibitor for the Treatment of FGFR-Aberrant Tumors.",Oncologist,2023,2,1,locally
+PMC10788412,38226025,Practice and principles of stereotactic body radiation therapy for spine and non-spine bone metastases.,Clin Transl Radiat Oncol,2024,5,1,local
+PMC10790168,38234623,Efficacy and safety of iruplinalkib (WX‑0593) on non‑small cell lung cancer with <i>SPECC1L‑ALK</i> fusion: A case report.,Exp Ther Med,2024,2 3,1,investigator
+PMC10798113,38249331,MET alterations detection platforms and clinical implications in solid tumors: a comprehensive review of literature.,Ther Adv Med Oncol,2024,2,1,independent
+PMC10811825,38273249,"Clinical activity and safety of sintilimab, bevacizumab, and TMZ in patients with recurrent glioblastoma.",BMC Cancer,2024,3,1,rano
+PMC10845990,38322666,Peripheral Blood CD8<sup>+</sup> CD28<sup>+</sup> T Cells as an Independent Predictor of Treatment Response and Survival After Concurrent Chemoradiotherapy in Pediatric High-Grade Glioma Patients.,Clin Med Insights Oncol,2024,5,1,independent
+PMC10850114,38333370,"Dabrafenib and trametinib administration in patients with <i>BRAF</i> V600E/R or non-V600 <i>BRAF</i> mutated advanced solid tumours (BELIEVE, NCCH1901): a multicentre, open-label, and single-arm phase II trial.",EClinicalMedicine,2024,2,1,investigator
+PMC10860398,38347835,Robotic stereotactic radiosurgery for intracranial meningiomas in elderly patients: assessment of treatment efficacy and safety.,Front Oncol,2024,4,1,local
+PMC10873240,37658897,Preoperative vascular heterogeneity based on dynamic susceptibility contrast MRI in predicting spatial pattern of locally recurrent high-grade gliomas.,Eur Radiol,2024,5,1,local
+PMC10960395,38519953,A review of the clinical efficacy of FDA-approved antibody‒drug conjugates in human cancers.,Mol Cancer,2024,2 3,1,locally
+PMC10998999,38590382,Advances in the treatment of BRAF-mutant low-grade glioma with MAPK inhibitors.,Transl Pediatr,2024,2,1,independent
+PMC11023988,38383875,Hypofractionated stereotactic re-irradiation for progressive glioblastoma: twelve years' experience of a single center.,J Neurooncol,2024,0,1,independent
+PMC11046988,38680991,Radiogenomic biomarkers for immunotherapy in glioblastoma: A systematic review of magnetic resonance imaging studies.,Neurooncol Adv,2024,0,1,rano
+PMC11133480,38806504,L-RNA aptamer-based CXCL12 inhibition combined with radiotherapy in newly-diagnosed glioblastoma: dose escalation of the phase I/II GLORIA trial.,Nat Commun,2024,0 3,1,investigator
+PMC11143662,38822399,Advances in targeting histone deacetylase for treatment of solid tumors.,J Hematol Oncol,2024,3,1,investigator
+PMC11271405,38844796,Precision-guided treatment in high-risk pediatric cancers.,Nat Med,2024,2 4,1,rano recist
+PMC11303371,39105794,Predicting recurrent glioblastoma clinical outcome to immune checkpoint inhibition and low-dose bevacizumab with tumor in situ fluid circulating tumor DNA analysis.,Cancer Immunol Immunother,2024,0,1,rano2.0
+PMC11438616,39340558,Transient MRI changes and neurological deterioration in glioblastoma upon SARS-CoV-2 infection.,J Cancer Res Clin Oncol,2024,5,1,rano
+PMC11458993,39381547,"Long-term autonomy, professional activities, cognition, and overall survival after awake functional-based surgery in patients with IDH-mutant grade 2 gliomas: a retrospective cohort study.",Lancet Reg Health Eur,2024,0,1,independent
+PMC11475686,39409919,"Blood-Brain Barrier Conquest in Glioblastoma Nanomedicine: Strategies, Clinical Advances, and Emerging Challenges.",Cancers (Basel),2024,1,1,macdonald
+PMC11487343,39429970,"A phase II, open-label, single-arm trial of pembrolizumab for recurrent meningioma and solitary fibrous tumor.",Neurooncol Adv,2024,4,1,rano
+PMC11500610,39428639,Progression-free survival versus post-progression survival and overall survival in WHO grade 2 gliomas.,Acta Oncol,2024,0 2,1,rano
+PMC11554791,39271762,DNA repair-dependent immunogenic liabilities in colorectal cancer: opportunities from errors.,Br J Cancer,2024,2,1,bicr
+PMC11605640,,"10311- ACT-19 A GLOBAL, RANDOMIZED, DOUBLE-BLINDED, PHASE 3 STUDY OF VORASIDENIB VERSUS PLACEBO IN PATIENTS WITH ADULT-TYPE DIFFUSE GLIOMA WITH AN IDH1/2 MUTATION (INDIGO): UPDATED EFFICACY RESULTS",Neurooncol Adv,2024,2,1,investigator
+PMC11747024,39839763,BRAF inhibitor monotherapy in BRAFV600E-mutated pediatric low-grade glioma: a single center's experience.,Front Oncol,2024,1 2,1,rano
+PMC11766255,39859576,Detection of Circulating Tumor DNA in Liquid Biopsy: Current Techniques and Potential Applications in Melanoma.,Int J Mol Sci,2025,5,1,independent
+PMC11785769,39890986,Convergence of evolving artificial intelligence and machine learning techniques in precision oncology.,NPJ Digit Med,2025,2,1,independent
+PMC11801446,39841424,Management of Low-Grade Gliomas.,Cancer J,2025,2,1,central independent volumetric
+PMC11841192,39972483,Therapeutic and prognostic impact of target volume delineation in postoperative radiotherapy for high-grade glioma patients with subventricular zone involvement.,Radiat Oncol,2025,5,1,independent
+PMC11898814,40072062,Development of Antibody-Drug Conjugates for Malignancies of the Uterine Corpus: A Review.,Cells,2025,2,1,bicr
+PMC11906681,40094009,Targeted therapy in pediatric central nervous system tumors: a review from the National Pediatric Cancer Foundation.,Front Oncol,2025,2,1,independent
+PMC11937309,40133484,ChemoID-guided therapy improves objective response rate in recurrent platinum-resistant ovarian cancer randomized clinical trial.,NPJ Precis Oncol,2025,2,1,investigator
+PMC11940373,40149634,Meningioma: Novel Diagnostic and Therapeutic Approaches.,Biomedicines,2025,4,1,local
+PMC11988089,40227654,Blocking Tumoral Angiogenesis VEGF/VEGFR Pathway: Bevacizumab-20 Years of Therapeutic Success and Controversy.,Cancers (Basel),2025,2,1,locally
+PMC12019959,40276375,Expedited chemoradiation after laser interstitial thermal therapy (LITT) is feasible and safe in patients with newly diagnosed glioblastoma.,Neurooncol Adv,2025,5,1,central
+PMC12028461,40283171,An Update on DOTA-Peptides PET Imaging and Potential Advancements of Radioligand Therapy in Intracranial Meningiomas.,Life (Basel),2025,4,1,local
+PMC12044742,40307936,Antibody-Drug Conjugates (ADCs): current and future biopharmaceuticals.,J Hematol Oncol,2025,2,1,locally
+PMC12158839,40498174,Outcome-associated factors in a molecularly defined cohort of central neurocytoma.,Acta Neuropathol,2025,2,1,central
+PMC12194520,40559089,Advanced Basal Cell Carcinoma: A Narrative Review on Current Systemic Treatments and the Neoadjuvant Approach.,J Pers Med,2025,2 3,1,investigator
+PMC12198058,40261557,Do the benefits of IDH mutations in high-grade glioma persist beyond the first recurrence? A multi-institutional retrospective analysis.,J Neurooncol,2025,0,1,independent
+PMC12198338,40338482,Congress of neurological surgeons systematic review and evidence-based guidelines for the role of imaging in newly diagnosed WHO grade II diffuse glioma in adults: update.,J Neurooncol,2025,2 4,1,independent
+PMC12226472,40621463,Thyroid disorders as predictors of cemiplimab efficacy in recurrent/metastatic cervical cancer: real-world evidence from Poland.,Front Immunol,2025,2,1,independent
+PMC12255609,40650680,Single-cell RNA sequencing and multi-omics analysis of prognosis-related staging in papillary thyroid cancer.,Cancer Immunol Immunother,2025,2,1,independent
+PMC12290447,40718646,Seizure characteristics and outcomes in patients with pleomorphic xanthoastrocytoma.,Neurooncol Adv,2025,0 4,1,central
+PMC12305537,40735273,"Prognostic value of 1D, 2D, and volumetric tumor size increases in recurrent WHO grade 2 and 3 meningiomas: Radiological post-hoc analysis of the EORTC-BTG-1320 trial.",Neurooncol Adv,2025,1 4,1,rano
+PMC12327580,40042315,Dynamic Tumor in Situ Fluid Circulating Tumor DNA Postsurgery Effectively Predicts Recurrence and Clinical Benefits for Glioblastomas.,Neurosurgery,2025,0,1,independent
+PMC12343282,40809025,Physical activity and glioblastoma: a paradigm shift in neuro-oncology therapy.,Front Oncol,2025,4,1,rano
+PMC12357250,40821395,Reirradiation of recurrent glioblastoma: Results from a single-center retrospective cohort study.,Clin Transl Radiat Oncol,2025,0 5,1,mrano reader
+PMC12418594,40933032,Biomarkers of immunotherapy response in neuro-oncology.,Neurooncol Adv,2025,0 2 4,1,rano
+PMC12440284,40779733,"Dual Immune Check Point Blockade in &lt;i&gt;MGMT&lt;/i&gt;-Unmethylated Newly Diagnosed Glioblastoma: NRG Oncology BN007, a Randomized Phase II/III Clinical Trial.",J Clin Oncol,2025,0 2,1,centrally
+PMC12443837,40979744,"The role of everolimus in malignant bone tumor therapy: Molecular mechanisms, preclinical evidence, and advances in clinical applications.",Oncol Rev,2025,2,1,central local
+PMC12460072,41019357,Re-Innovation in Clinical Trial Designs Based on Precision Therapy.,Cancer Innov,2025,0 2,1,independent
+PMC12485632,41041628,What Is On the Horizon for the Diagnosis and Treatment of SCLC and Large Cell Neuroendocrine Cancer?,JTO Clin Res Rep,2025,3,1,investigator
+PMC12563648,41148835,"The Evolution, Current Landscape, and Future Prospects of Oncolytic Virotherapy in Melanoma: Talimogene Laherparepvec and Beyond.",Cells,2025,3,1,investigator
+PMC12567567,41150456,"Efficacy, Safety and Predictive Biomarkers of Oncolytic Virus Therapy in Solid Tumors: A Systematic Review and Meta-Analysis.",Vaccines (Basel),2025,2 3,1,locally recist
+PMC12584796,41195443,"A Concise Review of the Approved MET TKIs (Savolitinib, Gumarontinib, Vebreltinib, Tepotinib, Capmatinib) in China for &lt;i&gt;MET&lt;/i&gt; Exon 14 Splice Site Mutated (&lt;i&gt;METex14+&lt;/i&gt;) NSCLC Circa 2025.",Lung Cancer (Auckl),2025,2,1,rano
+PMC12593330,40438993,"Reirradiation: Standards, challenges, and patient-focused strategies across tumor types.",CA Cancer J Clin,2025,5,1,local
+PMC12623844,40847460,"SYHA1813, A VEGFR and CSF1R Inhibitor, in Patients With Recurrent High-Grade Gliomas: A Multicenter, Open-Label Phase I Study.",Ann Clin Transl Neurol,2025,4,1,rano
+PMC12660467,40455253,"SSTR-directed peptide receptor radionuclide therapy for recurrent meningiomas: analysis of safety, efficacy and prognostic factors.",Eur J Nucl Med Mol Imaging,2025,4,1,rano
+PMC12676876,41339872,Concordance between European medicine agency good clinical practice inspections and medical literature: a meta-research survey.,BMC Med,2025,2 3,1,bicr investigator
+PMC12683679,41358608,Phase 2 Trial of PD-1 Inhibitor Sintilimab in Recurrent/Progressive Meningioma.,CNS Neurosci Ther,2025,4,1,rano
+PMC12784690,41514604,FGFR Aberrations in Solid Tumors: Mechanistic Insights and Clinical Translation of Targeted Therapies.,Cancers (Basel),2025,2,1,independent
+PMC12891329,41579222,From Classical to Emerging Biomarkers of Brain and Central Nervous System Tumors. An Evidence-Based Review with a Focus on Gliomas.,Cell Mol Neurobiol,2026,5,1,independent
+PMC10000335,,Abstracts from the World Congress of Cardiology/Brazilian Congress of Cardiology 2022,Glob Heart,2023,2,0,
+PMC10003463,36902224,Meningiomas and Somatostatin Analogs: A Systematic Scoping Review on Current Insights and Future Perspectives.,Int J Mol Sci,2023,4,0,
+PMC10011554,36914652,BET inhibitor trotabresib in heavily pretreated patients with solid tumors and diffuse large B-cell lymphomas.,Nat Commun,2023,2,0,
+PMC10014595,36936913,Radiomics-guided checkpoint inhibitor immunotherapy for precision medicine in cancer: A review for clinicians.,Front Immunol,2023,5,0,
+PMC10016252,36918225,Society for Immunotherapy of Cancer (SITC) consensus definitions for resistance to combinations of immune checkpoint inhibitors with targeted therapies.,J Immunother Cancer,2023,5,0,
+PMC10027905,36960057,Diversity of immune checkpoints in cancer immunotherapy.,Front Immunol,2023,3,0,
+PMC10035510,36968138,Multicenter Phase II Trial of the PARP Inhibitor Olaparib in Recurrent &lt;i&gt;IDH1-&lt;/i&gt; and &lt;i&gt;IDH2&lt;/i&gt;-mutant Glioma.,Cancer Res Commun,2023,2,0,
+PMC10035521,36968223,A Phase I Trial of VEGF-A Inhibition Combined with PD-L1 Blockade for Recurrent Glioblastoma.,Cancer Res Commun,2023,0,0,
+PMC10039902,36966138,Genomic characterization of DICER1-associated neoplasms uncovers molecular classes.,Nat Commun,2023,2,0,
+PMC10047582,36980783,Predicting Regions of Local Recurrence in Glioblastomas Using Voxel-Based Radiomic Features of Multiparametric Postoperative MRI.,Cancers (Basel),2023,0 5,0,
+PMC10053808,36991494,Imaging biomarkers for clinical applications in neuro-oncology: current status and future perspectives.,Biomark Res,2023,4,0,
+PMC10054750,36986790,Highlighted Advances in Therapies for Difficult-To-Treat Brain Tumours Such as Glioblastoma.,Pharmaceutics,2023,0,0,
+PMC10061011,37006233,CAXII inhibitors: Potential sensitizers for immune checkpoint inhibitors in HCC treatment.,Front Immunol,2023,2,0,
+PMC10066460,37000452,Effect of Disulfiram and Copper Plus Chemotherapy vs Chemotherapy Alone on Survival in Patients With Recurrent Glioblastoma: A Randomized Clinical Trial.,JAMA Netw Open,2023,3,0,
+PMC10067043,36583472,Compassionate use of recombinant human IL-7-hyFc as a salvage treatment for restoring lymphopenia in patients with recurrent glioblastoma.,Cancer Med,2023,0,0,
+PMC10068640,36862214,Shunt dependency in supratentorial intraventricular tumors depends on the extent of tumor resection.,Acta Neurochir (Wien),2023,4,0,
+PMC10076938,36334050,Randomized phase III study of high-dose methotrexate and whole-brain radiotherapy with/without temozolomide for newly diagnosed primary CNS lymphoma: JCOG1114C.,Neuro Oncol,2023,2,0,
+PMC10093481,37046681,Phase I Study of a Combination of Fluvastatin and Celecoxib in Children with Relapsing/Refractory Low-Grade or High-Grade Glioma (FLUVABREX).,Cancers (Basel),2023,2,0,
+PMC10115235,36189936,Structural connectome quantifies tumour invasion and predicts survival in glioblastoma patients.,Brain,2023,2,0,
+PMC10140567,37124503,BRAF-mediated brain tumors in adults and children: A review and the Australian and New Zealand experience.,Front Oncol,2023,2,0,
+PMC10162112,37152809,A single-institution retrospective analysis of pathologically determined malignant transformation in &lt;i&gt;IDH&lt;/i&gt; mutant glioma patients.,Neurooncol Adv,2023,2 5,0,
+PMC10167010,37182138,Imaging biomarkers associated with extra-axial intracranial tumors: a systematic review.,Front Oncol,2023,4,0,
+PMC10177153,37174068,Interstitial Photodynamic Therapy of Glioblastomas: A Long-Term Follow-up Analysis of Survival and Volumetric MRI Data.,Cancers (Basel),2023,5,0,
+PMC10177360,37173897,Novel Mechanisms and Future Opportunities for the Management of Radiation Necrosis in Patients Treated for Brain Metastases in the Era of Immunotherapy.,Cancers (Basel),2023,5,0,
+PMC10178968,37176668,The Role of Angiogenesis Targeted Therapies in Metastatic Advanced Gastric Cancer: A Narrative Review.,J Clin Med,2023,2 3,0,
+PMC10237425,36617262,Objective response rate targets for recurrent glioblastoma clinical trials based on the historic association between objective response rate and median overall survival.,Neuro Oncol,2023,0 1 5,0,
+PMC10243832,37287693,A multi-institutional retrospective pooled outcome analysis of molecularly annotated pediatric supratentorial <i>ZFTA-</i>fused ependymoma.,Neurooncol Adv,2023,3,0,
+PMC10248152,37304305,Cell-based and cell-free immunotherapies for glioblastoma: current status and future directions.,Front Immunol,2023,0,0,
+PMC10256803,37296207,Re-irradiation combined with bevacizumab for recurrent glioblastoma beyond bevacizumab failure: survival outcomes and prognostic factors.,Sci Rep,2023,1,0,
+PMC10259912,,LGG-07. TARGETED THERAPY IN PEDIATRIC LOW-GRADE GLIOMAS; REAL WORLD DATA IN THE CONTEXT OF CONVENTIONAL TREATMENT MODALITIES,Neuro Oncol,2023,2,0,
+PMC10259983,,IMMU-09. DISSECTING THE INTERPLAY BETWEEN THE ENDOGENOUS IMMUNE RESPONSE AND ONCOLYTIC VIRUS THERAPY IN PEDIATRIC BRAIN TUMORS,Neuro Oncol,2023,0,0,
+PMC10260056,,IMMU-08. SALVAGE IMMUNOTHERAPIES FOR REPLICATION REPAIR DEFICIENT (RRD) HIGH-GRADE GLIOMA FAILING ANTI-PD1 MONOTHERAPY: AN IRRDC REPORT,Neuro Oncol,2023,0,0,
+PMC10260064,,IMMU-10. PILOCYTIC ASTROCYTOMAS SHOW EVIDENCE OF INTRINSIC IMMUNE SURVEILLANCE AND ACTIVATION WITHIN THE TUMOR MICROENVIRONMENT,Neuro Oncol,2023,0,0,
+PMC10260156,,IMMU-11. PRECLINICAL HIGH-RISK PEDIATRIC BRAIN TUMOR MODELS FOR IMMUNOTHERAPY: HURDLES AND THE WAY FORWARD,Neuro Oncol,2023,0,0,
+PMC10277641,37342189,"A multicenter, phase 1, dose escalation clinical trial (G-FORCE-1) of XRT, RRx-001 and temozolomide followed by temozolomide +/- RRx-001 in newly diagnosed glioblastoma.",Front Oncol,2023,0,0,
+PMC10279670,37337080,Radiomics for characterization of the glioma immune microenvironment.,NPJ Precis Oncol,2023,0,0,
+PMC10287560,37188783,Oncolytic DNX-2401 virotherapy plus pembrolizumab in recurrent glioblastoma: a phase 1/2 trial.,Nat Med,2023,0,0,
+PMC10288944,36417238,Systematic review of outcomes and patient heterogeneity in relapsed or refractory diffuse large B-cell lymphoma.,J Comp Eff Res,2023,2,0,
+PMC10296384,37370860,DCVax-L Vaccination in Patients with Glioblastoma: Real Promise or Negative Trial? The Debate Is Open.,Cancers (Basel),2023,5,0,
+PMC10309543,37315261,Intracranial Activity of Selpercatinib in Chinese Patients With Advanced <i>RET</i> Fusion-Positive Non-Small-Cell Lung Cancer in the Phase II LIBRETTO-321 Trial.,JCO Precis Oncol,2023,2,0,
+PMC10313524,36823302,"Vorasidenib and ivosidenib in IDH1-mutant low-grade glioma: a randomized, perioperative phase 1 trial.",Nat Med,2023,2 3,0,
+PMC10321249,36752570,Immune checkpoint inhibition: a future guided by radiology.,Br J Radiol,2023,5,0,
+PMC10326126,37160547,Cellular Therapy for Children with Central Nervous System Tumors: Mining and Mapping the Correlative Data.,Curr Oncol Rep,2023,0,0,
+PMC10331188,37435019,Anlotinib as Monotherapy or Combination Therapy for Recurrent High-Grade Glioma: A Retrospective Study.,Clin Med Insights Oncol,2023,0,0,
+PMC10352444,37209143,Impact of sex on the efficacy of immune checkpoint inhibitors in kidney and urothelial cancers: a systematic review and meta-analysis.,World J Urol,2023,3,0,
+PMC10357053,37484525,Chinese expert consensus recommendations for the administration of immune checkpoint inhibitors to special cancer patient populations.,Ther Adv Med Oncol,2023,5,0,
+PMC10363830,36750401,Concurrent immunotherapy and re-irradiation utilizing stereotactic body radiotherapy for recurrent high-grade gliomas.,Cancer Rep (Hoboken),2023,5,0,
+PMC10365126,37492687,Advanced MRI Protocols to Discriminate Glioma From Treatment Effects: State of the Art and Future Directions.,Front Radiol,2022,0 1 5,0,
+PMC10365131,37492665,Conventional and Advanced Imaging Techniques in Post-treatment Glioma Imaging.,Front Radiol,2022,0 1 5,0,
+PMC10368374,37497017,Recent oncolytic virotherapy clinical trials outline a roadmap for the treatment of high-grade glioma.,Neurooncol Adv,2023,0,0,
+PMC10378701,37509387,Immunotherapy Approaches in Isocitrate-Dehydrogenase-Mutant Low-Grade Glioma.,Cancers (Basel),2023,0,0,
+PMC10379632,37519788,Long-term outcomes of symptomatic optic pathway glioma: 32-year experience at a single Western Australian tertiary pediatric oncology center.,Front Oncol,2023,2 4,0,
+PMC10393756,36884302,"Dabrafenib, alone or in combination with trametinib, in BRAF V600-mutated pediatric Langerhans cell histiocytosis.",Blood Adv,2023,2 3,0,
+PMC10398811,36808285,"Nivolumab with or without ipilimumab in pediatric patients with high-grade CNS malignancies: Safety, efficacy, biomarker, and pharmacokinetics-CheckMate 908.",Neuro Oncol,2023,0 3 4 5,0,
+PMC10400161,36917020,Regulatory Issues: PMDA - Review of Sakigake Designation Products: Oncolytic Virus Therapy with Delytact Injection (Teserpaturev) for Malignant Glioma.,Oncologist,2023,3,0,
+PMC10402303,,CLRM-04 DEVELOPING A WORD LEXICON FOR VENOUS THROMBOEMBOLISM DATA ANNOTATION USING RADIOLOGY REPORTS IN GLIOBLASTOMA PATIENTS - LINKING LARGE-SCALE DATA SETS TO EXPAND CLINICAL FEATURES FOR AI,Neurooncol Adv,2023,0 4 5,0,
+PMC10402316,,NEIM-13 THE PROGNOSTIC ROLE OF VENTRICULAR SIZE AND ITS DYNAMICS IN PATIENTS WITH LEPTOMENINGEAL METASTASIS FROM SOLID TUMORS,Neurooncol Adv,2023,0 4,0,
+PMC10402318,,NEIM-07 HARNESSING END-TO-END CLOUD-BASED WORKFLOWS AND MULTI-MODAL DATA ANALYTICS IN PEDIATRIC BRAIN TUMOR IMAGING AT THE CHILDREN’S BRAIN TUMOR NETWORK (CBTN),Neurooncol Adv,2023,0 4,0,
+PMC10402321,,"TIPS-20 A RANDOMIZED, CONTROLLED TRIAL OF BERUBICIN, A TOPOISOMERASE II POISON THAT APPEARS TO CROSS THE BLOOD-BRAIN BARRIER (BBB), AFTER FIRST-LINE THERAPY FOR GLIOBLASTOMA MULTIFORME (GBM): PRELIMINARY RESULTS",Neurooncol Adv,2023,2,0,
+PMC10402322,,TIPS-19 TRIAL IN PROGRESS: SECONDARY BRAIN METASTASES PREVENTION AFTER ISOLATED INTRACRANIAL PROGRESSION ON TRASTUZUMAB/PERTUZUMAB OR T-DM1 IN PATIENTS WITH ADVANCED HUMAN EPIDERMAL GROWTH FACTOR RECEPTOR 2+ BREAST CANCER WITH THE ADDITION OF TUCATINIB (BRIDGET),Neurooncol Adv,2023,2,0,
+PMC10402328,,CLRM-08 TAILORING CLINICAL TRIALS TO INCREASE PATIENT ENGAGEMENT: IMPACT ON PATIENT-REPORTED OUTCOMES IN ONCOLOGY,Neurooncol Adv,2023,0 5,0,
+PMC10402345,,NEIM-12 PRE- AND POST-TREATMENT RADIOLOGIC FEATURES AND VOLUMETRIC CHANGES LINKED TO TREATMENT RESPONSE OF BRAIN METASTASES AFTER LASER INTERSTITIAL THERMAL THERAPY (LITT),Neurooncol Adv,2023,0 4,0,
+PMC10402349,,TIPS-17 A FIRST-IN-HUMAN FEASIBILITY STUDY TO EVALUATE THE SAFETY OF SELECTIVE INTRA-ARTERIAL YTTRIUM-90 MICROSPHERE TREATMENT IN PATIENTS WITH RECURRENT GLIOBLASTOMA (THE FRONTIER TRIAL),Neurooncol Adv,2023,2,0,
+PMC10402351,,TIPS-08 ACTION: A RANDOMIZED PHASE 3 STUDY OF DORDAVIPRONE (ONC201) IN PATIENTS WITH NEWLY DIAGNOSED H3 K27M-MUTANT DIFFUSE GLIOMA,Neurooncol Adv,2023,2,0,
+PMC10402357,,TIPS-06 ADVANCING BEYOND THE HIPPOCAMPUS TO PRESERVE COGNITION FOR PATIENTS WITH BRAIN METASTASES: DOSIMETRIC RESULTS FROM A PHASE 2 TRIAL OF MEMORY-AVOIDANCE WHOLE BRAIN RADIOTHERAPY,Neurooncol Adv,2023,2,0,
+PMC10402363,,"TIPS-05 ADJUVANT TEMOZOLOMIDE CHEMOTHERAPY FOLLOWING RADIOTHERAPY IN NEWLY DIAGNOSED LOW-GRADE GLIOMA PATIENT WITH RESIDUE TUMORS: A MULTICENTER, OPEN LABEL, RANDOMIZED TRIAL",Neurooncol Adv,2023,2,0,
+PMC10402364,,CLRM-09 MAPPING THE DISTRIBUTION AND CLINICAL ASSOCIATIONS OF BRAIN METASTASES IN RENAL CELL CARCINOMA,Neurooncol Adv,2023,0 5,0,
+PMC10402372,,CLRM-07 RANO 2.0: PROPOSAL FOR AN UPDATE TO THE RESPONSE ASSESSMENT IN NEURO-ONCOLOGY (RANO) CRITERIA FOR HIGH- AND LOW-GRADE GLIOMAS IN ADULTS,Neurooncol Adv,2023,0 1 5,0,
+PMC10402410,,NEIM-11 DEUTERIUM METABOLIC IMAGING (DMI) DETECTS A LARGER WARBURG EFFECT IN HIGH-GRADE BRAIN TUMORS AND IN IDH WILD TYPE GLIOMAS,Neurooncol Adv,2023,0 4,0,
+PMC10402423,,TIPS-07 LONGITUDINAL CSF PROTEOMICS FOR MONITORING AND PHARMACODYNAMIC BIOMARKER DISCOVERY,Neurooncol Adv,2023,2,0,
+PMC10402424,,NEIM-08 MODELING COMPETITION BETWEEN SUBPOPULATIONS WITH VARIABLE DNA CONTENT IN RESOURCE LIMITED MICROENVIRONMENTS,Neurooncol Adv,2023,0 4,0,
+PMC10402433,,"TIPS-18 TRIAL IN PROGRESS: A RANDOMIZED, MULTICENTER, DOUBLE-BLIND, PLACEBO-CONTROLLED, PHASE 2B STUDY TO ASSESS THE SAFETY AND EFFICACY OF IGV-001, AN AUTOLOGOUS CELL IMMUNOTHERAPY WITH ANTISENSE OLIGONUCLEOTIDE (IMV-001) TARGETING IGF-1R, IN NEWLY DIAGNOSED PATIENTS WITH GLIOBLASTOMA",Neurooncol Adv,2023,2,0,
+PMC10402442,37547710,Abstracts from the 2023 SNO/ASCO CNS Cancer Conference.,Neurooncol Adv,2023,0 2 4 5,0,
+PMC10402444,,CLRM-05 ADAPTATION OF NEW CLASSIFICATION OF ASTROCYTOMA IN LOW AND MIDDLE INCOME COUNTRY- HOW SMOOTH IS THE ROAD AHEAD?,Neurooncol Adv,2023,0 5,0,
+PMC10403555,37365284,A signal-seeking Phase 2 study of olaparib and durvalumab in advanced solid cancers with homologous recombination repair gene alterations.,Br J Cancer,2023,4,0,
+PMC10403750,37547266,Feasibility and tolerability of trofosfamide and etoposide in progressive glioblastoma.,Neurooncol Adv,2023,5,0,
+PMC10406429,37554225,A pilot phase Ib study to evaluate tadalafil to overcome immunosuppression during chemoradiotherapy for IDH-wild-type glioblastoma.,Neurooncol Adv,2023,2,0,
+PMC10406430,37554223,Phase I dose-escalation study of procaspase-activating compound-1 in combination with temozolomide in patients with recurrent high-grade astrocytomas.,Neurooncol Adv,2023,4,0,
+PMC10407346,37541751,"[<sup>18</sup>F]-fluoroethyl-L-tyrosine (FET) in glioblastoma (FIG) TROG 18.06 study: protocol for a prospective, multicentre PET/CT trial.",BMJ Open,2023,0 2 5,0,
+PMC10416859,37568717,Clinical Applications of Immunotherapy for Recurrent Glioblastoma in Adults.,Cancers (Basel),2023,0,0,
+PMC10417432,37568606,Advanced Magnetic Resonance Imaging in the Evaluation of Treated Glioblastoma: A Pictorial Essay.,Cancers (Basel),2023,1,0,
+PMC10425506,37540408,SEOM-GEINO clinical guidelines for high-grade gliomas of adulthood (2022).,Clin Transl Oncol,2023,5,0,
+PMC10439243,37552989,Seq-ing the SINEs of central nervous system tumors in cerebrospinal fluid.,Cell Rep Med,2023,5,0,
+PMC10441685,36104135,Multi-Arm GlioblastoMa Australasia (MAGMA): protocol for a multiarm randomised clinical trial for people affected by glioblastoma.,BMJ Open,2022,0,0,
+PMC10459723,37631374,Antibody-Drug Conjugates in Solid Tumor Oncology: An Effectiveness Payday with a Targeted Payload.,Pharmaceutics,2023,2,0,
+PMC10479744,36821432,The development of a rapid patient-derived xenograft model to predict chemotherapeutic drug sensitivity/resistance in malignant glial tumors.,Neuro Oncol,2023,0,0,
+PMC10480221,37669923,"Recent advances in targeting the ""undruggable"" proteins: from drug discovery to clinical trials.",Signal Transduct Target Ther,2023,2 3,0,
+PMC10485381,37196069,Hypofractionated Stereotactic Re-irradiation and  Anti-PDL1 Durvalumab Combination in Recurrent Glioblastoma: STERIMGLI Phase I Results.,Oncologist,2023,0 5,0,
+PMC10491825,37684373,Endoglin inhibitor TRC105 with or without bevacizumab for bevacizumab-refractory glioblastoma (ENDOT): a multicenter phase II trial.,Commun Med (Lond),2023,0,0,
+PMC10493789,37701115,"The treatment of patients with non-small cell lung cancer carrying uncommon <i>EGFR</i> mutations, <i>HER2</i> mutations, or brain metastases: a systematic review of pre-clinical and clinical findings for dacomitinib.",Transl Cancer Res,2023,2,0,
+PMC10503650,37719788,Development of a core outcome set for use in adult primary glioma phase III interventional trials: A mixed methods study.,Neurooncol Adv,2023,4,0,
+PMC10525358,37760790,Post-Surgical Depositions of Blood Products Are No Major Confounder for the Diagnostic and Prognostic Performance of CEST MRI in Patients with Glioma.,Biomedicines,2023,5,0,
+PMC10528153,37754483,Diagnostic Approaches to Adult-Type Diffuse Glial Tumors: Comparative Literature and Clinical Practice Study.,Curr Oncol,2023,0,0,
+PMC10529026,37754534,Bispecific T-Cell Engagers and Chimeric Antigen Receptor T-Cell Therapies in Glioblastoma: An Update.,Curr Oncol,2023,0 5,0,
+PMC10545511,37289981,The coming of age of liquid biopsy in neuro-oncology.,Brain,2023,5,0,
+PMC10576515,37841696,NUTMEG: A randomized phase II study of nivolumab and temozolomide versus temozolomide alone in newly diagnosed older patients with glioblastoma.,Neurooncol Adv,2023,0 2,0,
+PMC10579055,37735561,A H3K27M-targeted vaccine in adults with diffuse midline glioma.,Nat Med,2023,0,0,
+PMC10584081,37860269,Evolution and implementation of radiographic response criteria in neuro-oncology.,Neurooncol Adv,2023,0 1 5,0,
+PMC10585906,37853454,INTERCEPT H3: a multicenter phase I peptide vaccine trial for the treatment of H3-mutated diffuse midline gliomas.,Neurol Res Pract,2023,0,0,
+PMC10589172,37728779,Undetected pseudoprogressions in the CeTeG/NOA-09 trial: hints from postprogression survival and MRI analyses.,J Neurooncol,2023,0,0,
+PMC10597738,37881322,Initial Treatment of IDH-Wildtype Glioblastoma in Adults Older Than 70 Years.,Cureus,2023,1,0,
+PMC10598386,37886179,Novel therapeutic approaches for pediatric diencephalic tumors: improving functional outcomes.,Front Oncol,2023,5,0,
+PMC10611422,37899778,Quantitative analysis of <i>MGMT</i> promoter methylation in glioblastoma suggests nonlinear prognostic effect.,Neurooncol Adv,2023,2,0,
+PMC10617270,37915530,The Riddle of the Sphinx: Progress in Leptomeningeal Metastasis of Non-Small Cell Lung Cancer.,Clin Med Insights Oncol,2023,1,0,
+PMC10645466,37970206,Understanding the feasibility of chemotherapeutic and immunotherapeutic targets against non-small cell lung cancers: an update of resistant responses and recent combinatorial therapies.,Explor Target Antitumor Ther,2023,2,0,
+PMC10647618,37947611,Signaling Pathways and Therapeutic Strategies in Advanced Basal Cell Carcinoma.,Cells,2023,2 3,0,
+PMC10670467,37999099,Response Assessment in Brain Metastases Managed by Stereotactic Radiosurgery: A Reappraisal of the RANO-BM Criteria.,Curr Oncol,2023,0 1 5,0,
+PMC10690097,37126021,Efficacy of Nivolumab in Pediatric Cancers with High Mutation Burden and Mismatch Repair Deficiency.,Clin Cancer Res,2023,0 2 5,0,
+PMC10695468,38053701,Tumor treating fields for the treatment of glioblastoma: Current understanding and future perspectives.,Surg Neurol Int,2023,0,0,
+PMC10705128,38067354,"Hypofractionation in Glioblastoma: An Overview of Palliative, Definitive, and Exploratory Uses.",Cancers (Basel),2023,5,0,
+PMC10710658,,10154-PEDT-6 RETROSPECTIVE STUDY OF 12 PEDIATRIC EPENDYMOMAS TREATED AT OUR HOSPITAL,Neurooncol Adv,2023,4,0,
+PMC10711669,38089638,The Neurogenome study: Comprehensive molecular profiling to optimize treatment for Danish glioblastoma patients.,Neurooncol Adv,2023,0,0,
+PMC10722134,37819940,Phase II Trial of Nivolumab in Metastatic Rare Cancer with dMMR or MSI-H and Relation with Immune Phenotypic Analysis (the ROCK Trial).,Clin Cancer Res,2023,2,0,
+PMC10746385,38143746,The role of macrophages in gastric cancer.,Front Immunol,2023,2,0,
+PMC10751345,38152383,Standardized brain tumor imaging protocols for clinical trials: current recommendations and tips for integration.,Front Radiol,2023,0 2 4,0,
+PMC10759140,38154889,Efficacy of cell-based immunotherapies on patients with glioma: an umbrella review of systematic reviews and meta-analysis protocol.,BMJ Open,2023,0 1,0,
+PMC10761621,38093497,Advances in new targets for immunotherapy of small cell lung cancer.,Thorac Cancer,2024,3,0,
+PMC10763299,38166698,"Anlotinib alone or in combination with bevacizumab in the treatment of recurrent high-grade glioma: a prospective single-arm, open-label phase II trial.",BMC Cancer,2024,3,0,
+PMC10774964,37922690,Long term activity of vemurafenib in cancers with BRAF mutations: the ACSE basket study for advanced cancers other than BRAF&lt;sup&gt;V600&lt;/sup&gt;-mutated melanoma.,ESMO Open,2023,3,0,
+PMC10779188,38203795,Molecular Targeting of the BRAF Proto-Oncogene/Mitogen-Activated Protein Kinase (MAPK) Pathway across Cancers.,Int J Mol Sci,2024,2,0,
+PMC10785766,38221978,Comparison of volumetric and 2D-based response methods in the PNOC-001 pediatric low-grade glioma clinical trial.,Neurooncol Adv,2024,1,0,
+PMC10786446,38221913,Treating patients with platinum-sensitive extensive-stage small-cell lung cancer in a real-world setting.,Front Oncol,2023,3,0,
+PMC10803270,37978284,The type II RAF inhibitor tovorafenib in relapsed/refractory pediatric low-grade glioma: the phase 2 FIREFLY-1 trial.,Nat Med,2024,2 3 5,0,
+PMC10806026,38261164,Grading meningioma resections: the Simpson classification and beyond.,Acta Neurochir (Wien),2024,4,0,
+PMC10808151,38265522,Molecular characteristics and improved survival prediction in a cohort of 2023 ependymomas.,Acta Neuropathol,2024,3,0,
+PMC10809164,38274133,Dabrafenib plus Trametinib: A breakthrough in pediatric low-grade glioma therapy.,Health Sci Rep,2024,3,0,
+PMC10811925,38279087,PerSurge (NOA-30) phase II trial of perampanel treatment around surgery in patients with progressive glioblastoma.,BMC Cancer,2024,2,0,
+PMC10815772,38255923,Molecular Targeting of the Fibroblast Growth Factor Receptor Pathway across Various Cancers.,Int J Mol Sci,2024,2,0,
+PMC10831082,38297016,Toripalimab plus capecitabine in the treatment of patients with residual nasopharyngeal carcinoma: a single-arm phase 2 trial.,Nat Commun,2024,2,0,
+PMC10834565,38263486,Phase I study targeting newly diagnosed grade 4 astrocytoma with bispecific antibody armed T cells (EGFR BATs) in combination with radiation and temozolomide.,J Neurooncol,2024,0,0,
+PMC10834633,38253790,"Pineal anlage tumor: clinical and diagnostic features, and rationales for treatment.",J Neurooncol,2024,2,0,
+PMC10836769,37715782,NLGN4X TCR transgenic T cells to treat gliomas.,Neuro Oncol,2024,0,0,
+PMC10839779,38318180,The immunological landscape of peripheral blood in glioblastoma patients and immunological consequences of age and dexamethasone treatment.,Front Immunol,2024,4,0,
+PMC10841019,38306161,A landscape of checkpoint blockade resistance in cancer: underlying mechanisms and current strategies to overcome resistance.,Cancer Biol Ther,2024,5,0,
+PMC10850948,37823831,Combined Immunotherapy Improves Outcome for Replication-Repair-Deficient (RRD) High-Grade Glioma Failing Anti-PD-1 Monotherapy: A Report from the International RRD Consortium.,Cancer Discov,2024,0,0,
+PMC10854543,38339327,Advances in Neuro-Oncological Imaging: An Update on Diagnostic Approach to Brain Tumors.,Cancers (Basel),2024,4,0,
+PMC10860258,38347552,Molecular-guided therapy for the treatment of patients with relapsed and refractory childhood cancers: a Beat Childhood Cancer Research Consortium trial.,Genome Med,2024,2,0,
+PMC10888452,38396649,Molecular Targeting of the Phosphoinositide-3-Protein Kinase (PI3K) Pathway across Various Cancers.,Int J Mol Sci,2024,3,0,
+PMC10891097,38396134,Repeated blood-brain barrier opening with a nine-emitter implantable ultrasound device in combination with carboplatin in recurrent glioblastoma: a phase I/II clinical trial.,Nat Commun,2024,2,0,
+PMC10931797,38473776,"Glioblastoma Therapy: Past, Present and Future.",Int J Mol Sci,2024,0 1 4,0,
+PMC10946498,36866773,Advanced MR Techniques for Preoperative Glioma Characterization: Part 1.,J Magn Reson Imaging,2023,0,0,
+PMC10968688,38446596,HOXC9 characterizes a suppressive tumor immune microenvironment and integration with multiple immune biomarkers predicts response to PD-1 blockade plus chemotherapy in lung adenocarcinoma.,Aging (Albany NY),2024,2,0,
+PMC10982483,38562528,Arterial spin labeled perfusion MRI for the assessment of radiation-treated meningiomas.,Front Radiol,2024,1 4,0,
+PMC10988294,38577606,PD-1/PD-L1 Inhibitor - Related Adverse Events and Their Management in Breast Cancer.,J Cancer,2024,3,0,
+PMC10995224,38584599,"Clinical research progress of ridaforolimus (AP23573, MK8668) over the past decade: a systemic review.",Front Pharmacol,2024,2,0,
+PMC10998205,38585372,[18]F-fluoroethyl-l-tyrosine positron emission tomography for radiotherapy target delineation: Results from a Radiation Oncology credentialing program.,Phys Imaging Radiat Oncol,2024,2,0,
+PMC11003528,38596715,The outcomes measured and reported in observational studies of incidental and untreated intracranial meningioma: A systematic review.,Neurooncol Adv,2024,4,0,
+PMC11003530,38596717,The outcomes measured and reported in intracranial meningioma clinical trials: A systematic review.,Neurooncol Adv,2024,4,0,
+PMC11031404,38454126,Locoregional delivery of IL-13Rα2-targeting CAR-T cells in recurrent high-grade glioma: a phase 1 trial.,Nat Med,2024,0,0,
+PMC11033066,38615472,"A new schedule of one week on/one week off temozolomide as second-line treatment of advanced neuroendocrine carcinomas (TENEC-TRIAL): a multicenter, open-label, single-arm, phase II trial.",ESMO Open,2024,2,0,
+PMC11033465,38651109,Response assessment of GBM during immunotherapy by delayed contrast treatment response assessment maps.,Front Neurol,2024,0 5,0,
+PMC11048755,38667277,Immunotherapy of Hematological Malignancies of Human B-Cell Origin with CD19 CAR T Lymphocytes.,Cells,2024,2,0,
+PMC11048778,38672647,Advancements in Image-Based Models for High-Grade Gliomas Might Be Accelerated.,Cancers (Basel),2024,4,0,
+PMC11058423,38627876,Summary of Key Points of the Response Assessment in Neuro-Oncology (RANO) 2.0.,Korean J Radiol,2024,0 1,0,
+PMC11066921,38400780,Safety and pharmacokinetics of ONC201 (dordaviprone) administered two consecutive days per week in pediatric patients with H3 K27M-mutant glioma.,Neuro Oncol,2024,1,0,
+PMC11066928,38386699,Selective DRD2 antagonist and ClpP agonist ONC201 in a recurrent non-midline H3 K27M-mutant glioma cohort.,Neuro Oncol,2024,2,0,
+PMC11066938,38445964,ACTION: a randomized phase 3 study of ONC201 (dordaviprone) in patients with newly diagnosed H3 K27M-mutant diffuse glioma.,Neuro Oncol,2024,2,0,
+PMC11066941,38102230,H3 K27M-altered glioma and diffuse intrinsic pontine glioma: Semi-systematic review of treatment landscape and future directions.,Neuro Oncol,2024,2,0,
+PMC11066942,38219019,Treatment-associated imaging changes in newly diagnosed MGMT promoter-methylated glioblastoma undergoing chemoradiation with or without cilengitide.,Neuro Oncol,2024,0 5,0,
+PMC11067326,38706592,Case report: The effect of second-line vebreltinib treatment on a patient with advanced NSCLC harboring the MET exon 14 skipping mutation after tepotinib treatment.,Front Oncol,2024,2,0,
+PMC11078958,38719809,TLR agonists polarize interferon responses in conjunction with dendritic cell vaccination in malignant glioma: a randomized phase II Trial.,Nat Commun,2024,0,0,
+PMC11083543,38727262,A Roadmap of CAR-T-Cell Therapy in Glioblastoma: Challenges and Future Perspectives.,Cells,2024,0,0,
+PMC11093002,38751545,A narrative review of the clinical development of CDK4/6 inhibitor abemaciclib in breast cancer.,Transl Breast Cancer Res,2022,3,0,
+PMC11109328,38773224,Phase 1 dose expansion and biomarker study assessing first-in-class tumor microenvironment modulator VT1021 in patients with advanced solid tumors.,Commun Med (Lond),2024,0,0,
+PMC11127876,38795238,Fluorescein-guided surgery in high-grade gliomas: focusing on the eloquent and deep-seated areas.,J Cancer Res Clin Oncol,2024,0,0,
+PMC11131046,38445445,"Efficacy and safety of anlotinib combined with the STUPP regimen in patients with newly diagnosed glioblastoma: a multicenter, single-arm, phase II trial.",Cancer Biol Med,2024,1,0,
+PMC11135358,38813112,TARGET: A phase I/II open-label multicenter study to assess safety and efficacy of fexagratinib in patients with relapsed/refractory FGFR fusion-positive glioma.,Neurooncol Adv,2024,5,0,
+PMC11154143,38845691,Recurrent fibroblast growth factor receptor3 fusion glioblastoma treated with pemigatinib: A case report and review of the literature.,Neurooncol Adv,2024,2,0,
+PMC11171080,38893092,Targeted Therapy in Mesotheliomas: Uphill All the Way.,Cancers (Basel),2024,0,0,
+PMC11171378,38893253,Prevention of Brain Metastases: A New Frontier.,Cancers (Basel),2024,3,0,
+PMC11171490,38893252,A Phase II Trial of Bevacizumab in Patients with Recurrent/Progressive Solid Tumor Brain Metastases That Have Progressed Following Whole-Brain Radiation Therapy.,Cancers (Basel),2024,5,0,
+PMC11183411,,HGG-02. LONG-TERM EFFICACY AND SAFETY OF LAROTRECTINIB IN PEDIATRIC PATIENTS WITH TRK FUSION PRIMARY CENTRAL NERVOUS SYSTEM (CNS) TUMORS: AN UPDATED ANALYSIS,Neuro Oncol,2024,2,0,
+PMC11183475,,HGG-04. MALIGNANT GLIOMA IN L-2-HYDROXY GLUTARIC ACIDURIA; THOROUGH MOLECULAR CHARACTERIZATION OF A CASE AND LITERATURE REVIEW,Neuro Oncol,2024,2,0,
+PMC11183573,,"TRLS-17. INTERIM CLINICAL, PHARMACOKINETIC, AND TECHNICAL REPORT OF A PHASE 2 STUDY OF SONODYNAMIC THERAPY (SDT) USING SONALA-001 TOGETHER WITH MR-GUIDED LOW-INTENSITY FOCUSED ULTRASOUND (MRGFUS) IN CHILDREN WITH DIFFUSE INTRINSIC PONTINE GLIOMA (DIPG)",Neuro Oncol,2024,2,0,
+PMC11183589,,ETMR-01. BRAIN STEM TUMORS IN CHILDREN LESS THAN THREE MONTHS: CLINICAL AND RADIOLOGIC FINDINGS OF A RARE DISEASE,Neuro Oncol,2024,2,0,
+PMC11183647,,ETMR-02. CNS EMBRYONAL TUMOR WITH BRD4–LEUTX FUSION POTENTIAL NEW MOLECULAR SUBTYPE OF EMBRYONAL TUMORS IN THE FUTURE WHO CLASSIFICATION OF TUMORS OF THE CENTRAL NERVOUS SYSTEM,Neuro Oncol,2024,2,0,
+PMC11183682,,HGG-03. TRUNCATING MUTATIONS IN PPM1D COOPERATE WITH PI3K ALTERATIONS TO DRIVE PEDIATRIC DIFFUSE MIDLINE GLIOMAS,Neuro Oncol,2024,2,0,
+PMC11183700,,TRLS-16. RESULTS FROM SJDAWN: A ST JUDE CHILDREN’S RESEARCH HOSPITAL PHASE 1 STUDY EVALUATING MOLECULARLY DRIVEN DOUBLET THERAPIES FOR ALL CHILDREN WITH REFRACTORY OR RECURRENT CENTRAL NERVOUS SYSTEM (CNS) MALIGNANT NEOPLASMS AND YOUNG ADULTS WITH SHH MEDULLOBLASTOMA,Neuro Oncol,2024,2,0,
+PMC11183753,,TRLS-15. “TAZNI”: A PHASE I/II COMBINATION TRIAL OF TAZEMETOSTAT WITH NIVOLUMAB AND IPILIMUMAB FOR CHILDREN WITH INI1-NEGATIVE OR SMARCA4-DEFICIENT TUMORS (NCT05407441),Neuro Oncol,2024,2,0,
+PMC11183810,,TRLS-13. MULTI-OMICS AND FUNCTIONAL PRECISION MEDICINE FOR NEWLY DIAGNOSED AND RECURRENT PEDIATRIC CENTRAL NERVOUS SYSTEM TUMORS,Neuro Oncol,2024,2,0,
+PMC11183946,,HGG-05. GLUCOSE CONJUGATION FOR THE SPECIFIC TARGETING AND TREATMENT OF GLIOBLASTOMA,Neuro Oncol,2024,2,0,
+PMC11184094,,TRLS-10. CLINICAL TRIAL IN PROGRESS - CONNECT2007: PHASE I/II STUDY OF LUTATHERA IN PATIENTS WITH RECURRENT AND/OR PROGRESSIVE HIGH-GRADE CENTRAL NERVOUS SYSTEM (CNS) TUMORS AND MENINGIOMAS THAT DEMONSTRATE UPTAKE ON DOTATATE PET,Neuro Oncol,2024,2,0,
+PMC11186762,38710951,Pemigatinib in previously treated solid tumors with activating FGFR1-FGFR3 alterations: phase 2 FIGHT-207 basket trial.,Nat Med,2024,2,0,
+PMC11186787,38760585,A prognostic neural epigenetic signature in high-grade glioma.,Nat Med,2024,4,0,
+PMC11194681,38923198,Adaption of neurosurgical resection patterns for pediatric low-grade glioma spanning two decades-Report from the German LGG-studies 1996-2018.,Cancer Med,2024,2,0,
+PMC11201798,38927947,Does 5-ALA Fluorescence Microscopy Improve Complete Resectability in Cerebral/Cerebellar Metastatic Surgery? A Retrospective Data Analysis from a Cranial Center.,Cancers (Basel),2024,4,0,
+PMC11203521,38928445,Recurrent Glioblastoma-Molecular Underpinnings and Evolving Treatment Paradigms.,Int J Mol Sci,2024,0,0,
+PMC11207016,38931350,Isocitrate Dehydrogenase Inhibitors in Glioma: From Bench to Bedside.,Pharmaceuticals (Basel),2024,2,0,
+PMC11212747,38948420,Eribulin in breast cancer: Current insights and therapeutic perspectives.,World J Exp Med,2024,3,0,
+PMC11235021,39886516,NISCAHN: a phase II trial of nivolumab in patients with salivary gland carcinoma (Unicancer ORL-08).,BMJ Oncol,2023,3,0,
+PMC11251740,38994761,Targeting drug resistance in glioblastoma (Review).,Int J Oncol,2024,0,0,
+PMC11270760,39054430,"A randomized, open-label, phase 3 trial of pembrolizumab plus epacadostat versus sunitinib or pazopanib as first-line treatment for metastatic renal cell carcinoma (KEYNOTE-679/ECHO-302).",BMC Cancer,2024,2 3,0,
+PMC11271101,39043042,"Advances in Molecular Pathology, Diagnosis and Treatment of Spinal Cord Astrocytomas.",Technol Cancer Res Treat,2024,5,0,
+PMC11274528,39071735,Diffuse low-grade glioma: What is the optimal linear measure to assess tumor growth?,Neurooncol Adv,2024,1,0,
+PMC11282846,39068399,Clinical evaluation of resection of functional area gliomas guided by intraoperative 3.0 T MRI combined with functional MRI navigation.,BMC Surg,2024,5,0,
+PMC11300023,38743009,"Resistance, rebound, and recurrence regrowth patterns in pediatric low-grade glioma treated by MAPK inhibition: A modified Delphi approach to build international consensus-based definitions-International Pediatric Low-Grade Glioma Coalition.",Neuro Oncol,2024,0,0,
+PMC11305258,39018589,Phase II study of brigatinib in patients with ROS1 fusion-positive non-small-cell lung cancer: the Barossa study.,ESMO Open,2024,2,0,
+PMC11305939,38771986,Phase I Trial of GD2.CART Cells Augmented With Constitutive Interleukin-7 Receptor for Treatment of High-Grade Pediatric CNS Tumors.,J Clin Oncol,2024,0 5,0,
+PMC11313601,35108039,Multiple approaches converge on three biological subtypes of meningioma and extract new insights from published studies.,Sci Adv,2022,4,0,
+PMC11318670,39133222,The pathogenic role of retinoid nuclear receptor signaling in cancer and metabolic syndromes.,J Exp Med,2024,2,0,
+PMC11324882,39143272,Comprehensive genetic profiling and molecularly guided treatment for patients with primary CNS tumors.,NPJ Precis Oncol,2024,4,0,
+PMC11330232,38924338,Intraoperative rapid molecular diagnosis aids glioma subtyping and guides precise surgical resection.,Ann Clin Transl Neurol,2024,4,0,
+PMC11341661,39105956,"Imaging timing after surgery for glioblastoma: an evaluation of practice in Great Britain and Ireland (INTERVAL-GB)- a multi-centre, cohort study.",J Neurooncol,2024,5,0,
+PMC11358815,39211521,Phase 1 study of concomitant tumor treating fields and temozolomide chemoradiation for newly diagnosed glioblastoma.,Neurooncol Adv,2024,3,0,
+PMC11371084,38810175,Beyond Clinical Trials: Understanding Neurotrophic Tropomyosin Receptor Kinase Inhibitor Challenges and Efficacy in Real-World Pediatric Oncology.,JCO Precis Oncol,2024,2,0,
+PMC11391644,39267182,"Proceedings of ICIS SGCR-WIRES 2024, held jointly with the 23rd International Cancer Imaging Society Annual Conference, collaborating with the Singapore Radiological Society and College of Radiologists Singapore.",Cancer Imaging,2024,5,0,
+PMC11408449,,ECR 2024 Book of Abstracts,Insights Imaging,2024,3,0,
+PMC11419878,39318678,Systemic inflammatory markers and volume of enhancing tissue on post-contrast T1w MRI images in differentiating true tumor progression from pseudoprogression in high-grade glioma.,Clin Transl Radiat Oncol,2024,0 5,0,
+PMC11433106,39338183,Systematic Review and Clinical Insights: The Role of the Ketogenic Diet in Managing Glioblastoma in Cancer Neuroscience.,J Pers Med,2024,5,0,
+PMC11447990,39358739,Re-irradiation of anaplastic meningioma: higher dose and concomitant Bevacizumab may improve progression-free survival.,Radiat Oncol,2024,0 4,0,
+PMC11449070,38902944,Leptomeningeal metastases from solid tumors: A Society for Neuro-Oncology and American Society of Clinical Oncology consensus review on clinical management and future directions.,Neuro Oncol,2024,3,0,
+PMC11450402,39371261,"Lisavanbulin (BAL101553), a novel microtubule inhibitor, plus radiation in patients with newly diagnosed, MGMT promoter unmethylated glioblastoma.",Neurooncol Adv,2024,2,0,
+PMC11460742,38984633,Patient-reported outcomes in neuro-oncology.,Curr Opin Oncol,2024,4,0,
+PMC11462364,39386927,Clinical and translational advances in primary brain tumor therapy with a focus on glioblastoma-A comprehensive review of the literature.,World Neurosurg X,2024,4,0,
+PMC11467015,38662171,SEOM-GEINO clinical guidelines for grade 2 gliomas (2023).,Clin Transl Oncol,2024,2,0,
+PMC11477105,39408897,"Review of Novel Surgical, Radiation, and Systemic Therapies and Clinical Trials in Glioblastoma.",Int J Mol Sci,2024,0,0,
+PMC11489198,39422764,Dynamics of tumor in situ fluid circulating tumor DNA in recurrent glioblastomas forecasts treatment efficacy of immune checkpoint blockade coupled with low-dose bevacizumab.,J Cancer Res Clin Oncol,2024,0,0,
+PMC11498213,39441930,"Multiomic and clinical analysis of multiply recurrent meningiomas reveals risk factors, underlying biology, and insights into evolution.",Sci Adv,2024,4,0,
+PMC11505494,39457569,<i>CDKN2A</i> Homozygous Deletion Is a Stronger Predictor of Outcome than <i>IDH1/2</i>-Mutation in CNS WHO Grade 4 Gliomas.,Biomedicines,2024,4,0,
+PMC11511697,39145885,Role of surgery in the treatment of pediatric low-grade glioma with various degrees of brain stem involvement.,Childs Nerv Syst,2024,0,0,
+PMC11521787,39479020,Efficacy and safety of Atractylodes macrocephala-containing traditional Chinese medicine combined with neoadjuvant chemotherapy in the treatment of advanced gastric cancer: a systematic evaluation and meta-analysis.,Front Oncol,2024,2,0,
+PMC11527384,39058972,"Vebreltinib for Advanced Non-Small Cell Lung Cancer Harboring c-Met Exon 14 Skipping Mutation: A Multicenter, Single-Arm, Phase II KUNPENG Study.",J Clin Oncol,2024,2 3,0,
+PMC11538134,39207625,Focused ultrasound-mediated enhancement of blood-brain barrier permeability for brain tumor treatment: a systematic review of clinical trials.,J Neurooncol,2024,5,0,
+PMC11538140,39214934,Response to correspondence on an exploratory prospective phase II study of preoperative neoadjuvant bevacizumab and temozolomide for newly diagnosed glioblastoma.,J Neurooncol,2024,0,0,
+PMC11538236,39316318,Ethnicity in neuro-oncology research: How are we doing and how can we do better?,J Neurooncol,2024,2,0,
+PMC11543223,39525789,"Safety, efficacy, and side effects of sodium fluorescein-aided resection of glioblastoma: a quasi-experimental study.",Ann Med Surg (Lond),2024,5,0,
+PMC11544807,39518080,Histology Agnostic Drug Development: An Updated Review.,Cancers (Basel),2024,2,0,
+PMC11544870,39518074,Evolution of Molecular Biomarkers and Precision Molecular Therapeutic Strategies in Glioblastoma.,Cancers (Basel),2024,1,0,
+PMC11554526,39534096,"Treatment of brain metastases from non-small cell lung cancer: preclinical, clinical, and translational research.",Front Oncol,2024,2,0,
+PMC11555183,39534873,Exploring resistance to immune checkpoint inhibitors and targeted therapies in melanoma.,Cancer Drug Resist,2024,3,0,
+PMC11572187,38695479,LEAP-014: first-line lenvatinib + pembrolizumab + chemotherapy in advanced/metastatic esophageal squamous cell carcinoma.,Future Oncol,2024,2,0,
+PMC11587836,39572979,Pre-radiation Nivolumab plus ipilimumab in patients with newly diagnosed high-grade gliomas.,Oncoimmunology,2024,0,0,
+PMC11605543,,"10312- ACT-20 A GLOBAL, RANDOMIZED, DOUBLE-BLINDED, PHASE 3 STUDY OF VORASIDENIB VERSUS PLACEBO IN PATIENTS WITH ADULT-TYPE DIFFUSE GLIOMA WITH AN IDH1/2 MUTATION (INDIGO): JAPAN SUBGROUP ANALYSIS",Neurooncol Adv,2024,2,0,
+PMC11605554,,10305- ACT-17 EFFECTIVENESS OF DABRAFENIB AND TRAMETINIB IN PATIENTS WITH GLIOMA WITH MUTATION OF BRAF V600E: A SINGLE CENTER ANALYSIS.,Neurooncol Adv,2024,2,0,
+PMC11605632,,10253- ACT-16 OUTCOMES OF MAINTENANCE THERAPY USING TUMOR TREATING FIELDS (TTF) FOR GLIOBLASTOMA AND CHARACTERISTICS FOR CONTINUATION OF TTF MAINTENANCE THERAPY,Neurooncol Adv,2024,2,0,
+PMC11605638,,"10309- ACT-18 A PHASE 1, RANDOMIZED, PERIOPERATIVE TRIAL OF VORASIDENIB AND IVOSIDENIB IN DIFFUSE GLIOMA WITH AN IDH1 MUTATION: UPDATED RESULTS",Neurooncol Adv,2024,2,0,
+PMC11606645,39620200,"Watch-and-wait approach versus adjuvant treatment after radical awake resection in selected adult-type grade 3 gliomas, <i>isocitrate dehydrogenase</i> mutant: A case-matched cohort.",Neurooncol Adv,2024,2 4,0,
+PMC11618513,39511841,Phenotypic and epigenetic heterogeneity in FGFR2-fused glial and glioneuronal tumours.,Neuropathol Appl Neurobiol,2024,2 4,0,
+PMC11626419,39648937,Predicting glioblastoma progression using MR diffusion tensor imaging: A systematic review.,J Neuroimaging,2025,1 5,0,
+PMC11630048,39659835,Magnetic resonance imaging and o-(2-[<sup>18</sup>F]fluoroethyl)-l-tyrosine positron emission tomography for early response assessment of nivolumab and bevacizumab in patients with recurrent high-grade astrocytic glioma.,Neurooncol Adv,2024,0,0,
+PMC11632829,39664679,Postoperative NEOadjuvant TEMozolomide followed by chemoradiotherapy versus upfront chemoradiotherapy for glioblastoma multiforme (NEOTEM) trial: Interim results.,Neurooncol Adv,2024,5,0,
+PMC11634813,39669560,"A comprehensive neuroimaging review of the primary and metastatic brain tumors treated with immunotherapy: current status, and the application of advanced imaging approaches and artificial intelligence.",Front Immunol,2024,0 4 5,0,
+PMC11645851,39555661,Multi-indication Evidence Synthesis in Oncology Health Technology Assessment: Meta-analysis Methods and Their Application to a Case Study of Bevacizumab.,Med Decis Making,2025,2,0,
+PMC11647205,39437010,First-in-Human Dose-Escalation Study of the First-in-Class PDE3A-SLFN12 Complex Inducer BAY 2666605 in Patients with Advanced Solid Tumors Coexpressing SLFN12 and PDE3A.,Clin Cancer Res,2024,2,0,
+PMC11662161,39713041,Phase II trial of blood-brain barrier permeable peptide-paclitaxel conjugate ANG1005 in patients with recurrent high-grade glioma.,Neurooncol Adv,2024,2,0,
+PMC11662448,39707189,Long-term survival after local immunotherapy for malignant gliomas: a retrospective study with 20 years follow-up.,BMC Immunol,2024,0 5,0,
+PMC11683675,39741746,Assessing Glioblastoma Treatment Response Using Machine Learning Approach Based on Magnetic Resonance Images Radiomics: An Exploratory Study.,Health Sci Rep,2025,0 1,0,
+PMC11685579,39737895,Neoadjuvant anti-PD1 immunotherapy for surgically accessible recurrent glioblastoma: clinical and molecular outcomes of a stage 2 single-arm expansion cohort.,Nat Commun,2024,0,0,
+PMC11687058,39736544,"Proton therapy versus conventional radiotherapy for the treatment of cavernous sinus benign meningioma, a randomized controlled phase III study protocol (COG-PROTON-01).",BMC Cancer,2024,2 4,0,
+PMC11695381,39432026,"A multi-center, clinical analysis of IDH-mutant gliomas, WHO Grade 4: implications for prognosis and clinical trial design.",J Neurooncol,2025,0,0,
+PMC11705068,39781345,Elevated Serum IL-6 as a Negative Prognostic Biomarker in Glioblastoma: Integrating Bioinformatics and Clinical Validation.,J Cancer,2025,0 5,0,
+PMC11715468,39802524,Optimizing Treatment of <i>BRAF</i>V600E-Mutant Metastatic NSCLC With Encorafenib and Binimetinib: A Practical Resource for Advanced Practice Providers.,J Adv Pract Oncol,2024,2,0,
+PMC11718879,39796697,Therapeutic Approaches for Advanced Basal Cell Carcinoma: A Comprehensive Review.,Cancers (Basel),2024,2,0,
+PMC11742426,39830019,Patient-derived xenograft model in cancer: establishment and applications.,MedComm (2020),2025,2,0,
+PMC11743790,39828715,Dual targeting PD-L1 and 4-1BB to overcome dendritic cell-mediated lenalidomide resistance in follicular lymphoma.,Signal Transduct Target Ther,2025,3,0,
+PMC11744104,39839007,Enhancement of the nontumor component in newly diagnosed glioblastoma as a more accurate predictor of local recurrence location: a multicenter study.,Quant Imaging Med Surg,2025,5,0,
+PMC11744556,39765271,First-in-Human Trial of Photodynamic Therapy for Spinal Cord Malignant Astrocytoma: Study Protocol.,Neurospine,2024,2,0,
+PMC11766042,39860529,Safety of Cerebral Intra-Arterial Chemotherapy for the Treatment of Malignant Brain Tumours.,J Clin Med,2025,1,0,
+PMC11773215,39877554,SPIRIT-DEFINE explanation and elaboration: recommendations for enhancing quality and impact of early phase dose-finding clinical trials protocols.,EClinicalMedicine,2025,2,0,
+PMC11773960,39871343,Management of asynchronous multifocal adult glioblastoma with loss of BRAF&lt;sup&gt;V600E&lt;/sup&gt; -mutant clonality: a case report.,Acta Neuropathol Commun,2025,0,0,
+PMC11781042,39881369,Neurocognitive impact of different irradiation modalities for patients with grade I-II skull base meningioma: a prospective multi-arm cohort study (CANCER COG).,Radiat Oncol,2025,4,0,
+PMC11785342,39888865,Impact of re-operation on progression-free survival in patients with recurrent GBM: Experience in a tertiary referral center.,PLoS One,2025,1,0,
+PMC11788648,39625867,Clinical Characteristics and Outcomes of Central Nervous System Tumors Harboring NTRK Gene Fusions.,Clin Cancer Res,2025,2,0,
+PMC11795303,39911703,"Ivosidenib for the treatment of IDH1-mutant glioma, grades 2-4: Tolerability, predictors of response, and outcomes.",Neurooncol Adv,2025,0,0,
+PMC11802698,39912992,A retrospective comparison of active surveillance to stereotactic radiosurgery for the management of elderly patients with an incidental meningioma.,Acta Neurochir (Wien),2025,4,0,
+PMC11807326,39923105,Preoperative prediction of IDH genotypes and prognosis in adult-type diffuse gliomas: intratumor heterogeneity habitat analysis using dynamic contrast-enhanced MRI and diffusion-weighted imaging.,Cancer Imaging,2025,0,0,
+PMC11809958,39959385,Second-Generation Wide-Field Visualization Devices for 5-ALA-Induced Fluorescence and Concepts for Validation in Neurosurgery-A Systematic Review.,Neurosurg Pract,2023,2,0,
+PMC11815343,39944054,A single-arm phase 2 study of abemaciclib in adult patients with recurrent grade 3 oligodendroglioma.,Neurooncol Adv,2025,0 3,0,
+PMC11815451,39929517,"Low &amp; Anaplastic Grade Glioma Umbrella Study of MOlecular Guided TherapieS (LUMOS-2): study protocol for a phase 2, prospective, multicentre, open-label, multiarm, biomarker-directed, signal-seeking, umbrella, clinical trial for recurrent IDH mutant, grade 2/3 glioma.",BMJ Open,2025,0 2,0,
+PMC11816167,39941829,Immune Resistance in Glioblastoma: Understanding the Barriers to ICI and CAR-T Cell Therapy.,Cancers (Basel),2025,0,0,
+PMC11825507,39514826,"ReNeu: A Pivotal, Phase IIb Trial of Mirdametinib in Adults and Children With Symptomatic Neurofibromatosis Type 1-Associated Plexiform Neurofibroma.",J Clin Oncol,2025,2,0,
+PMC11835441,39442927,CIC/ATXN1-rearranged tumors in the central nervous system are mainly represented by sarcomas: A comprehensive clinicopathological and epigenetic series.,Brain Pathol,2025,2,0,
+PMC11841068,39981134,Potentiating intratumoral therapy with immune checkpoint inhibitors: shifting the paradigm of multimodality therapeutics.,Immunooncol Technol,2025,2,0,
+PMC11843818,39979825,The ATLAS/NOA-29 study protocol: a phase III randomized controlled trial of anterior temporal lobectomy versus gross-total resection in newly-diagnosed temporal lobe glioblastoma.,BMC Cancer,2025,0,0,
+PMC11852837,40002479,Response Assessment in Long-Term Glioblastoma Survivors Using a Multiparametric MRI-Based Prediction Model.,Brain Sci,2025,0,0,
+PMC11865786,40010843,"APPROACH: Analysis of Proton versus Photon Radiotherapy in Oligodendroglioma and Assessment of Cognitive Health - study protocol paper for a phase III multicentre, open-label randomised controlled trial.",BMJ Open,2025,4,0,
+PMC11872794,40025673,Study Protocol of a Prospective Phase 2 Study of Chlorophyllin for the Management of Brain Radionecrosis in Patients With Diffuse Glioma (CHROME).,Cancer Med,2025,0,0,
+PMC11875482,41383110,"Assessing patient risk, benefit, and outcomes in drug development: a decade of vemurafenib clinical trials.",Melanoma Manag,2025,3,0,
+PMC11883343,40051661,A comparative study of preclinical and clinical molecular imaging response to EGFR inhibition using osimertinib in glioblastoma.,Neurooncol Adv,2025,0,0,
+PMC11889265,40055350,"Convection enhanced delivery of Rhenium (&lt;sup&gt;186&lt;/sup&gt;Re) Obisbemeda (&lt;sup&gt;186&lt;/sup&gt;RNL) in recurrent glioma: a multicenter, single arm, phase 1 clinical trial.",Nat Commun,2025,5,0,
+PMC11893651,39527264,FET PET to differentiate between post-treatment changes and recurrence in high-grade gliomas: a single center multidisciplinary clinic controlled study.,Neuroradiology,2025,0,0,
+PMC11893761,40065106,A nationwide comprehensive genomic profiling and molecular tumor board platform for patients with advanced cancer.,NPJ Precis Oncol,2025,2,0,
+PMC11898451,40075702,Trends in Efficacy Endpoints in Phase II Glioblastoma Trials: A Regulatory Science Analysis (FY2020-FY2022).,Cancers (Basel),2025,0,0,
+PMC11907103,40092297,Metabolic mechanisms of immunotherapy resistance.,Explor Target Antitumor Ther,2025,2,0,
+PMC11926108,40113789,New approaches to targeted drug therapy of intracranial tumors.,Cell Death Discov,2025,4,0,
+PMC11934552,40134851,"Phase 1 trial of hypofractionated stereotactic re-irradiation in combination with nivolumab, ipilimumab, and bevacizumab for recurrent high-grade gliomas.",Neurooncol Adv,2025,0,0,
+PMC11940218,40149267,Updates in Diagnostic Techniques and Experimental Therapies for Diffuse Intrinsic Pontine Glioma.,Cancers (Basel),2025,5,0,
+PMC11953289,40155657,Duchenne muscular dystrophy gene product expression is associated with survival in head and neck squamous cell carcinoma.,Sci Rep,2025,2,0,
+PMC11955384,40015559,A Radiologist's Guide to IDH-Wildtype Glioblastoma for Efficient Communication With Clinicians: Part II-Essential Information on Post-Treatment Imaging.,Korean J Radiol,2025,0 5,0,
+PMC11965705,40182139,Pancreatic Cancer: Pathogenesis and Clinical Studies.,MedComm (2020),2025,2 3,0,
+PMC11987271,40217422,Epitranscriptomic analysis reveals clinical and molecular signatures in glioblastoma.,Acta Neuropathol Commun,2025,5,0,
+PMC12013038,40259322,Current progress and remaining challenges of peptide-drug conjugates (PDCs): next generation of antibody-drug conjugates (ADCs)?,J Nanobiotechnology,2025,2,0,
+PMC12026134,40277764,Canadian Expert Consensus Recommendations for the Diagnosis and Management of Glioblastoma: Results of a Delphi Study.,Curr Oncol,2025,1,0,
+PMC12034766,40289138,"Improved overall survival in an anti-PD-L1 treated cohort of newly diagnosed glioblastoma patients is associated with distinct immune, mutation, and gut microbiome features: a single arm prospective phase I/II trial.",Nat Commun,2025,0,0,
+PMC12037860,40295505,Investigative needle core biopsies support multimodal deep-data generation in glioblastoma.,Nat Commun,2025,5,0,
+PMC12040991,39998722,The association between postoperative photon radiotherapy dose and disease control and salvage treatment in pediatric and adolescent ependymoma: a multi-institutional investigation.,J Neurooncol,2025,2,0,
+PMC12055261,40307201,Frequently Asked Questions on Imaging in Chimeric Antigen Receptor T-Cell Therapy Clinical Trials.,Korean J Radiol,2025,0 1,0,
+PMC12062216,40341184,Systematic review and epistemic meta-analysis to advance binomial AI-radiomics integration for predicting high-grade glioma progression and enhancing patient management.,Sci Rep,2025,5,0,
+PMC12077705,40367064,From manual clinical criteria to machine learning algorithms: Comparing outcome endpoints derived from diverse electronic health record data modalities.,PLOS Digit Health,2025,1,0,
+PMC12083231,39492786,Development and validation of a clinical risk model for postoperative outcome in newly diagnosed glioblastoma: A report of the RANO resect group.,Neuro Oncol,2025,0,0,
+PMC12106581,40063186,Bevacizumab in recurrent glioblastoma: does dose matter? Our monocentric and comparative experience.,J Neurooncol,2025,0 4,0,
+PMC12114623,40430842,Drug Combinations Targeting FAK and MEK Overcomes Tumor Heterogeneity in Glioblastoma.,Pharmaceutics,2025,3,0,
+PMC12114780,40430547,Game Changers: Blockbuster Small-Molecule Drugs Approved by the FDA in 2024.,Pharmaceuticals (Basel),2025,2,0,
+PMC12119728,39915301,A hybrid [&lt;sup&gt;18&lt;/sup&gt;F]fluoropivalate PET-multiparametric MRI to detect and characterise brain tumour metastases based on a permissive environment for monocarboxylate transport.,Eur J Nucl Med Mol Imaging,2025,5,0,
+PMC12121717,40444102,"Defining the recommended gray zone in O6-methylguanine-DNA methyltransferase promoter methylation pyrosequencing reporting: A robust, translatable method to implement new EANO guidelines.",Neurooncol Adv,2025,3,0,
+PMC12137981,40486843,SAE1 promotes tumor cell malignancy &lt;i&gt;via&lt;/i&gt; SUMOylation and liquid-liquid phase separation facilitated nuclear export of p27.,Acta Pharm Sin B,2025,2,0,
+PMC12145909,39886924,NF2 loss-of-function and hypoxia drive radiation resistance in grade 2 meningiomas.,J Natl Cancer Inst,2025,4,0,
+PMC12148735,40403387,"Phase II study of elraglusib (9-ING-41), a GSK-3β inhibitor, in combination with gemcitabine plus nab-paclitaxel in previously untreated metastatic pancreatic cancer.",ESMO Open,2025,3,0,
+PMC12153865,40507329,Immunotherapy for High-Grade Gliomas.,Cancers (Basel),2025,5,0,
+PMC12163242,,Publication Only,Hemasphere,2025,2 3,0,
+PMC12166116,40515475,"A phase II, multicenter, single-arm study of pemigatinib in patients with metastatic or unresectable colorectal cancer harboring FGFR alterations.",Oncologist,2025,2,0,
+PMC12175455,40528226,[&lt;sup&gt;18&lt;/sup&gt;F]FET PET-Guided management of pseudoprogression in glioblastoma (FET POPPING): the study protocol for a diagnostic randomized clinical trial.,Trials,2025,2,0,
+PMC12178318,40536766,First-in-human phase 1 study of KHK2455 monotherapy and in combination with mogamulizumab in patients with advanced solid tumors.,Cancer,2025,3,0,
+PMC12187376,39700439,Radiographic and visual response to the type II RAF inhibitor tovorafenib in children with relapsed/refractory optic pathway glioma in the FIREFLY-1 trial.,Neuro Oncol,2025,2 3,0,
+PMC12191156,40563688,"Peptide Receptor Radionuclide Therapy in Patients with Advanced, Recurrent or Progressive Meningioma: An Updated Systematic Review and Meta-Analysis.",Cancers (Basel),2025,4,0,
+PMC12199333,40575419,Second-line temozolomide in first recurrent MGMT-methylated glioblastoma after lomustine/temozolomide: Efficacy and safety.,Neurooncol Adv,2025,0,0,
+PMC12204399,40536268,The present and future of precision oncology and tumor-agnostic therapeutic approaches.,Oncologist,2025,2,0,
+PMC12204918,40576713,Tissue-agnostic biomarkers in solid tumors: current approvals and emerging candidates.,Cancer Metastasis Rev,2025,3,0,
+PMC12206845,40589633,Cancer immunotherapy nursing care from 2004 to 2023: a bibliometric analysis.,Front Oncol,2025,2,0,
+PMC12224736,40598793,Comparative efficacy of glioma treatment strategies: an umbrella review of meta-analyses.,Ann Med,2025,5,0,
+PMC12226249,40620486,Advances in Cellular Immune Theranostic Approaches for Glioblastoma: Current Trends and Future Directions.,Cancer Innov,2025,0,0,
+PMC12232909,40626039,Chimeric antigen receptor (CAR)-T-cell therapy for glioblastoma: what can we learn from the early clinical trials? A systematic review.,Neurooncol Adv,2025,0,0,
+PMC12238367,40325148,Prognostic significance of circulating tumor DNA alterations in advanced renal cell carcinoma from SCRUM-Japan MONSTAR-SCREEN: a nationwide genomic profiling project.,Br J Cancer,2025,2,0,
+PMC12238723,40636285,"Phase I Clinical Trial of CVL218, a Novel PARP1/2 Inhibitor, in Patients with Advanced Solid Tumors.",MedComm (2020),2025,3,0,
+PMC12254024,40656375,Zap-X Radiosurgery for Skull Base Meningiomas: A Long-Term Follow-Up Case Report.,Cureus,2025,4,0,
+PMC12263762,40426008,Clinical and radiological features of pseudoprogression in brain tumors treated with immune checkpoint inhibitors.,J Neurooncol,2025,0,0,
+PMC12270984,40676413,ECR 2025 Book of Abstracts.,Insights Imaging,2025,2 4 5,0,
+PMC12272415,40686741,Clinical Outcomes After Proton Therapy Reirradiation for Recurrent Malignant Glioma: Analysis From the Prospective Proton Collaborative Group Registry.,Adv Radiat Oncol,2025,2,0,
+PMC12305673,40735070,Immunotherapy in Glioblastoma: An Overview of Current Status.,Clin Pharmacol,2025,0 3 5,0,
+PMC12309718,39842935,"The clinical and molecular landscape of diffuse hemispheric glioma, H3 G34-mutant.",Neuro Oncol,2025,2,0,
+PMC12311286,39674575,Identifying the best treatment choice for relapsing/refractory glioblastoma: a systematic review with multiple Bayesian network meta-analyses.,Oncologist,2025,1,0,
+PMC12323224,40759981,Regorafenib versus local standard of care in patients with grade 2-3 meningioma no longer eligible for loco-regional treatments: a phase II randomized controlled trial (the MIRAGE study).,Trials,2025,4,0,
+PMC12340397,40799619,Profiles of survival prediction in glioblastoma.,Brain Spine,2025,1,0,
+PMC12346044,40805123,Predictive Biomarkers for Immunotherapy in Endometrial Carcinoma.,Cancers (Basel),2025,2,0,
+PMC12346804,40804946,"Multidisciplinary, Clinical Assessment of Accelerated Deep-Learning MRI Protocols at 1.5 T and 3 T After Intracranial Tumor Surgery and Their Influence on Residual Tumor Perception.",Diagnostics (Basel),2025,0,0,
+PMC12349768,40814431,Core Outcome Sets for Meningioma In Clinical studies (COSMIC): An international patient and healthcare professional consensus for research studies.,Neurooncol Pract,2025,4,0,
+PMC12351156,40808295,Lenvatinib plus pembrolizumab for patients with previously treated select solid tumors: Results from the phase 2 LEAP-005 study recurrent glioblastoma cohort.,Cancer,2025,2,0,
+PMC12355770,40813655,Adaptive cohort design and LAT1 expression scale: study protocol for a Phase 2a trial of QBS72S in breast cancer brain metastases.,BMC Cancer,2025,0 5,0,
+PMC12365545,40440184,First-line serplulimab plus chemotherapy in extensive-stage small-cell lung cancer: Updated results and biomarker analysis from the ASTRUM-005 randomized clinical trial.,Cancer Commun (Lond),2025,2 3,0,
+PMC12367476,40852475,The role of FET-PET in patient selection and response assessment for reirradiation in recurrent glioblastoma.,Front Oncol,2025,0 1,0,
+PMC12375552,40860841,Clinical characteristics and surgical approach for pituitary granular cell tumors: a case series of six patients and literature review.,Front Oncol,2025,2,0,
+PMC12398733,,9 D-SERINE FACILITATES AGGRESSIVE MIGRATION AND STEMNESS OF RECURRENT GLIOBLASTOMA CELLS BY INTERACTING WITH HOST ENDOTHELIAL CELLS,Neurooncol Adv,2025,4,0,
+PMC12410358,40917884,Comparative efficacy and safety of therapeutic strategies for EGFRvIII positive recurrent glioblastoma.,iScience,2025,1,0,
+PMC12417820,40237561,FOXR2 activation is not exclusive of CNS neuroblastoma.,Neuro Oncol,2025,0,0,
+PMC12418592,40933036,Cellular immunotherapies for central nervous system cancers.,Neurooncol Adv,2025,5,0,
+PMC12420710,40745077,Recurrent meningioma treated with boron neutron capture therapy: a feasibility study with dosimetric and clinical correlates.,J Neurooncol,2025,4,0,
+PMC12420741,40760312,"The concept, intention, and evaluation of the term treatment-refractory meningioma.",J Neurooncol,2025,4,0,
+PMC12420753,40702387,Clinical and neuropathological criteria for distinguishing between IDH-mutant astrocytomas of WHO grade 2 and 3.,J Neurooncol,2025,0,0,
+PMC12425978,40949165,IDH mutant high-grade gliomas.,Front Mol Neurosci,2025,0,0,
+PMC12428336,40941003,Integrating Radiomics and Artificial Intelligence (AI) in Stereotactic Body Radiotherapy (SBRT)/Stereotactic Radiosurgery (SRS): Predictive Tools for Tailored Cancer Care.,Cancers (Basel),2025,4,0,
+PMC12440771,40969260,Challenges and breakthroughs: current landscape and future prospects of CAR-T cell therapy clinical trials for solid tumors.,Front Oncol,2025,2,0,
+PMC12445679,40980453,Assessing the clinical benefit from medical therapies in CNS malignancies: Refining the ESMO Magnitude of Clinical Benefit Scale and the ASCO Value Framework.,Neurooncol Adv,2025,0 4,0,
+PMC12448867,39935398,Automated longitudinal treatment response assessment of brain tumors: A systematic review.,Neuro Oncol,2025,0 1,0,
+PMC12451267,40989107,Reprogramming the tumor microenvironment: synergistic mechanisms of antibody-drug conjugates and immune checkpoint inhibitors.,Antib Ther,2025,2,0,
+PMC12458579,41000272,Prediction of progression-free and overall survival following temozolomide chemoradiation using FET PET-based parameters including radiomics in patients with glioblastoma.,Neurooncol Adv,2025,5,0,
+PMC12460052,40795887,Assessment of prognostic value and development of predictive model for prolonged lymphopenia in patients with glioblastoma following chemoradiotherapy.,J Radiat Res,2025,0,0,
+PMC12467656,41007699,"Radiotherapy in Glioblastoma Multiforme: Evolution, Limitations, and Molecularly Guided Future.",Biomedicines,2025,0 5,0,
+PMC12467936,41007844,Artificial Intelligence in the Diagnosis and Treatment of Brain Gliomas.,Biomedicines,2025,5,0,
+PMC12468139,41002586,A Retrospective Study on Prognostic Factors and Systemic Treatments of Refractory Meningiomas.,Curr Oncol,2025,4,0,
+PMC12468467,41008886,The Prognostic Value of a Nomogram Model Based on Tumor Immune Markers and Clinical Factors for Adult Primary Glioma.,Cancers (Basel),2025,2,0,
+PMC12468851,41008893,Chronic Liver Disease Associated Cholangiocarcinoma: Genomic Insights and Precision Therapeutic Strategies.,Cancers (Basel),2025,2,0,
+PMC12468866,41008791,"Triangulating Timing, Tropism and Burden of Sarcoma Metastases: Toward Precision Surveillance and Therapy in a Real-World-Time Cohort.",Cancers (Basel),2025,2,0,
+PMC12470444,41010757,Evaluation of Clinical Outcome and Survival Under Application of Various Therapies at First Recurrence in Patients with Glioblastoma.,J Clin Med,2025,5,0,
+PMC12472684,41011257,Survival and Radiotherapy-Related Adverse Events in Patients Receiving Radiotherapy and Concurrent Metformin: A Systematic Review and Meta-Analysis of Randomised Controlled Trials and Cohort Studies.,Pharmaceuticals (Basel),2025,2,0,
+PMC12475977,41020040,"Targeted Therapies in the Most Common Advanced Solid Tumors, Drug Resistance, and Counteracting Progressive Micrometastatic Disease: The Next Frontier of Research.",MedComm (2020),2025,2,0,
+PMC12479667,40586994,RANO 2.0: critical updates and practical considerations for radiological assessment in neuro-oncology.,Jpn J Radiol,2025,0 5,0,
+PMC12487067,41035021,"Diffuse leptomeningeal glioneuronal tumour: molecular diagnosis, evolution and treatment.",Acta Neuropathol Commun,2025,2,0,
+PMC12491378,40464806,Availability and use of PET in patients with brain tumours - a European Organisation for Research and Treatment of Cancer - Brain Tumour Group (EORTC-BTG) survey.,Eur J Nucl Med Mol Imaging,2025,4,0,
+PMC12494115,41050069,Pharmacological Phase I Clinical Trials in Pediatric Brain Tumors (1990-2024): A Historical Perspective.,Oncol Res,2025,4,0,
+PMC12494598,41050932,Current evidence and challenges of multitarget anti-angiogenic agents for glioblastoma: Results from clinical trials.,iScience,2025,1,0,
+PMC12502357,41053619,Support vector machine-based preoperative identification of IDH-Mutant low-grade gliomas in adult gliomas using clinical features.,BMC Neurol,2025,0,0,
+PMC12510904,41069015,Efficacy and Safety of EGF/EGFR Vaccines in EGFR-Driven Solid Tumors: A Systematic Review and Meta-Analysis of Controlled and Single-Arm Studies.,Cancer Med,2025,2,0,
+PMC12513006,41078957,Protein arginine methyltransferase 5 as a novel therapeutic target in solid tumors.,Genes Dis,2026,0,0,
+PMC12524160,41097691,"Novel Therapeutic Approaches for Cutaneous Angiosarcoma, Particularly Focusing on Immune Checkpoint Inhibitors.",Cancers (Basel),2025,2 3,0,
+PMC12528330,41091274,Efficacy of Intra-arterial [&lt;sup&gt;177&lt;/sup&gt;Lu]Lu-DOTATATE monotherapy for treatment-refractory meningioma.,J Neurooncol,2025,4,0,
+PMC12532562,40913172,Molecularly matched targeted therapies plus radiotherapy in glioblastoma: the phase 1/2a N&lt;sup&gt;2&lt;/sup&gt;M&lt;sup&gt;2&lt;/sup&gt; umbrella trial.,Nat Med,2025,0 5,0,
+PMC12533162,41102268,Prognostic impact of hand-foot skin reaction in regorafenib-treated adult-type diffuse gliomas: A multicenter Turkish Oncology Group study.,Sci Rep,2025,5,0,
+PMC12546171,41123743,Current strategies and novel immunotherapeutic approaches for overcoming immune resistance in glioblastoma.,Discov Oncol,2025,5,0,
+PMC12570484,41163198,Impact of statin use on survival and adverse events in patients with cancer receiving radiotherapy: a systematic review and meta-analysis.,BMC Cancer,2025,2,0,
+PMC12588388,41174836,Efficacy of Anlotinib in Treating Progressive Glioblastoma: Insights From a Single-Center Study.,Med Sci Monit,2025,0 5,0,
+PMC12599363,41196722,Impact of radiation fractionation on pseudoprogression in older patients with glioblastoma: a retrospective cohort study.,CNS Oncol,2025,0,0,
+PMC12606762,41228217,High-Dose Stereotactic Re-Irradiation of Recurrent High-Grade Gliomas: Clinical Outcome and Experience with AI-Based Target Volume Simulation.,Cancers (Basel),2025,5,0,
+PMC12607425,41228352,Predicting Remaining Survival of Glioblastoma Patients with Radiomics Analysis Based on &lt;sup&gt;18&lt;/sup&gt;F-DOPA PET Images.,Cancers (Basel),2025,5,0,
+PMC12617932,41237103,Improved brain tumor diagnostics and follow-up with novel magnetic resonance imaging methods: A single center study protocol.,PLoS One,2025,4,0,
+PMC12630472,41258375,Assessing brain metastasis response to immunotherapy: a pictorial review of atypical responses and intracranial adverse events.,Insights Imaging,2025,0,0,
+PMC12639129,41272153,A signal-seeking phase 2 study of tremelimumab in advanced cancers with high tumour mutational burden.,NPJ Precis Oncol,2025,5,0,
+PMC12640119,41100064,Pemigatinib for previously treated metastatic or unresectable central nervous system tumors with fibroblast growth factor receptor mutations or rearrangements: FIGHT-207 results.,Oncologist,2025,2,0,
+PMC12644167,41284071,Diagnostic and predictive molecular biomarkers in brain tumors across the lifespan: an age-stratified consensus statement.,J Neurooncol,2025,2,0,
+PMC12650646,41301694,Advanced Neuroimaging and Emerging Systemic Therapies in Glioblastoma: Current Evidence and Future Directions.,Biomedicines,2025,0 5,0,
+PMC12656861,41295472,Double-Blind Randomized Phase 2 Trial Testing Personal Cancer Vaccines in Patients with Advanced Ovarian Cancer.,Vaccines (Basel),2025,2,0,
+PMC12671236,39567017,"Image-based Re-evaluation of the JCOG0911 Study Focusing on Tumor Volume and Survival, Disease Progression Diagnosis, and Radiomic Prognostication for Newly Diagnosed Glioblastoma.",Magn Reson Med Sci,2025,0 1 2,0,
+PMC12672271,41346390,Prognostic and predictive determinants in high-grade gliomas: integrating tumor-intrinsic biology with patient and system-level factors.,Front Neurol,2025,1,0,
+PMC12706256,,10001-NT-1 ACTION: A randomized phase 3 study of dordaviprone (ONC201) in patients with newly diagnosed H3 K27M-mutant diffuse glioma,Neurooncol Adv,2025,2,0,
+PMC12706337,,"10197-CS-19 A global, randomized, double-blinded, Phase 3 study of Vorasidenib versus placebo in patients with adult-type diffuse glioma with an IDH1/2 mutation (INDIGO): updated data from the Japan subgroup analysis",Neurooncol Adv,2025,2,0,
+PMC12706983,41402855,Exploiting artificial intelligence in precision oncology: an updated comprehensive review.,J Transl Med,2025,5,0,
+PMC12708796,41402363,Radiomics-based quantification of tumor infiltration in the non-enhancing peritumoral region on postoperative MRI is associated with survival in glioblastoma.,Sci Rep,2025,0,0,
+PMC12709852,41402978,Research progress of DNA damage repair (DDR) and DDR inhibitors in tumor immunotherapy.,World J Surg Oncol,2025,2,0,
+PMC12730407,41463198,"Oncolytic Viruses in Glioblastoma: Clinical Progress, Mechanistic Insights, and Future Therapeutic Directions.",Cancers (Basel),2025,0,0,
+PMC12731360,41464145,Histopathological Assessment of Cellular Heterogeneity in Pediatric Ependymomas.,Diagnostics (Basel),2025,2,0,
+PMC12732168,41439984,MTAP-Null Tumors: A Comprehensive Review on Synthetic Vulnerabilities and Therapeutic Strategies.,Cells,2025,0,0,
+PMC12734987,41470234,"The HALLMOUNT Score: Development of a Novel Multidimensional Prognostic Model for Solid Tumors, with Initial Clinical Application in Grade 4 Adult-Type Diffuse Gliomas.",Medicina (Kaunas),2025,0,0,
+PMC12746598,41473750,Dose-enhanced versus standard TTFields for first recurrence of glioblastoma: A randomized phase 2 clinical trial.,Neurooncol Adv,2025,2,0,
+PMC12747741,41473376,Clinical Outcome of Patients with Epithelioid Glioblastoma Harboring BRAFV600E Mutation; A Single Institution Experience.,South Asian J Cancer,2025,3,0,
+PMC12748085,41466163,Treatment differences in IDH-wildtype glioma - the impact of surgery and adjuvant therapy.,J Neurooncol,2025,0,0,
+PMC12768507,41497451,Long-term outcomes of active surveillance after DOTATATE PET/MRI-confirmed gross total resection in WHO grade 2 meningioma.,Neurooncol Adv,2025,4,0,
+PMC12769572,41490939,A prognostic matrix gene expression signature defines functional glioblastoma phenotypes and niches.,Commun Biol,2026,0,0,
+PMC12772631,41493844,Abstracts of the 84&lt;sup&gt;th&lt;/sup&gt; Annual Meeting of the Japanese Cancer Association.,Cancer Sci,2026,2 4,0,
+PMC12783167,41504931,Understanding the difference in symptoms and outcomes between glioblastoma patients diagnosed based on histological or molecular criteria: a retrospective cohort analysis from the Histo-Mol GBM collaborative.,J Neurooncol,2026,0,0,
+PMC12804209,41530365,Determinants of survival after re-resection for recurrent glioblastoma: a meta-analysis.,Acta Neurochir (Wien),2026,1,0,
+PMC12804367,41475241,A phase II study of the AKT inhibitor TAS-117 in patients with advanced solid tumors and germline PTEN mutations.,ESMO Open,2026,2,0,
+PMC12815109,41545308,Primary and secondary pseudo-stability and progression after atezolizumab with and without bevacizumab.,J Immunother Cancer,2026,5,0,
+PMC12823976,41583467,Recent advances in immunotherapy for gliomas: overcoming barriers and advancing precision strategies.,Front Immunol,2025,0 2,0,
+PMC12826989,41571595,Multi-omics predicts radiotherapy response in small cell lung cancer patients receiving whole brain irradiation.,J Appl Clin Med Phys,2026,4,0,
+PMC12838777,41595133,"A Comprehensive Review of Immunotherapeutic Modalities in Glioblastoma: Mechanisms, Efficacy, and Safety Considerations <sup>†</sup>.",Cancers (Basel),2026,0,0,
+PMC12839202,41595127,Targeting Mesenchymal-Epidermal Transition (MET) Aberrations in Non-Small Cell Lung Cancer: Current Challenges and Therapeutic Advances.,Cancers (Basel),2026,2,0,
+PMC12840602,41596313,Radiotherapy for High-Grade Gliomas in Adults and Children: A Systematic Review of Advances Published in the Second Half of 2023.,Int J Mol Sci,2026,5,0,
+PMC12844024,41590625,Metabolic Heterogeneity in High-Grade Glioma Assessed by Multi-Tracer PET and Ex Vivo Metabolomics: A Systematic Review and Meta-Analysis.,Metabolites,2025,0 1,0,
+PMC12848744,41613807,Evolution or Revolution in Colorectal Cancer Treatment: Present and Future of New Therapeutic Options. A Narrative Review.,Oncol Res,2026,2,0,
+PMC12850524,41613042,Limited evidence of pseudoprogression following immune checkpoint inhibitor (ICI) therapy in glioblastoma.,Neurooncol Adv,2026,0,0,
+PMC12853149,41574724,Epigenetic mechanisms and therapeutic advances in diffuse midline glioma (Review).,Oncol Rep,2026,0,0,
+PMC12854546,41610368,Clinical Efficacy and Safety Assessment of Specific-Mode Electroacupuncture Stimulation Combined With Paclitaxel for Recurrent Malignant Gliomas: Study Protocol for a Single-Arm Trial.,JMIR Res Protoc,2026,0,0,
+PMC12860713,41581338,A phase I/IIa study of auceliciclib in patients with advanced solid tumours and in combination with temozolomide in patients with recurrent/relapsed high-grade glioma.,ESMO Open,2026,4,0,
+PMC12860753,40926130,Prognostic value of [&lt;sup&gt;18&lt;/sup&gt;F]FET-PET in diffuse low-grade (grade 2) gliomas after the 2021 classification of CNS tumors.,Eur J Nucl Med Mol Imaging,2026,0,0,
+PMC12873450,41640172,Presentation and Outcomes of CNS Tumors Associated With Phakomatoses Syndromes From a Specialized Neuro-Oncology Practice in India.,Cancer Med,2026,4,0,
+PMC12877024,41495049,Intrathecal CRISPR-edited allogeneic IL-13Rα2 CAR T Cells for recurrent high-grade Glioma: preclinical characterization and phase I trial.,Nat Commun,2026,0,0,
+PMC12881485,41495256,Development and validation of a predictive model for extranodal natural killer/T-cell lymphoma.,NPJ Digit Med,2026,2,0,
+PMC12883206,41664822,On the value of microsurgical resection compared to biopsy in elderly glioblastoma patients: A retrospective multicenter analysis and scoring system proposal.,Neurooncol Adv,2026,5,0,
+PMC12886550,41675045,CAR-T cell therapies are coming after glioblastoma: An overview of early phase clinical trials and future perspectives.,iScience,2026,0,0,
+PMC12891475,41540229,Impact of nurse navigation and mobile app on brain tumor patients receiving oral anticancer therapy.,NPJ Digit Med,2026,0,0,
+PMC12893104,41379553,First-in-child phase I trial of p-STAT3 inhibitor WP1066 in pediatric brain tumor patients.,JCI Insight,2026,1,0,
+PMC12896737,41677606,Does the B7-H3 Immune Checkpoint Have High Potential as a Therapeutic Target?,Cells,2026,2,0,
+PMC12897004,41681960,Validation of Preoperative Neoadjuvant Bevacizumab Therapy for Newly Diagnosed Glioblastoma via Comparative Analyses with Propensity Score Matching.,Cancers (Basel),2026,1,0,
+PMC12901605,41696493,Evaluation of sex differences in survival among glioblastoma patients treated with immune checkpoint inhibitors.,Neurooncol Adv,2026,0,0,
+PMC12909261,41710546,Diagnosing growth in low-grade gliomas with and without artificial intelligence-measured longitudinal volume measurements: A retrospective observational study.,Neurooncol Adv,2026,0,0,
+PMC12922005,41718120,Breaking Barriers: Advancements in CNS Drug Delivery for Glioblastoma.,Med Sci (Basel),2026,2,0,
+PMC12922309,41689093,Proton versus photon radiotherapy in adults with primary brain tumors evaluating functional survival: a phase 3 randomized controlled trial study protocol (PRIDE).,Radiat Oncol,2026,0 4,0,
+PMC12923117,41512295,DNA and RNA-based next-generation sequencing for companion diagnostic rearrangement detection in solid tumors.,Oncologist,2026,2 3,0,
+PMC12923960,41707655,Cell therapy for brain tumors: The first 60 years.,Cell Rep Med,2026,0 4,0,
+PMC12932274,41733867,Repeat resection for recurrent glioblastoma - does timing matter?,J Neurooncol,2026,5,0,
+PMC12935792,41741902,Clinical and translational progress in oncolytic virotherapy for pediatric CNS tumors.,J Neurooncol,2026,0,0,
+PMC12936396,41768125,A phase 2 study of abemaciclib in patients with brain metastases secondary to non-small cell lung cancer or melanoma.,Neurooncol Adv,2026,2 3,0,
+PMC12945264,41746092,Feasibility and Safety of Autologous Dendritic Cell Vaccination Combined with Radio-Chemotherapy in Newly Diagnosed Glioblastoma: A Retrospective Single-Center Series.,Vaccines (Basel),2026,0,0,
+PMC12948664,41492094,"Axicabtagene ciloleucel in combination with rituximab for refractory large B cell lymphoma: the phase 2, single-arm ZUMA-14 trial.",Nat Cancer,2026,3,0,
+PMC12950518,41777248,Companion Diagnostics in Clinical Therapy: Current Applications and Future Directions.,MedComm (2020),2026,2,0,
+PMC12952919,41778154,Emotional distress impairs immune checkpoint blockade efficacy in recurrent high-grade glioma: Insights from tumor in situ fluid analysis.,Neurooncol Adv,2026,0,0,
+PMC12953265,41770225,"Pediatric H3 G34-mutant diffuse hemispheric glioma: clinical, imaging and molecular prognostic factors, MGMT expression, and temozolomide response.",Acta Neuropathol,2026,2,0,
+PMC12956718,41788986,Targeted and systemic therapies for recurrent adult ependymomas: real-world outcomes from a single institution and concise literature review.,Front Oncol,2026,2,0,
+PMC12962632,41159377,An integrated analysis of three medulloblastoma clinical trials refines risk-stratification approaches for reducing toxicity and improving survival.,Neuro Oncol,2026,4,0,
+PMC12967409,39970827,Melanoma-associated antigen A4: A cancer/testis antigen as a target for adoptive T-cell receptor T-cell therapy.,Cancer Treat Rev,2025,2,0,
+PMC12976379,41821581,"Vebreltinib for Previously Treated Astrocytoma, &lt;i&gt;IDH&lt;/i&gt;-Mutant, Grade 4, and Glioblastoma, &lt;i&gt;IDH&lt;/i&gt; Wild-Type with &lt;i&gt;PTPRZ1-MET&lt;/i&gt; Fusion Gene: A Multicenter, Phase III Randomized, Open-Label Trial.",Cancer Commun (Lond),2026,2 5,0,
+PMC12979046,40650343,RANO seizure working group-Tumor-Related Epilepsy Assessment Tool (RANO-TREAT) to assess seizure control for glioma treatment trials and clinical practice.,Neuro Oncol,2026,2,0,
+PMC12980975,41629829,Efficacy and influencing factors of bevacizumab monotherapy and combination therapy in recurrent high-grade glioma: a twelve-year experience.,BMC Neurol,2026,0,0,
+PMC12982058,41836253,Visualizing spinal tumors: a review of intraoperative contrast enhanced ultrasound during spinal tumor resections.,Front Oncol,2026,2,0,
+PMC12996541,41507561,Efficacy and safety of low- and high-intensity focused ultrasound in glioblastoma: a systematic review of preclinical and clinical studies.,Br J Cancer,2026,5,0,

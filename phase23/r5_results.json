@@ -1,0 +1,371 @@
+{
+ "linkage": {
+  "go_drugs": 54,
+  "go_drugs_with_any_randomised": 22,
+  "go_drugs_with_recurrent_randomised": 12,
+  "randomised_reports_recurrent": 18,
+  "go_drugs_recurrent_success": 0,
+  "go_drugs_with_arm_pfs6_pairs": 9,
+  "go_pairs": 22,
+  "go_pairs_phase2_trials": 14,
+  "go_pairs_randomised_reports": 9,
+  "drugs_recurrent": [
+   "carboplatin",
+   "cediranib",
+   "cyclophosphamide",
+   "depatuxizumab",
+   "erlotinib",
+   "etoposide",
+   "fotemustine",
+   "hydroxyurea",
+   "imatinib",
+   "pembrolizumab",
+   "trebananib",
+   "vorinostat"
+  ],
+  "drugs_with_pairs": [
+   "carboplatin",
+   "cediranib",
+   "cyclophosphamide",
+   "etoposide",
+   "hydroxyurea",
+   "imatinib",
+   "pembrolizumab",
+   "trebananib",
+   "vorinostat"
+  ]
+ },
+ "controls": {
+  "reported_or_derived": {
+   "all": {
+    "k": 29,
+    "patients": 2063,
+    "pooled": 23.3,
+    "ci95": [
+     17.2,
+     30.6
+    ],
+    "pi95": [
+     5.2,
+     62.5
+    ],
+    "tau": 0.81,
+    "I2": 0.88,
+    "share_ge15": 65.5,
+    "share_ge20": 58.6,
+    "median": 24.0,
+    "range": [
+     0.5,
+     57.0
+    ]
+   },
+   "bevacizumab-containing": {
+    "k": 14,
+    "patients": 799,
+    "pooled": 31.4,
+    "ci95": [
+     27.1,
+     36.0
+    ],
+    "pi95": [
+     23.6,
+     40.3
+    ],
+    "tau": 0.15,
+    "I2": 0.2,
+    "share_ge15": 85.7,
+    "share_ge20": 78.6,
+    "median": 29.8,
+    "range": [
+     0.5,
+     46.3
+    ]
+   },
+   "lomustine without bevacizumab": {
+    "k": 7,
+    "patients": 645,
+    "pooled": 14.8,
+    "ci95": [
+     6.3,
+     31.2
+    ],
+    "pi95": [
+     0.4,
+     88.8
+    ],
+    "tau": 1.431,
+    "I2": 0.95,
+    "share_ge15": 28.6,
+    "share_ge20": 28.6,
+    "median": 11.2,
+    "range": [
+     6.2,
+     56.1
+    ]
+   },
+   "other": {
+    "k": 8,
+    "patients": 619,
+    "pooled": 20.2,
+    "ci95": [
+     7.1,
+     45.4
+    ],
+    "pi95": [
+     1.1,
+     84.6
+    ],
+    "tau": 1.155,
+    "I2": 0.91,
+    "share_ge15": 62.5,
+    "share_ge20": 50.0,
+    "median": 20.9,
+    "range": [
+     2.3,
+     57.0
+    ]
+   },
+   "all without bevacizumab": {
+    "k": 15,
+    "patients": 1264,
+    "pooled": 17.4,
+    "ci95": [
+     9.7,
+     29.3
+    ],
+    "pi95": [
+     1.5,
+     74.3
+    ],
+    "tau": 1.172,
+    "I2": 0.94,
+    "share_ge15": 46.7,
+    "share_ge20": 40.0,
+    "median": 12.5,
+    "range": [
+     2.3,
+     57.0
+    ]
+   },
+   "all_leave_one_out_range": [
+    22.2,
+    24.6
+   ],
+   "published before 2015": {
+    "k": 2,
+    "patients": 118,
+    "pooled": 6.8,
+    "ci95": [
+     0.4,
+     60.4
+    ],
+    "pi95": null,
+    "tau": 0.0,
+    "I2": 0.0,
+    "share_ge15": 0.0,
+    "share_ge20": 0.0,
+    "median": 5.6,
+    "range": [
+     3.8,
+     7.4
+    ]
+   },
+   "published 2015 or later": {
+    "k": 17,
+    "patients": 1218,
+    "pooled": 22.2,
+    "ci95": [
+     15.3,
+     31.1
+    ],
+    "pi95": [
+     4.8,
+     61.8
+    ],
+    "tau": 0.785,
+    "I2": 0.88,
+    "share_ge15": 70.6,
+    "share_ge20": 58.8,
+    "median": 23.8,
+    "range": [
+     2.3,
+     56.1
+    ]
+   },
+   "registry (posted results)": {
+    "k": 10,
+    "patients": 727,
+    "pooled": 31.1,
+    "ci95": [
+     18.2,
+     47.9
+    ],
+    "pi95": [
+     6.4,
+     75.0
+    ],
+    "tau": 0.758,
+    "I2": 0.87,
+    "share_ge15": 70.0,
+    "share_ge20": 70.0,
+    "median": 30.3,
+    "range": [
+     0.5,
+     57.0
+    ]
+   }
+  },
+  "reported_only": {
+   "all": {
+    "k": 12,
+    "patients": 588,
+    "pooled": 22.5,
+    "ci95": [
+     15.1,
+     32.0
+    ],
+    "pi95": [
+     6.9,
+     53.2
+    ],
+    "tau": 0.573,
+    "I2": 0.71,
+    "share_ge15": 75.0,
+    "share_ge20": 58.3,
+    "median": 23.8,
+    "range": [
+     0.5,
+     41.1
+    ]
+   },
+   "bevacizumab-containing": {
+    "k": 7,
+    "patients": 328,
+    "pooled": 31.1,
+    "ci95": [
+     23.7,
+     39.5
+    ],
+    "pi95": [
+     19.4,
+     45.9
+    ],
+    "tau": 0.193,
+    "I2": 0.24,
+    "share_ge15": 85.7,
+    "share_ge20": 71.4,
+    "median": 25.0,
+    "range": [
+     0.5,
+     41.1
+    ]
+   },
+   "lomustine without bevacizumab": {
+    "k": 1,
+    "values": [
+     24.0
+    ],
+    "patients": 45
+   },
+   "other": {
+    "k": 4,
+    "patients": 215,
+    "pooled": 11.9,
+    "ci95": [
+     2.9,
+     37.6
+    ],
+    "pi95": [
+     0.2,
+     90.5
+    ],
+    "tau": 0.87,
+    "I2": 0.77,
+    "share_ge15": 50.0,
+    "share_ge20": 25.0,
+    "median": 11.2,
+    "range": [
+     3.8,
+     26.0
+    ]
+   },
+   "all without bevacizumab": {
+    "k": 5,
+    "patients": 260,
+    "pooled": 14.4,
+    "ci95": [
+     5.3,
+     33.5
+    ],
+    "pi95": [
+     1.2,
+     70.5
+    ],
+    "tau": 0.733,
+    "I2": 0.74,
+    "share_ge15": 60.0,
+    "share_ge20": 40.0,
+    "median": 15.8,
+    "range": [
+     3.8,
+     26.0
+    ]
+   },
+   "all_leave_one_out_range": [
+    20.6,
+    27.2
+   ],
+   "published before 2015": {
+    "k": 1,
+    "values": [
+     3.8
+    ],
+    "patients": 26
+   },
+   "published 2015 or later": {
+    "k": 6,
+    "patients": 246,
+    "pooled": 26.1,
+    "ci95": [
+     17.9,
+     36.4
+    ],
+    "pi95": [
+     11.4,
+     49.3
+    ],
+    "tau": 0.312,
+    "I2": 0.42,
+    "share_ge15": 100.0,
+    "share_ge20": 66.7,
+    "median": 23.8,
+    "range": [
+     15.8,
+     41.1
+    ]
+   },
+   "registry (posted results)": {
+    "k": 5,
+    "patients": 316,
+    "pooled": 20.9,
+    "ci95": [
+     7.1,
+     47.6
+    ],
+    "pi95": [
+     1.3,
+     84.0
+    ],
+    "tau": 0.828,
+    "I2": 0.84,
+    "share_ge15": 60.0,
+    "share_ge20": 60.0,
+    "median": 25.0,
+    "range": [
+     0.5,
+     35.4
+    ]
+   }
+  }
+ }
+}

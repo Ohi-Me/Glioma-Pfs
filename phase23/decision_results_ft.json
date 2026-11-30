@@ -1,0 +1,331 @@
+{
+ "note": "PROVISIONAL: inputs partly from model-assisted extraction; decision model is illustrative",
+ "inputs": {
+  "phase2_trials": 42,
+  "share_central": 0.262,
+  "share_confirmation": 0.238,
+  "interval_weeks_median": 6.5,
+  "interval_n": 36,
+  "n_median": 32.0,
+  "reader_ratio": "1.35 (1.11-1.64)",
+  "confirmation_ratio": "uniform-log 1.06-1.54",
+  "schedule_slope_per_week": "0.015-0.025",
+  "control_pfs6": "20.0% (13.6-28.5)",
+  "tau": [
+   0.2,
+   0.4
+  ],
+  "OR": [
+   1.5,
+   2.0
+  ],
+  "pi": [
+   0.05,
+   0.1,
+   0.2,
+   0.3
+  ]
+ },
+ "mean_inflation_typical_phase2": {
+  "mean": 1.494,
+  "ui95": [
+   1.183,
+   1.868
+  ]
+ },
+ "observed": {
+  "go_success_recurrent": "0/12 (0-24%)",
+  "go_success_any": "1/22",
+  "drop_ratio": "0.47 (0.31-0.73)"
+ },
+ "headline_tau0p4_OR2_pi0p10": {
+  "a": {
+   "tau": 0.4,
+   "OR": 2.0,
+   "pi": 0.1,
+   "p_go": 0.877,
+   "ppv": 0.113,
+   "ppv_ui": [
+    0.101,
+    0.136
+   ],
+   "false_go_share": 0.887,
+   "rand_success": 0.113,
+   "rand_success_ui": [
+    0.103,
+    0.131
+   ],
+   "lik_0_of_12": 0.2393,
+   "lik_1_of_22": 0.202,
+   "drop_ratio": 0.627,
+   "drop_ui": [
+    0.507,
+    0.77
+   ],
+   "drop_selection_part": 0.964
+  },
+  "b": {
+   "tau": 0.4,
+   "OR": 2.0,
+   "pi": 0.1,
+   "p_go": 0.648,
+   "ppv": 0.145,
+   "ppv_ui": [
+    0.11,
+    0.209
+   ],
+   "false_go_share": 0.855,
+   "rand_success": 0.138,
+   "rand_success_ui": [
+    0.11,
+    0.187
+   ],
+   "lik_0_of_12": 0.1748,
+   "lik_1_of_22": 0.1405,
+   "drop_ratio": 0.558,
+   "drop_ui": [
+    0.429,
+    0.681
+   ],
+   "drop_selection_part": 0.909
+  },
+  "c": {
+   "tau": 0.4,
+   "OR": 2.0,
+   "pi": 0.1,
+   "p_go": 0.492,
+   "ppv": 0.181,
+   "ppv_ui": [
+    0.121,
+    0.29
+   ],
+   "false_go_share": 0.819,
+   "rand_success": 0.165,
+   "rand_success_ui": [
+    0.118,
+    0.249
+   ],
+   "lik_0_of_12": 0.1253,
+   "lik_1_of_22": 0.0938,
+   "drop_ratio": 0.517,
+   "drop_ui": [
+    0.398,
+    0.633
+   ],
+   "drop_selection_part": 0.868
+  },
+  "d": {
+   "tau": 0.4,
+   "OR": 2.0,
+   "pi": 0.1,
+   "p_go": 0.214,
+   "ppv": 0.304,
+   "ppv_ui": [
+    0.186,
+    0.471
+   ],
+   "false_go_share": 0.696,
+   "rand_success": 0.26,
+   "rand_success_ui": [
+    0.169,
+    0.39
+   ],
+   "lik_0_of_12": 0.038,
+   "lik_1_of_22": 0.0202,
+   "drop_ratio": 0.648,
+   "drop_ui": [
+    0.536,
+    0.77
+   ],
+   "drop_selection_part": 0.79
+  }
+ },
+ "best_calibrated_by_0_of_12": [
+  {
+   "tau": 0.2,
+   "OR": 1.5,
+   "pi": 0.05,
+   "rule": "a",
+   "p_go": 0.909,
+   "ppv": 0.054,
+   "ppv_ui": [
+    0.049,
+    0.062
+   ],
+   "false_go_share": 0.946,
+   "rand_success": 0.067,
+   "rand_success_ui": [
+    0.063,
+    0.073
+   ],
+   "lik_0_of_12": 0.4358,
+   "lik_1_of_22": 0.3435,
+   "drop_ratio": 0.635,
+   "drop_ui": [
+    0.51,
+    0.79
+   ],
+   "drop_selection_part": 0.991
+  },
+  {
+   "tau": 0.4,
+   "OR": 1.5,
+   "pi": 0.05,
+   "rule": "a",
+   "p_go": 0.87,
+   "ppv": 0.055,
+   "ppv_ui": [
+    0.049,
+    0.065
+   ],
+   "false_go_share": 0.945,
+   "rand_success": 0.068,
+   "rand_success_ui": [
+    0.063,
+    0.075
+   ],
+   "lik_0_of_12": 0.4308,
+   "lik_1_of_22": 0.3412,
+   "drop_ratio": 0.613,
+   "drop_ui": [
+    0.498,
+    0.762
+   ],
+   "drop_selection_part": 0.96
+  },
+  {
+   "tau": 0.2,
+   "OR": 2.0,
+   "pi": 0.05,
+   "rule": "a",
+   "p_go": 0.899,
+   "ppv": 0.056,
+   "ppv_ui": [
+    0.049,
+    0.072
+   ],
+   "false_go_share": 0.944,
+   "rand_success": 0.068,
+   "rand_success_ui": [
+    0.063,
+    0.081
+   ],
+   "lik_0_of_12": 0.4296,
+   "lik_1_of_22": 0.3401,
+   "drop_ratio": 0.637,
+   "drop_ui": [
+    0.517,
+    0.777
+   ],
+   "drop_selection_part": 0.99
+  },
+  {
+   "tau": 0.4,
+   "OR": 2.0,
+   "pi": 0.05,
+   "rule": "a",
+   "p_go": 0.879,
+   "ppv": 0.056,
+   "ppv_ui": [
+    0.05,
+    0.066
+   ],
+   "false_go_share": 0.944,
+   "rand_success": 0.069,
+   "rand_success_ui": [
+    0.064,
+    0.076
+   ],
+   "lik_0_of_12": 0.4266,
+   "lik_1_of_22": 0.339,
+   "drop_ratio": 0.624,
+   "drop_ui": [
+    0.509,
+    0.768
+   ],
+   "drop_selection_part": 0.963
+  },
+  {
+   "tau": 0.4,
+   "OR": 1.5,
+   "pi": 0.05,
+   "rule": "b",
+   "p_go": 0.632,
+   "ppv": 0.067,
+   "ppv_ui": [
+    0.054,
+    0.091
+   ],
+   "false_go_share": 0.933,
+   "rand_success": 0.077,
+   "rand_success_ui": [
+    0.067,
+    0.096
+   ],
+   "lik_0_of_12": 0.3851,
+   "lik_1_of_22": 0.315,
+   "drop_ratio": 0.537,
+   "drop_ui": [
+    0.432,
+    0.696
+   ],
+   "drop_selection_part": 0.897
+  },
+  {
+   "tau": 0.2,
+   "OR": 1.5,
+   "pi": 0.05,
+   "rule": "b",
+   "p_go": 0.666,
+   "ppv": 0.068,
+   "ppv_ui": [
+    0.053,
+    0.094
+   ],
+   "false_go_share": 0.932,
+   "rand_success": 0.077,
+   "rand_success_ui": [
+    0.066,
+    0.097
+   ],
+   "lik_0_of_12": 0.3831,
+   "lik_1_of_22": 0.313,
+   "drop_ratio": 0.568,
+   "drop_ui": [
+    0.452,
+    0.705
+   ],
+   "drop_selection_part": 0.968
+  }
+ ],
+ "rule_comparison_mean_over_grid": {
+  "a": {
+   "p_go": 0.9,
+   "ppv": 0.176,
+   "false_go_share": 0.824,
+   "rand_success": 0.162,
+   "drop_ratio": 0.636
+  },
+  "b": {
+   "p_go": 0.678,
+   "ppv": 0.213,
+   "false_go_share": 0.787,
+   "rand_success": 0.19,
+   "drop_ratio": 0.573
+  },
+  "c": {
+   "p_go": 0.515,
+   "ppv": 0.256,
+   "false_go_share": 0.744,
+   "rand_success": 0.223,
+   "drop_ratio": 0.533
+  },
+  "d": {
+   "p_go": 0.21,
+   "ppv": 0.397,
+   "false_go_share": 0.603,
+   "rand_success": 0.333,
+   "drop_ratio": 0.668
+  }
+ }
+}

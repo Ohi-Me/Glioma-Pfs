@@ -1,0 +1,84 @@
+agent,n_phase2,pfs6_max,pfs6_median,first_phase2,go15,go9,promising,n_rand_any,n_rand_recurrent,rand_any_success,rand_recurrent_success,rand_pmids,success_pmids,phase2_central_any,phase2_interval_max,phase2_rano
+13-cis-retinoic acid,2,43.0,31.0,2003,True,True,True,2,0,False,,19506159|25920709,,False,,False
+aflibercept,1,7.7,7.7,2011,False,False,False,1,1,False,False,28655794,,False,,False
+antineoplaston a10,1,39.0,39.0,2006,True,True,True,0,0,,,,,False,,False
+as2-1,1,39.0,39.0,2006,True,True,True,0,0,,,,,False,,False
+atezolizumab,2,20.7,11.9,2022,True,True,False,1,0,False,,40913172,,False,8.0,True
+avelumab,1,22.2,22.2,2020,True,True,False,0,0,,,,,False,6.0,True
+axitinib,1,22.2,22.2,2020,True,True,False,0,0,,,,,False,6.0,True
+bcnu,1,21.0,21.0,2004,True,True,False,1,0,False,,25407559,,False,6.0,False
+bendamustine,1,6.25,6.25,2011,False,False,False,0,0,,,,,False,2.0,False
+bkm120,1,36.5,36.5,2019,True,True,False,0,0,,,,,False,,False
+border zone stereotactic radiosurgery,1,31.2,31.2,2023,True,True,False,0,0,,,,,False,,False
+bortezomib,1,0.0,0.0,2012,False,False,False,0,0,,,,,False,,False
+bosutinib,1,0.0,0.0,2015,False,False,False,0,0,,,,,False,4.0,False
+buparlisib,1,8.0,8.0,2019,False,False,False,0,0,,,,,False,,False
+cabozantinib,2,27.8,18.15,2018,True,True,False,0,0,,,,,True,7.0,True
+caelyx,1,32.0,32.0,2004,True,True,True,0,0,,,,,False,,False
+carboplatin,5,46.5,20.0,2004,True,True,True,4,4,False,False,26130744|28534153|28678383|34863458,,True,12.0,True
+cediranib,1,25.8,25.8,2010,True,True,True,4,4,False,False,23940216|26929887|27232884|28655794,,False,,False
+celecoxib,3,25.1,19.0,2005,True,True,True,1,0,False,,25239666,,False,6.0,False
+cetuximab,1,30.0,30.0,2010,True,True,False,0,0,,,,,False,,False
+cisplatin,5,45.2,34.0,2004,True,True,True,3,0,False,,16921039|21052775|24038913,,False,2.0,True
+cloretazine,1,6.0,6.0,2007,False,False,False,0,0,,,,,False,6.0,False
+cpg-28,1,19.0,19.0,2010,True,True,False,0,0,,,,,False,,False
+cyclophosphamide,2,20.0,14.5,2004,True,True,False,1,1,False,False,30157683,,False,8.0,False
+cytosine arabinoside,1,25.0,25.0,2008,True,True,False,1,0,False,,24038913,,False,,False
+dacomitinib,1,10.6,10.6,2017,False,True,False,0,0,,,,,False,,True
+dasatinib,1,6.0,6.0,2015,False,False,False,2,1,False,False,31290996|40579995,,False,,False
+depatuxizumab,1,25.6,25.6,2021,True,True,False,4,1,False,False,33601293|35849035|37257422|41746815,,True,8.0,True
+dovitinib,1,12.0,12.0,2019,False,True,False,0,0,,,,,False,,False
+doxorubicin,1,15.0,15.0,2004,True,True,True,0,0,,,,,False,,False
+enzastaurin,1,7.0,7.0,2010,False,False,False,1,1,False,False,20124186,,False,,False
+erlotinib,9,28.0,14.0,2008,True,True,False,1,1,False,False,19204207,,True,8.0,False
+etoposide,4,44.4,27.5,2004,True,True,True,1,1,False,False,20853132,,True,12.0,False
+etrinotecan,1,11.2,11.2,2015,False,True,True,0,0,,,,,True,6.0,True
+fenretinide,1,0.0,0.0,2004,False,False,False,0,0,,,,,False,,False
+fotemustine,4,52.0,31.8,2009,True,True,True,1,1,False,False,26951379,,True,6.0,True
+fractionated stereotactic radiation therapy,1,20.7,20.7,2026,True,True,False,0,0,,,,,False,8.0,True
+gc1118,1,5.6,5.6,2023,False,False,False,0,0,,,,,False,8.0,True
+gefitinib,1,12.5,12.5,2007,False,True,False,1,1,False,False,27232884,,False,8.0,False
+gimatecan,1,12.0,12.0,2013,False,True,False,0,0,,,,,False,,False
+glufosfamide,1,3.0,3.0,2003,False,False,False,0,0,,,,,False,,False
+hydroxyurea,3,27.0,25.0,2005,True,True,True,3,2,False,False,19688297|24038913|26659583,,True,4.0,False
+ifosfamide,1,35.0,35.0,2010,True,True,True,0,0,,,,,False,,False
+imatinib,3,27.0,10.6,2005,True,True,True,2,2,False,False,19688297|26659583,,True,4.0,False
+interferon-alpha2b,1,38.0,38.0,2009,True,True,True,0,0,,,,,False,8.0,False
+isatuximab,1,3.1,3.1,2022,False,False,False,0,0,,,,,False,,True
+lenvatinib,1,22.0,22.0,2025,True,True,True,0,0,,,,,True,6.0,True
+marimastat,1,39.0,39.0,2002,True,True,True,0,0,,,,,False,4.0,False
+marizomib,1,29.8,29.8,2021,True,True,False,2,0,False,,38502052|40796015,,False,,True
+medi-575,1,15.4,15.4,2017,True,True,False,0,0,,,,,False,,False
+nilotinib,1,9.0,9.0,2025,False,True,False,0,0,,,,,False,4.0,False
+olaparib,1,31.4,31.4,2024,True,True,False,0,0,,,,,False,8.0,True
+ortataxel,1,11.4,11.4,2019,False,True,False,0,0,,,,,False,,False
+palbociclib,1,5.26,5.26,2018,False,False,False,1,0,False,,40913172,,False,8.0,True
+patupilone,1,22.0,22.0,2012,True,True,True,0,0,,,,,False,,False
+pazopanib,1,3.0,3.0,2010,False,False,False,0,0,,,,,False,8.0,False
+pegylated interferon-alpha2b,1,38.0,38.0,2009,True,True,True,0,0,,,,,False,8.0,False
+pembrolizumab,2,40.0,31.0,2020,True,True,True,1,1,False,False,33199490,,True,6.0,True
+perifosine,1,0.0,0.0,2019,False,False,False,0,0,,,,,False,4.0,False
+perillyl alcohol,1,48.2,48.2,2008,True,True,True,0,0,,,,,False,,False
+plx3397,1,8.6,8.6,2016,False,False,False,0,0,,,,,False,,False
+px-866,1,17.0,17.0,2015,True,True,False,0,0,,,,,False,8.0,False
+regorafenib,1,7.7,7.7,2026,False,False,False,1,0,False,,41980234,,False,8.0,True
+rilotumumab,1,41.7,41.7,2018,True,True,False,0,0,,,,,False,4.0,True
+ro4929097,1,4.0,4.0,2021,False,False,False,0,0,,,,,False,,False
+romidepsin,1,3.0,3.0,2011,False,False,False,0,0,,,,,False,,False
+sagopilone,2,33.0,19.85,2009,True,True,True,0,0,,,,,False,6.0,False
+selinexor,1,17.2,17.2,2022,True,True,True,0,0,,,,,False,8.0,True
+sirolimus,2,15.8,9.450000000000001,2010,True,True,True,0,0,,,,,False,8.0,False
+sorafenib,7,26.0,15.8,2011,True,True,True,0,0,,,,,True,8.0,True
+sunitinib,2,16.7,14.6,2012,True,True,False,0,0,,,,,False,6.0,False
+talampanel,1,4.6,4.6,2010,False,False,False,0,0,,,,,False,6.0,False
+tamoxifen,1,15.0,15.0,2004,True,True,True,0,0,,,,,False,,False
+tandutinib,1,23.0,23.0,2016,True,True,False,0,0,,,,,False,,False
+temsirolimus,4,17.1,10.4,2005,True,True,True,1,0,True,,40913172,40913172,False,8.0,False
+thalidomide,3,25.0,24.0,2007,True,True,True,1,0,False,,25239666,,False,8.0,False
+tocilizumab,1,20.7,20.7,2026,True,True,False,0,0,,,,,False,8.0,True
+trc102,1,10.5,10.5,2024,False,True,False,0,0,,,,,True,8.0,True
+trebananib,1,24.3,24.3,2018,True,True,False,1,1,False,False,32154928,,False,,False
+vandetanib,2,15.8,11.15,2012,True,True,True,1,0,False,,25910950,,False,,False
+verubulin,1,14.0,14.0,2014,False,True,False,0,0,,,,,False,,False
+vorinostat,4,53.8,23.65,2009,True,True,False,1,1,False,False,32166308,,False,,False
+wt1 peptide vaccine,1,33.3,33.3,2008,True,True,True,0,0,,,,,False,4.0,False

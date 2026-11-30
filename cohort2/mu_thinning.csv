@@ -1,0 +1,46 @@
+cohort,n,scheme,week,pfs,dense,diff_points,diff_ci95,ratio
+all,192,dense (recorded day),26,48.7,48.7,0.0,"[np.float64(0.0), np.float64(0.0)]",1.0
+all,192,dense (recorded day),39,31.8,31.8,0.0,"[np.float64(0.0), np.float64(0.0)]",1.0
+all,192,dense (recorded day),52,22.3,22.3,0.0,"[np.float64(0.0), np.float64(0.0)]",1.0
+all,192,every 2nd scan,26,63.2,48.7,14.5,"[np.float64(7.5), np.float64(20.7)]",1.297
+all,192,every 2nd scan,39,42.4,31.8,10.5,"[np.float64(3.7), np.float64(17.0)]",1.33
+all,192,every 2nd scan,52,27.8,22.3,5.5,"[np.float64(-0.6), np.float64(11.4)]",1.245
+all,192,every 12 wk,26,60.2,48.7,11.5,"[np.float64(5.8), np.float64(18.0)]",1.235
+all,192,every 12 wk,39,45.0,31.8,13.1,"[np.float64(8.5), np.float64(18.5)]",1.412
+all,192,every 12 wk,52,28.7,22.3,6.4,"[np.float64(2.1), np.float64(10.8)]",1.287
+all,192,every 16 wk,26,66.9,48.7,18.2,"[np.float64(12.0), np.float64(24.5)]",1.373
+all,192,every 16 wk,39,45.4,31.8,13.5,"[np.float64(7.7), np.float64(19.1)]",1.425
+all,192,every 16 wk,52,29.7,22.3,7.3,"[np.float64(3.1), np.float64(12.8)]",1.329
+all,192,every 24 wk,26,80.8,48.7,32.0,"[np.float64(23.6), np.float64(39.6)]",1.657
+all,192,every 24 wk,39,51.6,31.8,19.8,"[np.float64(12.6), np.float64(26.8)]",1.621
+all,192,every 24 wk,52,37.4,22.3,15.1,"[np.float64(8.7), np.float64(21.9)]",1.676
+GBM,149,dense (recorded day),26,41.7,41.7,0.0,"[np.float64(0.0), np.float64(0.0)]",1.0
+GBM,149,dense (recorded day),39,22.7,22.7,0.0,"[np.float64(0.0), np.float64(0.0)]",1.0
+GBM,149,dense (recorded day),52,16.6,16.6,0.0,"[np.float64(0.0), np.float64(0.0)]",1.0
+GBM,149,every 2nd scan,26,55.3,41.7,13.6,"[np.float64(6.2), np.float64(20.5)]",1.327
+GBM,149,every 2nd scan,39,31.9,22.7,9.1,"[np.float64(2.7), np.float64(16.1)]",1.402
+GBM,149,every 2nd scan,52,21.7,16.6,5.2,"[np.float64(-1.3), np.float64(11.9)]",1.313
+GBM,149,every 12 wk,26,54.1,41.7,12.4,"[np.float64(5.4), np.float64(19.2)]",1.298
+GBM,149,every 12 wk,39,36.1,22.7,13.4,"[np.float64(7.5), np.float64(20.5)]",1.587
+GBM,149,every 12 wk,52,22.9,16.6,6.3,"[np.float64(2.1), np.float64(11.1)]",1.381
+GBM,149,every 16 wk,26,61.6,41.7,19.9,"[np.float64(13.0), np.float64(27.2)]",1.478
+GBM,149,every 16 wk,39,37.9,22.7,15.2,"[np.float64(8.9), np.float64(22.2)]",1.667
+GBM,149,every 16 wk,52,24.0,16.6,7.5,"[np.float64(2.8), np.float64(12.5)]",1.451
+GBM,149,every 24 wk,26,75.4,41.7,33.7,"[np.float64(23.7), np.float64(42.8)]",1.809
+GBM,149,every 24 wk,39,42.1,22.7,19.4,"[np.float64(12.2), np.float64(28.0)]",1.854
+GBM,149,every 24 wk,52,31.6,16.6,15.1,"[np.float64(8.2), np.float64(22.7)]",1.91
+"GBM, progression on an MRI day",112,dense (recorded day),26,35.9,35.9,0.0,"[np.float64(0.0), np.float64(0.0)]",1.0
+"GBM, progression on an MRI day",112,dense (recorded day),39,20.1,20.1,0.0,"[np.float64(0.0), np.float64(0.0)]",1.0
+"GBM, progression on an MRI day",112,dense (recorded day),52,14.7,14.7,0.0,"[np.float64(0.0), np.float64(0.0)]",1.0
+"GBM, progression on an MRI day",112,every 2nd scan,26,48.2,35.9,12.3,"[np.float64(5.4), np.float64(19.5)]",1.341
+"GBM, progression on an MRI day",112,every 2nd scan,39,25.2,20.1,5.1,"[np.float64(-0.4), np.float64(11.4)]",1.256
+"GBM, progression on an MRI day",112,every 2nd scan,52,18.2,14.7,3.6,"[np.float64(-1.7), np.float64(9.7)]",1.243
+"GBM, progression on an MRI day",112,every 12 wk,26,44.9,35.9,8.9,"[np.float64(2.7), np.float64(15.9)]",1.248
+"GBM, progression on an MRI day",112,every 12 wk,39,28.0,20.1,8.0,"[np.float64(4.1), np.float64(13.6)]",1.396
+"GBM, progression on an MRI day",112,every 12 wk,52,17.4,14.7,2.7,"[np.float64(0.6), np.float64(5.1)]",1.184
+"GBM, progression on an MRI day",112,every 16 wk,26,54.9,35.9,19.0,"[np.float64(11.8), np.float64(27.3)]",1.528
+"GBM, progression on an MRI day",112,every 16 wk,39,31.5,20.1,11.4,"[np.float64(6.3), np.float64(18.7)]",1.569
+"GBM, progression on an MRI day",112,every 16 wk,52,19.5,14.7,4.8,"[np.float64(1.9), np.float64(8.4)]",1.331
+"GBM, progression on an MRI day",112,every 24 wk,26,70.3,35.9,34.4,"[np.float64(23.4), np.float64(46.1)]",1.958
+"GBM, progression on an MRI day",112,every 24 wk,39,35.3,20.1,15.2,"[np.float64(8.1), np.float64(22.7)]",1.758
+"GBM, progression on an MRI day",112,every 24 wk,52,25.0,14.7,10.3,"[np.float64(4.7), np.float64(17.1)]",1.706

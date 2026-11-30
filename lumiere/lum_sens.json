@@ -1,0 +1,866 @@
+[
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 9.4,
+  "ci95": [
+   2.7,
+   16.7
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 8.2,
+  "ci95": [
+   2.7,
+   13.6
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly, tolerance 0 wk",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 15.3,
+  "ci95": [
+   6.6,
+   24.6
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly, tolerance 0 wk",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 9.8,
+  "ci95": [
+   3.9,
+   17.8
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly, tolerance 3 wk",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 13.8,
+  "ci95": [
+   6.4,
+   21.4
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly, tolerance 3 wk",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 8.7,
+  "ci95": [
+   3.7,
+   14.5
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly, grid starts +4 wk",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 18.7,
+  "ci95": [
+   11.1,
+   27.6
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly, grid starts +4 wk",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 14.8,
+  "ci95": [
+   7.0,
+   23.1
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly, grid starts +8 wk",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 25.9,
+  "ci95": [
+   16.8,
+   36.8
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly, grid starts +8 wk",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 10.6,
+  "ci95": [
+   4.5,
+   16.8
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "24-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 25.9,
+  "ci95": [
+   16.8,
+   36.8
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "24-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 12.1,
+  "ci95": [
+   5.9,
+   20.2
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "24-weekly, grid starts +8 wk",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 39.8,
+  "ci95": [
+   28.7,
+   52.6
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "24-weekly, grid starts +8 wk",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 17.6,
+  "ci95": [
+   10.3,
+   26.2
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "every 2nd study",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 23.7,
+  "ci95": [
+   13.5,
+   34.1
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "every 2nd study",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 11.6,
+  "ci95": [
+   4.8,
+   19.9
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "every 3rd study",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 36.1,
+  "ci95": [
+   25.0,
+   49.1
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "every 3rd study",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 21.6,
+  "ci95": [
+   11.3,
+   31.5
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "10% random loss",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 2.7,
+  "ci95": [
+   -1.2,
+   9.2
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "10% random loss",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 2.3,
+  "ci95": [
+   -1.2,
+   8.3
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "25% random loss",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 7.2,
+  "ci95": [
+   -0.4,
+   18.1
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "25% random loss",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 6.3,
+  "ci95": [
+   -0.9,
+   14.7
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "40% random loss",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 11.3,
+  "ci95": [
+   1.4,
+   22.3
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 0.0,
+  "schedule": "40% random loss",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 10.8,
+  "ci95": [
+   0.2,
+   22.3
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "16-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 9.4,
+  "ci95": [
+   2.7,
+   16.7
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "16-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 8.2,
+  "ci95": [
+   2.7,
+   13.6
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "16-weekly, tolerance 0 wk",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 15.3,
+  "ci95": [
+   6.6,
+   24.6
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "16-weekly, tolerance 0 wk",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 9.8,
+  "ci95": [
+   3.9,
+   17.8
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "16-weekly, tolerance 3 wk",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 13.8,
+  "ci95": [
+   6.4,
+   21.4
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "16-weekly, tolerance 3 wk",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 8.7,
+  "ci95": [
+   3.7,
+   14.5
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "16-weekly, grid starts +4 wk",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 18.7,
+  "ci95": [
+   11.1,
+   27.6
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "16-weekly, grid starts +4 wk",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 14.8,
+  "ci95": [
+   7.0,
+   23.1
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "16-weekly, grid starts +8 wk",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 25.9,
+  "ci95": [
+   16.8,
+   36.8
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "16-weekly, grid starts +8 wk",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 10.6,
+  "ci95": [
+   4.5,
+   16.8
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "24-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 25.9,
+  "ci95": [
+   16.8,
+   36.8
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "24-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 12.1,
+  "ci95": [
+   5.9,
+   20.2
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "24-weekly, grid starts +8 wk",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 39.8,
+  "ci95": [
+   28.7,
+   52.6
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "24-weekly, grid starts +8 wk",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 17.6,
+  "ci95": [
+   10.3,
+   26.2
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "every 2nd study",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 23.7,
+  "ci95": [
+   13.5,
+   34.1
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "every 2nd study",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 11.6,
+  "ci95": [
+   4.8,
+   19.9
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "every 3rd study",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 36.1,
+  "ci95": [
+   25.0,
+   49.1
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "every 3rd study",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 21.6,
+  "ci95": [
+   11.3,
+   31.5
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "10% random loss",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 2.7,
+  "ci95": [
+   -1.2,
+   9.2
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "10% random loss",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 2.3,
+  "ci95": [
+   -1.2,
+   8.3
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "25% random loss",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 7.2,
+  "ci95": [
+   -0.4,
+   18.1
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "25% random loss",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 6.3,
+  "ci95": [
+   -0.9,
+   14.7
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "40% random loss",
+  "landmark_wk": 26,
+  "all_study_KM": 60.0,
+  "change_mean": 11.3,
+  "ci95": [
+   1.4,
+   22.3
+  ]
+ },
+ {
+  "death_rule": "death window 12 wk (primary)",
+  "earliest_progression_wk": 12.0,
+  "schedule": "40% random loss",
+  "landmark_wk": 52,
+  "all_study_KM": 17.3,
+  "change_mean": 10.8,
+  "ci95": [
+   0.2,
+   22.3
+  ]
+ },
+ {
+  "death_rule": "death window 8 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 26,
+  "all_study_KM": 60.9,
+  "change_mean": 8.5,
+  "ci95": [
+   1.9,
+   15.9
+  ]
+ },
+ {
+  "death_rule": "death window 8 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 52,
+  "all_study_KM": 17.6,
+  "change_mean": 7.9,
+  "ci95": [
+   2.5,
+   13.5
+  ]
+ },
+ {
+  "death_rule": "death window 8 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "24-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 26,
+  "all_study_KM": 60.9,
+  "change_mean": 24.9,
+  "ci95": [
+   15.3,
+   35.8
+  ]
+ },
+ {
+  "death_rule": "death window 8 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "24-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 52,
+  "all_study_KM": 17.6,
+  "change_mean": 11.8,
+  "ci95": [
+   5.6,
+   20.0
+  ]
+ },
+ {
+  "death_rule": "death window 8 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "every 2nd study",
+  "landmark_wk": 26,
+  "all_study_KM": 60.9,
+  "change_mean": 22.8,
+  "ci95": [
+   12.2,
+   32.7
+  ]
+ },
+ {
+  "death_rule": "death window 8 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "every 2nd study",
+  "landmark_wk": 52,
+  "all_study_KM": 17.6,
+  "change_mean": 11.4,
+  "ci95": [
+   4.4,
+   19.7
+  ]
+ },
+ {
+  "death_rule": "death window 8 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "25% random loss",
+  "landmark_wk": 26,
+  "all_study_KM": 60.9,
+  "change_mean": 7.1,
+  "ci95": [
+   -0.4,
+   18.0
+  ]
+ },
+ {
+  "death_rule": "death window 8 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "25% random loss",
+  "landmark_wk": 52,
+  "all_study_KM": 17.6,
+  "change_mean": 6.3,
+  "ci95": [
+   -1.1,
+   15.2
+  ]
+ },
+ {
+  "death_rule": "death window 26 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 26,
+  "all_study_KM": 60.4,
+  "change_mean": 10.4,
+  "ci95": [
+   4.3,
+   17.5
+  ]
+ },
+ {
+  "death_rule": "death window 26 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 52,
+  "all_study_KM": 17.1,
+  "change_mean": 6.9,
+  "ci95": [
+   2.1,
+   12.6
+  ]
+ },
+ {
+  "death_rule": "death window 26 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "24-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 26,
+  "all_study_KM": 60.4,
+  "change_mean": 25.5,
+  "ci95": [
+   16.4,
+   36.3
+  ]
+ },
+ {
+  "death_rule": "death window 26 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "24-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 52,
+  "all_study_KM": 17.1,
+  "change_mean": 13.0,
+  "ci95": [
+   6.1,
+   21.5
+  ]
+ },
+ {
+  "death_rule": "death window 26 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "every 2nd study",
+  "landmark_wk": 26,
+  "all_study_KM": 60.4,
+  "change_mean": 23.3,
+  "ci95": [
+   13.1,
+   33.6
+  ]
+ },
+ {
+  "death_rule": "death window 26 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "every 2nd study",
+  "landmark_wk": 52,
+  "all_study_KM": 17.1,
+  "change_mean": 12.6,
+  "ci95": [
+   5.4,
+   20.6
+  ]
+ },
+ {
+  "death_rule": "death window 26 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "25% random loss",
+  "landmark_wk": 26,
+  "all_study_KM": 60.4,
+  "change_mean": 7.3,
+  "ci95": [
+   -0.3,
+   17.7
+  ]
+ },
+ {
+  "death_rule": "death window 26 wk",
+  "earliest_progression_wk": 0.0,
+  "schedule": "25% random loss",
+  "landmark_wk": 52,
+  "all_study_KM": 17.1,
+  "change_mean": 6.2,
+  "ci95": [
+   -1.2,
+   14.9
+  ]
+ },
+ {
+  "death_rule": "deaths censored",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 26,
+  "all_study_KM": 61.7,
+  "change_mean": 7.7,
+  "ci95": [
+   0.7,
+   14.9
+  ]
+ },
+ {
+  "death_rule": "deaths censored",
+  "earliest_progression_wk": 0.0,
+  "schedule": "16-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 52,
+  "all_study_KM": 17.8,
+  "change_mean": 7.7,
+  "ci95": [
+   2.5,
+   13.3
+  ]
+ },
+ {
+  "death_rule": "deaths censored",
+  "earliest_progression_wk": 0.0,
+  "schedule": "24-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 26,
+  "all_study_KM": 61.7,
+  "change_mean": 24.1,
+  "ci95": [
+   14.7,
+   35.1
+  ]
+ },
+ {
+  "death_rule": "deaths censored",
+  "earliest_progression_wk": 0.0,
+  "schedule": "24-weekly (tolerance 1 wk, phase 0)",
+  "landmark_wk": 52,
+  "all_study_KM": 17.8,
+  "change_mean": 11.6,
+  "ci95": [
+   5.2,
+   19.8
+  ]
+ },
+ {
+  "death_rule": "deaths censored",
+  "earliest_progression_wk": 0.0,
+  "schedule": "every 2nd study",
+  "landmark_wk": 26,
+  "all_study_KM": 61.7,
+  "change_mean": 22.0,
+  "ci95": [
+   11.9,
+   32.0
+  ]
+ },
+ {
+  "death_rule": "deaths censored",
+  "earliest_progression_wk": 0.0,
+  "schedule": "every 2nd study",
+  "landmark_wk": 52,
+  "all_study_KM": 17.8,
+  "change_mean": 11.1,
+  "ci95": [
+   4.4,
+   19.3
+  ]
+ },
+ {
+  "death_rule": "deaths censored",
+  "earliest_progression_wk": 0.0,
+  "schedule": "25% random loss",
+  "landmark_wk": 26,
+  "all_study_KM": 61.7,
+  "change_mean": 7.0,
+  "ci95": [
+   -0.5,
+   17.5
+  ]
+ },
+ {
+  "death_rule": "deaths censored",
+  "earliest_progression_wk": 0.0,
+  "schedule": "25% random loss",
+  "landmark_wk": 52,
+  "all_study_KM": 17.8,
+  "change_mean": 6.3,
+  "ci95": [
+   -1.1,
+   15.2
+  ]
+ }
+]

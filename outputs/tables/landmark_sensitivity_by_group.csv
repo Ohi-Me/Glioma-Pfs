@@ -1,0 +1,9 @@
+Group,Comparison,Arms,Mean |difference| (points),95% CI,Max,Share ≥ 5 points
+rGBM,24 wk vs 26 wk,30,1.92,1.07–2.82,7.0,0.167
+rGBM,26 wk vs calendar 6 mo,30,0.06,0.01–0.14,0.8,0.0
+rGBM,24 wk vs calendar 6 mo,30,1.98,1.14–2.87,7.1,0.167
+rGBM,22 wk vs 30 wk,30,6.75,4.78–8.72,16.6,0.6
+MEN,24 wk vs 26 wk,5,1.27,0.0–3.36,5.2,0.2
+MEN,26 wk vs calendar 6 mo,5,0.0,0.0–0.0,0.0,0.0
+MEN,24 wk vs calendar 6 mo,5,1.27,0.0–3.36,5.2,0.2
+MEN,22 wk vs 30 wk,5,4.67,1.0–8.43,10.8,0.4

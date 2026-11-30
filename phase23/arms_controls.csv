@@ -1,0 +1,50 @@
+pmid,text_source,setting,tumour,phase,randomized,reader,criteria,confirmation,interval,label,agents_raw,control,n,pfs6_rep,median_pfs,pfs6_c,pfs6_i,mpfs_c,mpfs_i,year,pfs6_der,pfs6_any,derived,central,elig,ctype,rano
+19204207,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,control,temozolomide|carmustine,True,,24.0,,,,,,2009,,24.0,False,False,True,other,False
+19688297,abstract,recurrent,glioblastoma,III,True,not stated,not stated,not stated,,monotherapy arm,hydroxyurea,True,,7.0,1.5,,,,,2010,6.25,7.0,False,False,True,other,False
+20124186,abstract,recurrent,glioblastoma,III,True,not stated,not stated,not stated,,lomustine,lomustine,True,92.0,,1.6,,,,,2010,7.432544468767007,7.432544468767007,True,False,True,lomustine,False
+20511192,abstract,recurrent,glioblastoma,III,True,not stated,not stated,not stated,,GW,carmustine,True,,,,,,,,2010,,,False,False,True,other,False
+23940216,abstract,recurrent,glioblastoma,III,True,both,not stated,not stated,,lomustine (110 mg/m(2)) plus a placebo,lomustine|placebo,True,,,,,,,,2013,,,False,True,True,lomustine,False
+24947255,abstract,recurrent,glioblastoma,III,True,not stated,not stated,not stated,,placebo plus lomustine and then placebo plus SOC,placebo|lomustine,True,,,,,,,,2014,,,False,False,True,lomustine,False
+25035291,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,lomustine,lomustine,True,47.0,,,,,,,2014,,,False,False,True,lomustine,False
+25140039,abstract,recurrent,glioblastoma,II,True,central/independent,not stated,not stated,,T,temozolomide,True,,23.0,,23.0,,,,2015,,23.0,False,True,True,other,False
+25338498,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,rRT,radiotherapy,True,26.0,3.8,2.5,,,,,2014,18.94645708137998,3.8,False,False,True,other,False
+25899986,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,6.0,lomustine,lomustine,True,,,,,,,,2015,,,False,False,True,lomustine,False
+26042933,pmc_fulltext,recurrent,glioblastoma,II,True,not stated,RANO,not stated,,Lomustine single agent,lomustine,True,42.0,,,,,,,2015,,,False,False,True,lomustine,True
+26130744,abstract,recurrent,glioblastoma,II,True,not stated,mRANO,not stated,,monotherapy,bevacizumab,True,,,3.5,,,,,2015,30.47534135511189,30.47534135511189,True,False,True,bevacizumab,True
+26902851,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,placebo + lomustine,placebo|lomustine,True,40.0,,2.0,,,,,2016,12.5,12.5,True,False,True,lomustine,False
+26929887,pmc_fulltext,recurrent,glioblastoma,III,True,not stated,not stated,not stated,,lomustine,lomustine,True,,,,,,,,2016,,,False,False,True,lomustine,False
+27232884,pmc_fulltext,recurrent,glioblastoma,II,True,not stated,mRANO,not stated,6.0,cediranib plus placebo,cediranib|placebo,True,19.0,15.8,2.8,,,,,2016,22.643091606597668,15.8,False,False,True,other,True
+27406589,pmc_fulltext,recurrent,glioblastoma,II,True,central/independent,RANO,not stated,6.0,Bevacizumab alone,bevacizumab,True,36.0,23.6,4.1,23.6,,4.1,,2016,36.26338151190562,23.6,False,True,True,bevacizumab,True
+27918718,abstract,recurrent,glioblastoma,II,True,not stated,RANO,not stated,,Pla + Bev,placebo|bevacizumab,True,65.0,,2.9,,,,,2017,23.833033273665848,23.833033273665848,True,False,True,bevacizumab,True
+28534153,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,bevacizumab monotherapy,bevacizumab,True,,,,,,,,2017,,,False,False,True,bevacizumab,False
+28678383,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,2.0,bevacizumab,bevacizumab,True,,,,,,,,2017,,,False,False,True,bevacizumab,False
+28988341,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,AXI,axitinib,True,50.0,26.0,,,,,,2018,,26.0,False,False,True,other,False
+29298660,pmc_fulltext,recurrent,glioblastoma,II,True,not stated,other,not stated,,Arm B – Standard Arm,observation,True,81.0,,,,,,,2018,,,False,False,True,other,False
+30157683,pmc_fulltext,recurrent,glioblastoma,II,True,not stated,iRANO,not stated,8.0,Placebo control + bevacizumab,placebo|bevacizumab,True,4.0,,5.4,,,,,2018,46.29373561436453,46.29373561436453,True,False,True,bevacizumab,True
+30266892,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,CCNU + placebo,lomustine|placebo,True,62.0,,1.8,,,,,2019,9.921256574801248,9.921256574801248,True,False,True,lomustine,False
+30500939,abstract,recurrent,glioblastoma,III,True,not stated,not stated,not stated,,placebo,placebo,True,30.0,,,,,,,2019,,,False,False,True,other,False
+30522967,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,lomustine,lomustine,True,60.0,,,,,,,2019,,,False,False,True,lomustine,False
+31290996,pmc_fulltext,recurrent,glioblastoma,II,True,central/independent,RANO,not stated,2.0,Arm B,bevacizumab|placebo,True,38.0,18.4,3.2,,,,,2019,27.26269331663144,18.4,False,True,True,bevacizumab,True
+31747009,pmc_fulltext,recurrent,glioblastoma,II,True,central/independent,RANO,not stated,8.0,Lomustine or TMZ,lomustine|temozolomide,True,86.0,,1.9,,,1.9,,2020,11.204151201723198,11.204151201723198,True,True,True,lomustine,True
+31844890,pmc_fulltext,recurrent,glioblastoma,III,True,central/independent,RANO,not stated,8.0,Bevacizumab,bevacizumab,True,128.0,,3.7,,,3.7,,2020,32.496998493544766,32.496998493544766,True,True,True,bevacizumab,True
+32154928,pmc_fulltext,recurrent,glioblastoma,II,True,central/independent,RANO,not stated,,Bevacizumab + Placebo,bevacizumab|placebo,True,58.0,41.1,4.8,,,,,2020,42.044820762685724,41.1,False,True,True,bevacizumab,True
+32166308,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,bevacizumab,bevacizumab,True,41.0,,3.9,,,,,2020,34.42523627985673,34.42523627985673,True,False,True,bevacizumab,False
+32437507,pmc_fulltext,recurrent,glioblastoma,III,True,investigator/local,RANO,yes,8.0,bevacizumab,bevacizumab,True,185.0,,3.5,,,,3.5,2020,30.47534135511189,30.47534135511189,True,False,True,bevacizumab,True
+32518098,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,lomustine,lomustine,True,60.0,,,,,,,2020,,,False,False,True,lomustine,False
+33119048,abstract,recurrent,high-grade glioma (mixed),II/III,True,not stated,not stated,not stated,,SOC control,lomustine|temozolomide|bevacizumab,True,202.0,,,,,,,2020,,,False,False,True,lomustine+bevacizumab,False
+33601293,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,TMZ or oral lomustine (CCNU) 110 mg/m2,temozolomide|lomustine,True,,,,,,,,2021,,,False,False,True,lomustine,False
+34377989,pmc_fulltext,recurrent,glioblastoma,III,True,not stated,RANO,not stated,,Bevacizumab,bevacizumab,True,80.0,,,,,,,2021,,,False,False,True,bevacizumab,True
+34388515,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,8.0,lomustine,lomustine,True,60.0,,,,,,,2021,,,False,False,True,lomustine,False
+34863458,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,bevacizumab,bevacizumab,True,,,,,,,,2021,,,False,False,True,bevacizumab,False
+35045869,pmc_fulltext,recurrent,glioblastoma,II,True,investigator/local,RANO,not stated,8.0,standard treatment arm,temozolomide,True,30.0,,,,,,,2022,,,False,False,True,other,True
+36260832,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,BEV alone,bevacizumab,True,,29.1,3.8,,,,,2023,33.47260253061181,29.1,False,False,True,bevacizumab,False
+36807048,abstract,recurrent,high-grade glioma (mixed),II,True,not stated,not stated,not stated,,placebo,placebo,True,15.0,,,,,,,2023,,,False,False,True,other,False
+37000452,pmc_fulltext,recurrent,glioblastoma,II/III,True,investigator/local,RANO,not stated,12.0,SOC,temozolomide|lomustine|procarbazine|vincristine,True,45.0,24.0,2.6,,,,,2023,20.19832680036432,24.0,False,False,True,lomustine,True
+37093199,pmc_fulltext,recurrent,high-grade glioma (mixed),II,True,investigator/local,RANO,not stated,8.0,arm 2 (bevacizumab monotherapy),bevacizumab,True,12.0,,,,,,,2023,,,False,False,True,bevacizumab,True
+37494539,pmc_fulltext,recurrent,glioblastoma,II/III,True,not stated,not stated,not stated,,Lomustine,lomustine,True,149.0,,,,,,,2023,,,False,False,True,lomustine,False
+38279087,pmc_fulltext,recurrent,glioblastoma,II,True,investigator/local,RANO,not stated,,placebo,placebo,True,33.0,,,,,,,2024,,,False,False,True,other,True
+38883194,pmc_fulltext,recurrent,glioblastoma,III,True,not stated,not stated,not stated,,lomustine alone,lomustine,True,,,1.5,,,,,2024,6.25,6.25,True,False,True,lomustine,False
+40110057,pmc_fulltext,recurrent,glioblastoma,III,True,not stated,not stated,not stated,,lomustine alone,lomustine,True,149.0,,1.5,,,,,2025,6.25,6.25,True,False,True,lomustine,False
+41325560,pmc_fulltext,recurrent,high-grade glioma (mixed),III,True,investigator/local,RANO,not stated,,Lomustine Monotherapy,lomustine,True,171.0,,7.2,,,,7.2,2026,56.12310241546865,56.12310241546865,True,False,True,lomustine,True
+41533333,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,control group,,True,59.0,,,,,,,2026,,,False,False,True,other,False
+41821581,pmc_fulltext,recurrent,high-grade glioma (mixed),III,True,investigator/local,RANO,not stated,4.0,control,temozolomide|cisplatin|etoposide,True,41.0,,1.1,,,,,2026,2.2804376651272604,2.2804376651272604,True,False,True,other,True

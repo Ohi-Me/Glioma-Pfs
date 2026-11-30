@@ -1,0 +1,28 @@
+{
+ "reps": 300,
+ "sims": 1000,
+ "arm_level_rejection_at_05": {
+  "mean": 0.03862745098039216,
+  "per_arm": {
+   "Anlotinib": 0.047,
+   "Axi_Avel_1": 0.027,
+   "Axi_Avel_2": 0.047,
+   "CediGefit": 0.057,
+   "Cediranib": 0.04,
+   "Erlo_Siro": 0.03,
+   "GLOBE_Bev": 0.057,
+   "GLOBE_VB111": 0.043,
+   "ON01": 0.027,
+   "Pembro": 0.05,
+   "Pembro_Bev": 0.04,
+   "STELLAR_lom1": 0.02,
+   "STELLAR_lom2": 0.04,
+   "STELLAR_sun1": 0.033,
+   "STELLAR_sun2": 0.04,
+   "Sagopilone": 0.04,
+   "TRC102": 0.02
+  }
+ },
+ "trial_level_rejection_at_05": 0.06,
+ "trial_level_rejection_at_01": 0.006666666666666667
+}

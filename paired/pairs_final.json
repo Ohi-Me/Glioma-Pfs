@@ -1,0 +1,398 @@
+{
+ "counts": {
+  "rows": 26,
+  "studies": 16,
+  "studies_by_stratum": {
+   "adult GBM": 11,
+   "adult HGG": 1,
+   "adult IDH-mutant grade 2 glioma": 1,
+   "meningioma": 1,
+   "paediatric glioma": 2
+  },
+  "quantitative_median_rows": 19,
+  "landmark_rows": 6,
+  "sign_only_rows": 1,
+  "by_verification": {
+   "verbatim": 15,
+   "secondary": 4,
+   "registry": 4,
+   "abstract": 1,
+   "registry-derived": 1,
+   "derived": 1
+  }
+ },
+ "median_ratio_by_stratum_category": {
+  "adult GBM | confirmation vs non-confirmation criteria": {
+   "k_studies": 3,
+   "geo_mean_ratio": 1.549,
+   "min": 1.33,
+   "max": 2.05,
+   "magnitude_ratio": 1.617,
+   "geo_mean_ci95": [
+    1.325,
+    2.048
+   ],
+   "magnitude_ci95": [
+    1.325,
+    2.048
+   ],
+   "studies": [
+    "Audencel_DC",
+    "ICB_iRANO",
+    "Volumetric_RANO2_ndGBM"
+   ]
+  },
+  "adult GBM | other criteria (Macdonald/RECIST vs RANO)": {
+   "k_studies": 3,
+   "geo_mean_ratio": 1.274,
+   "min": 0.95,
+   "max": 2.0,
+   "magnitude_ratio": 1.498,
+   "geo_mean_ci95": [
+    0.952,
+    2.0
+   ],
+   "magnitude_ci95": [
+    1.05,
+    2.0
+   ],
+   "studies": [
+    "Audencel_DC",
+    "Gallego2012",
+    "JG002_BNCT"
+   ]
+  },
+  "adult GBM | progression-date definition": {
+   "k_studies": 1,
+   "geo_mean_ratio": 1.341,
+   "min": 1.34,
+   "max": 1.34,
+   "magnitude_ratio": 1.341,
+   "ci": "not estimated (<3 studies)",
+   "studies": [
+    "ERP_consensus"
+   ]
+  },
+  "adult GBM | reader (local/investigator vs central)": {
+   "k_studies": 3,
+   "geo_mean_ratio": 1.27,
+   "min": 1.08,
+   "max": 1.4,
+   "magnitude_ratio": 1.303,
+   "geo_mean_ci95": [
+    1.083,
+    1.401
+   ],
+   "magnitude_ci95": [
+    1.083,
+    1.401
+   ],
+   "studies": [
+    "AVAglio",
+    "CABARET",
+    "CheckMate 548"
+   ]
+  },
+  "adult GBM | volumetric vs 2D": {
+   "k_studies": 1,
+   "geo_mean_ratio": 1.286,
+   "min": 1.29,
+   "max": 1.29,
+   "magnitude_ratio": 1.286,
+   "ci": "not estimated (<3 studies)",
+   "studies": [
+    "Audencel_DC"
+   ]
+  },
+  "adult IDH-mutant grade 2 glioma | reader (local/investigator vs central)": {
+   "k_studies": 1,
+   "geo_mean_ratio": 1.27,
+   "min": 1.27,
+   "max": 1.27,
+   "magnitude_ratio": 1.27,
+   "ci": "not estimated (<3 studies)",
+   "studies": [
+    "INDIGO"
+   ]
+  },
+  "paediatric glioma | reader (local/investigator vs central)": {
+   "k_studies": 2,
+   "geo_mean_ratio": 1.117,
+   "min": 0.45,
+   "max": 2.76,
+   "magnitude_ratio": 2.49,
+   "ci": "not estimated (<3 studies)",
+   "studies": [
+    "Dabrafenib_pHGG",
+    "NCT02684058"
+   ]
+  }
+ },
+ "study_level_log_ratios": [
+  {
+   "stratum": "adult GBM",
+   "category": "confirmation vs non-confirmation criteria",
+   "study_id": "Audencel_DC",
+   "ratio": 2.048
+  },
+  {
+   "stratum": "adult GBM",
+   "category": "confirmation vs non-confirmation criteria",
+   "study_id": "ICB_iRANO",
+   "ratio": 1.37
+  },
+  {
+   "stratum": "adult GBM",
+   "category": "confirmation vs non-confirmation criteria",
+   "study_id": "Volumetric_RANO2_ndGBM",
+   "ratio": 1.325
+  },
+  {
+   "stratum": "adult GBM",
+   "category": "other criteria (Macdonald/RECIST vs RANO)",
+   "study_id": "Audencel_DC",
+   "ratio": 0.952
+  },
+  {
+   "stratum": "adult GBM",
+   "category": "other criteria (Macdonald/RECIST vs RANO)",
+   "study_id": "Gallego2012",
+   "ratio": 1.085
+  },
+  {
+   "stratum": "adult GBM",
+   "category": "other criteria (Macdonald/RECIST vs RANO)",
+   "study_id": "JG002_BNCT",
+   "ratio": 2.0
+  },
+  {
+   "stratum": "adult GBM",
+   "category": "progression-date definition",
+   "study_id": "ERP_consensus",
+   "ratio": 1.341
+  },
+  {
+   "stratum": "adult GBM",
+   "category": "reader (local/investigator vs central)",
+   "study_id": "AVAglio",
+   "ratio": 1.349
+  },
+  {
+   "stratum": "adult GBM",
+   "category": "reader (local/investigator vs central)",
+   "study_id": "CABARET",
+   "ratio": 1.083
+  },
+  {
+   "stratum": "adult GBM",
+   "category": "reader (local/investigator vs central)",
+   "study_id": "CheckMate 548",
+   "ratio": 1.401
+  },
+  {
+   "stratum": "adult GBM",
+   "category": "volumetric vs 2D",
+   "study_id": "Audencel_DC",
+   "ratio": 1.286
+  },
+  {
+   "stratum": "adult IDH-mutant grade 2 glioma",
+   "category": "reader (local/investigator vs central)",
+   "study_id": "INDIGO",
+   "ratio": 1.27
+  },
+  {
+   "stratum": "paediatric glioma",
+   "category": "reader (local/investigator vs central)",
+   "study_id": "Dabrafenib_pHGG",
+   "ratio": 0.452
+  },
+  {
+   "stratum": "paediatric glioma",
+   "category": "reader (local/investigator vs central)",
+   "study_id": "NCT02684058",
+   "ratio": 2.762
+  }
+ ],
+ "landmark_differences": [
+  {
+   "study_id": "Gallego2012",
+   "stratum": "adult GBM",
+   "category": "other criteria (Macdonald/RECIST vs RANO)",
+   "measure": "PFS6",
+   "ref_label": "RANO",
+   "alt_label": "Macdonald",
+   "ref_value": 23.5,
+   "alt_value": "29.4",
+   "diff_pts": 5.899999999999999,
+   "n": 68.0,
+   "verification": "verbatim",
+   "source": "PMC3337315"
+  },
+  {
+   "study_id": "JG002_BNCT",
+   "stratum": "adult GBM",
+   "category": "other criteria (Macdonald/RECIST vs RANO)",
+   "measure": "PFS6",
+   "ref_label": "RANO",
+   "alt_label": "RECIST",
+   "ref_value": 5.3,
+   "alt_value": "7.9",
+   "diff_pts": 2.6000000000000005,
+   "n": NaN,
+   "verification": "secondary",
+   "source": "PMC10122211 (review); RANO values also in PMC8209606"
+  },
+  {
+   "study_id": "ERP_consensus",
+   "stratum": "adult GBM",
+   "category": "progression-date definition",
+   "measure": "PFS12",
+   "ref_label": "earliest radiological progression",
+   "alt_label": "RANO progression date",
+   "ref_value": 29.0,
+   "alt_value": "47",
+   "diff_pts": 18.0,
+   "n": NaN,
+   "verification": "verbatim",
+   "source": "PMC6132963"
+  },
+  {
+   "study_id": "ACRIN6677",
+   "stratum": "adult GBM",
+   "category": "reader (local/investigator vs central)",
+   "measure": "PFS6",
+   "ref_label": "central",
+   "alt_label": "local",
+   "ref_value": 46.6,
+   "alt_value": "39.8",
+   "diff_pts": -6.800000000000004,
+   "n": 103.0,
+   "verification": "registry-derived",
+   "source": "NCT00433381 registry"
+  },
+  {
+   "study_id": "RTOG0837",
+   "stratum": "adult GBM",
+   "category": "reader (local/investigator vs central)",
+   "measure": "PFS6",
+   "ref_label": "central",
+   "alt_label": "local",
+   "ref_value": 39.0,
+   "alt_value": "60.6",
+   "diff_pts": 21.6,
+   "n": 137.0,
+   "verification": "derived",
+   "source": "PMC10660192"
+  },
+  {
+   "study_id": "A071401_meningioma",
+   "stratum": "meningioma",
+   "category": "volumetric vs 2D",
+   "measure": "PFS6",
+   "ref_label": "Macdonald (2D)",
+   "alt_label": "volumetric",
+   "ref_value": 57.0,
+   "alt_value": "57",
+   "diff_pts": 0.0,
+   "n": 21.0,
+   "verification": "verbatim",
+   "source": "PMC12920099"
+  }
+ ],
+ "sign_only": [
+  {
+   "study_id": "BNCT_mRANO",
+   "stratum": "adult HGG",
+   "category": "confirmation vs non-confirmation criteria",
+   "ref_label": "RANO",
+   "alt_label": "mRANO",
+   "ref_value": 1.87,
+   "notes": "mRANO median not reached (range 1.91-5.75); sign only"
+  }
+ ],
+ "rct_exploratory": [
+  {
+   "trial": "AVAglio",
+   "arm_median_ratios": [
+    1.26,
+    1.44
+   ],
+   "HR_investigator": 0.64,
+   "HR_central": 0.61,
+   "HR_ratio": 1.049,
+   "note": ""
+  },
+  {
+   "trial": "CheckMate 548",
+   "arm_median_ratios": [
+    1.33,
+    1.48
+   ],
+   "HR_investigator": 1.0,
+   "HR_central": 1.1,
+   "HR_ratio": 0.909,
+   "note": ""
+  },
+  {
+   "trial": "INDIGO",
+   "arm_median_ratios": [
+    1.27
+   ],
+   "HR_investigator": 0.35,
+   "HR_central": 0.39,
+   "HR_ratio": 0.897,
+   "note": "INDIGO vorasidenib-arm investigator median not reached"
+  }
+ ],
+ "sensitivity_reported_only": {
+  "confirmation vs non-confirmation criteria": {
+   "k_studies": 3,
+   "geo_mean_ratio": 1.549,
+   "min": 1.33,
+   "max": 2.05,
+   "studies": [
+    "Audencel_DC",
+    "ICB_iRANO",
+    "Volumetric_RANO2_ndGBM"
+   ]
+  },
+  "other criteria (Macdonald/RECIST vs RANO)": {
+   "k_studies": 2,
+   "geo_mean_ratio": 1.017,
+   "min": 0.95,
+   "max": 1.09,
+   "studies": [
+    "Audencel_DC",
+    "Gallego2012"
+   ]
+  },
+  "progression-date definition": {
+   "k_studies": 1,
+   "geo_mean_ratio": 1.341,
+   "min": 1.34,
+   "max": 1.34,
+   "studies": [
+    "ERP_consensus"
+   ]
+  },
+  "reader (local/investigator vs central)": {
+   "k_studies": 1,
+   "geo_mean_ratio": 1.401,
+   "min": 1.4,
+   "max": 1.4,
+   "studies": [
+    "CheckMate 548"
+   ]
+  },
+  "volumetric vs 2D": {
+   "k_studies": 1,
+   "geo_mean_ratio": 1.286,
+   "min": 1.29,
+   "max": 1.29,
+   "studies": [
+    "Audencel_DC"
+   ]
+  }
+ }
+}

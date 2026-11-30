@@ -1,0 +1,33 @@
+id,role,arm,source,interval_wk,missed_rate,criteria,confirmation,date_definition,reader,pfs6,basis
+Lamborn2008_NABTC,benchmark,,PMC2613818,8.0,,Macdonald,no,unclear,investigator,15.0,repeat scans every 8 weeks; Macdonald; confirmation by repeat imaging not required; progression determined by local institutional investigator; benchmark 15% (grade IV)
+Ballman2007_NCCTG,benchmark,,PMC1828103,8.7,,unclear,unclear,unclear,unclear,9.0,evaluated every two months; criteria and reader not stated; recurrent GBM PFS6 9%
+ANG1005_A1,trial,ANG1005_A1,PMC11662161,,,RANO,no,first observed,investigator,,RANO; local investigator; MRI date used as progression date; interval not stated
+ANG1005_A3,trial,ANG1005_A3,PMC11662161,,,RANO,no,first observed,investigator,,as ANG1005_A1
+Sagopilone,trial,Sagopilone,PMC3164435,6.0,,Macdonald,no,unclear,unclear,,MRI after every two 3-week cycles; Macdonald; confirmation for response only; reader not stated
+Cediranib,trial,Cediranib,PMC4883746,6.0,,RANO,unclear,unclear,unclear,,MRI every six weeks; modified RANO; reader not stated
+CediGefit,trial,CediGefit,PMC4883746,6.0,,RANO,unclear,unclear,unclear,,as Cediranib
+STELLAR_lom1,trial,STELLAR_lom1,PMC11303865,6.0,,RANO,yes,first observed,unclear,,MRI every 6 weeks; RANO; disputable PD continued to next assessment and back-dated when confirmed; central review in part 2 only
+STELLAR_sun1,trial,STELLAR_sun1,PMC11303865,6.0,,RANO,yes,first observed,unclear,,as STELLAR_lom1
+STELLAR_lom2,trial,STELLAR_lom2,PMC11303865,6.0,,RANO,yes,first observed,unclear,,as STELLAR_lom1
+STELLAR_sun2,trial,STELLAR_sun2,PMC11303865,6.0,,RANO,yes,first observed,unclear,,as STELLAR_lom1
+Axi_Avel_1,trial,Axi_Avel_1,PMC7570224,6.0,,RANO,yes,unclear,investigator,,iRANO (confirmation of progression); assessed by investigators
+Axi_Avel_2,trial,Axi_Avel_2,PMC7570224,6.0,,RANO,yes,unclear,investigator,,as Axi_Avel_1
+Pembro_Bev,trial,Pembro_Bev,PMC8284901,6.0,,unclear,unclear,unclear,unclear,,no machine-readable full text; interval from earlier schedule extraction
+Pembro,trial,Pembro,PMC8284901,6.0,,unclear,unclear,unclear,unclear,,as Pembro_Bev
+GLOBE_VB111,trial,GLOBE_VB111,PMC7229248,8.0,,RANO,no,first observed,unclear,,MRI every 8 weeks assessed locally and by central blinded review; RANO; PFS to date of progression
+GLOBE_Bev,trial,GLOBE_Bev,PMC7229248,8.0,,RANO,no,first observed,unclear,,as GLOBE_VB111
+BNCT,trial,BNCT,PMC8209606,,,RANO,no,first observed,unclear,,MRI at 4 8 12 20 28 weeks (irregular); RANO by investigator and central reviewer separately; first observed progression
+Bev_Japan,trial,Bev_Japan,PMC3448378,,,Macdonald,no,unclear,central,,independent radiology facility; Macdonald; confirmation for response only
+Bev_Fote,trial,Bev_Fote,PMC3905193,,,RANO,no,unclear,investigator,,study investigators determined response; RANO; MRI after induction then every other maintenance cycle
+Imatinib_HU,trial,Imatinib_HU,PMC2795431,,,Macdonald,unclear,unclear,central,,modified Macdonald; central independent review
+Erlo_Siro,trial,Erlo_Siro,PMC2844073,8.7,,unclear,unclear,unclear,unclear,,no machine-readable full text
+Metro_Etop,trial,Metro_Etop,PMC3102515,,,unclear,unclear,unclear,unclear,,no machine-readable full text
+Metro_Temo,trial,Metro_Temo,PMC3102515,,,unclear,unclear,unclear,unclear,,no machine-readable full text
+Bosutinib,trial,Bosutinib,PMC4323868,,,unclear,unclear,unclear,unclear,,no machine-readable full text
+Cabo_prior100,trial,Cabo_prior100,PMC5777491,,,RANO,no,unclear,central,,MRI every 6 to 8 weeks; modified RANO; independent radiology facility
+Cabo_naive100,trial,Cabo_naive100,PMC5777496,,,RANO,no,unclear,central,,as Cabo_prior100
+Cabo_naive140,trial,Cabo_naive140,PMC5777496,,,RANO,no,unclear,central,,as Cabo_prior100
+Toci_Atezo,trial,Toci_Atezo,PMC13784342,,,RANO,yes,unclear,unclear,,registry: modified RANO with iRANO adaptations; no machine-readable full text
+TRC102,trial,TRC102,PMC11293959,8.0,,unclear,unclear,unclear,unclear,,no machine-readable full text; interval from earlier schedule extraction
+Anlotinib,trial,Anlotinib,PMC10763299,6.0,,RANO,no,unclear,investigator,,MRI every 6 weeks; RANO; investigator-assessed
+ON01,trial,ON01,PMC13186480,4.35,,RANO,unclear,unclear,central,,monthly MRI in first half-year; RANO re-evaluation; five independent central reviewers

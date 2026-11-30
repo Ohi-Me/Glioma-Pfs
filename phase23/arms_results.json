@@ -1,0 +1,489 @@
+{
+ "note": "PROVISIONAL: model-assisted extraction, not yet verified by human reviewers",
+ "counts": {
+  "arms": 428,
+  "trials": 200,
+  "eligible_recurrent_arms": 140,
+  "eligible_with_reported_pfs6": 33,
+  "eligible_with_pfs6_any": 65
+ },
+ "A_shrinkage": {
+  "all_pairs": {
+   "pairs": 35,
+   "agents": 14,
+   "phase2_trials": 22,
+   "rand_trials": 12,
+   "median_phase2_pfs6": 20.0,
+   "median_rand_pfs6": 7.7,
+   "geo_mean_ratio_rand_over_phase2": 0.633,
+   "ci95_cluster_boot": [
+    0.467,
+    1.018
+   ],
+   "pct_pairs_rand_lower": 71.4,
+   "wilcoxon_p": 0.01401,
+   "with_control": 22,
+   "median_rand_control_pfs6": 27.2,
+   "pct_phase2_above_rand_control": 40.9,
+   "pct_rand_exp_above_rand_control": 13.6
+  },
+  "go15_pairs": {
+   "pairs": 22,
+   "agents": 9,
+   "phase2_trials": 14,
+   "rand_trials": 9,
+   "median_phase2_pfs6": 27.0,
+   "median_rand_pfs6": 11.8,
+   "geo_mean_ratio_rand_over_phase2": 0.465,
+   "ci95_cluster_boot": [
+    0.308,
+    0.734
+   ],
+   "pct_pairs_rand_lower": 77.3,
+   "wilcoxon_p": 0.00366,
+   "with_control": 13,
+   "median_rand_control_pfs6": 30.5,
+   "pct_phase2_above_rand_control": 53.8,
+   "pct_rand_exp_above_rand_control": 7.7
+  },
+  "go15_reported_only": {
+   "pairs": 10,
+   "agents": 6,
+   "phase2_trials": 8,
+   "rand_trials": 5,
+   "median_phase2_pfs6": 27.0,
+   "median_rand_pfs6": 7.7,
+   "geo_mean_ratio_rand_over_phase2": 0.302,
+   "ci95_cluster_boot": [
+    0.224,
+    0.482
+   ],
+   "pct_pairs_rand_lower": 100.0,
+   "wilcoxon_p": 0.00195,
+   "with_control": 5,
+   "median_rand_control_pfs6": 7.0,
+   "pct_phase2_above_rand_control": 80.0,
+   "pct_rand_exp_above_rand_control": 0.0
+  },
+  "nogo_pairs": {
+   "pairs": 13,
+   "agents": 10,
+   "phase2_trials": 8,
+   "rand_trials": 9,
+   "median_phase2_pfs6": 9.0,
+   "median_rand_pfs6": 6.2,
+   "geo_mean_ratio_rand_over_phase2": 1.066,
+   "ci95_cluster_boot": [
+    0.743,
+    1.817
+   ],
+   "pct_pairs_rand_lower": 61.5,
+   "wilcoxon_p": 0.98535,
+   "with_control": 9,
+   "median_rand_control_pfs6": 15.8,
+   "pct_phase2_above_rand_control": 22.2,
+   "pct_rand_exp_above_rand_control": 22.2
+  },
+  "moderators_univariable": {
+   "p2_central": {
+    "n": 35,
+    "clusters": 14,
+    "coef": {
+     "intercept": {
+      "ratio": 0.656,
+      "ci95": [
+       0.412,
+       1.045
+      ],
+      "p": 0.0724
+     },
+     "p2_central": {
+      "ratio": 0.772,
+      "ci95": [
+       0.457,
+       1.304
+      ],
+      "p": 0.3059
+     }
+    }
+   },
+   "p2_confirm": {
+    "n": 35,
+    "clusters": 14,
+    "coef": {
+     "intercept": {
+      "ratio": 0.65,
+      "ci95": [
+       0.418,
+       1.01
+      ],
+      "p": 0.0548
+     },
+     "p2_confirm": {
+      "ratio": 0.728,
+      "ci95": [
+       0.216,
+       2.446
+      ],
+      "p": 0.5806
+     }
+    }
+   },
+   "p2_long_int": {
+    "n": 35,
+    "clusters": 14,
+    "coef": {
+     "intercept": {
+      "ratio": 0.643,
+      "ci95": [
+       0.413,
+       1.002
+      ],
+      "p": 0.0507
+     },
+     "p2_long_int": {
+      "ratio": 0.827,
+      "ci95": [
+       0.475,
+       1.441
+      ],
+      "p": 0.4733
+     }
+    }
+   },
+   "p2_rano": {
+    "n": 35,
+    "clusters": 14,
+    "coef": {
+     "intercept": {
+      "ratio": 0.66,
+      "ci95": [
+       0.418,
+       1.041
+      ],
+      "p": 0.0706
+     },
+     "p2_rano": {
+      "ratio": 0.695,
+      "ci95": [
+       0.44,
+       1.097
+      ],
+      "p": 0.1087
+     }
+    }
+   },
+   "stricter_in_rand": {
+    "n": 35,
+    "clusters": 14,
+    "coef": {
+     "intercept": {
+      "ratio": 0.588,
+      "ci95": [
+       0.395,
+       0.875
+      ],
+      "p": 0.0128
+     },
+     "stricter_in_rand": {
+      "ratio": 3.6,
+      "ci95": [
+       0.904,
+       14.332
+      ],
+      "p": 0.0665
+     }
+    }
+   }
+  },
+  "moderators_multivariable_with_go": {
+   "n": 35,
+   "clusters": 14,
+   "coef": {
+    "intercept": {
+     "ratio": 1.116,
+     "ci95": [
+      0.621,
+      2.004
+     ],
+     "p": 0.6933
+    },
+    "go15": {
+     "ratio": 0.439,
+     "ci95": [
+      0.249,
+      0.771
+     ],
+     "p": 0.0076
+    },
+    "p2_central": {
+     "ratio": 0.745,
+     "ci95": [
+      0.318,
+      1.746
+     ],
+     "p": 0.4686
+    },
+    "p2_confirm": {
+     "ratio": 1.015,
+     "ci95": [
+      0.172,
+      5.976
+     ],
+     "p": 0.9858
+    },
+    "p2_rano": {
+     "ratio": 0.93,
+     "ci95": [
+      0.331,
+      2.615
+     ],
+     "p": 0.8814
+    }
+   }
+  }
+ },
+ "B_control_benchmark": {
+  "reported": {
+   "all": {
+    "k": 7,
+    "patients": 272,
+    "pooled_pfs6": 23.8,
+    "ci95": [
+     14.6,
+     36.3
+    ],
+    "pi95": [
+     8.4,
+     51.7
+    ],
+    "tau2": 0.193,
+    "I2": 0.55
+   },
+   "year>=2010": {
+    "k": 7,
+    "patients": 272,
+    "pooled_pfs6": 23.8,
+    "ci95": [
+     14.6,
+     36.3
+    ],
+    "pi95": [
+     8.4,
+     51.7
+    ],
+    "tau2": 0.193,
+    "I2": 0.55
+   },
+   "type=bevacizumab": {
+    "k": 3,
+    "patients": 132,
+    "pooled_pfs6": 27.8,
+    "ci95": [
+     8.0,
+     63.0
+    ],
+    "pi95": [
+     2.5,
+     85.1
+    ],
+    "tau2": 0.274,
+    "I2": 0.68
+   },
+   "type=lomustine": null,
+   "type=other": {
+    "k": 3,
+    "patients": 95,
+    "pooled_pfs6": 16.1,
+    "ci95": [
+     1.7,
+     68.6
+    ],
+    "pi95": [
+     0.4,
+     89.5
+    ],
+    "tau2": 0.458,
+    "I2": 0.56
+   },
+   "central_reader": {
+    "k": 3,
+    "patients": 132,
+    "pooled_pfs6": 27.8,
+    "ci95": [
+     8.0,
+     63.0
+    ],
+    "pi95": [
+     2.5,
+     85.1
+    ],
+    "tau2": 0.274,
+    "I2": 0.68
+   },
+   "local_reader": {
+    "k": 4,
+    "patients": 140,
+    "pooled_pfs6": 20.5,
+    "ci95": [
+     8.2,
+     42.7
+    ],
+    "pi95": [
+     5.2,
+     54.6
+    ],
+    "tau2": 0.123,
+    "I2": 0.36
+   },
+   "pct_arms_ge15": 85.7,
+   "pct_arms_ge9": 85.7
+  },
+  "reported_or_derived": {
+   "all": {
+    "k": 19,
+    "patients": 1336,
+    "pooled_pfs6": 20.0,
+    "ci95": [
+     13.6,
+     28.5
+    ],
+    "pi95": [
+     3.9,
+     60.7
+    ],
+    "tau2": 0.7,
+    "I2": 0.88
+   },
+   "year>=2010": {
+    "k": 19,
+    "patients": 1336,
+    "pooled_pfs6": 20.0,
+    "ci95": [
+     13.6,
+     28.5
+    ],
+    "pi95": [
+     3.9,
+     60.7
+    ],
+    "tau2": 0.7,
+    "I2": 0.88
+   },
+   "type=bevacizumab": {
+    "k": 8,
+    "patients": 555,
+    "pooled_pfs6": 30.5,
+    "ci95": [
+     25.2,
+     36.5
+    ],
+    "pi95": [
+     22.5,
+     40.0
+    ],
+    "tau2": 0.018,
+    "I2": 0.19
+   },
+   "type=lomustine": {
+    "k": 7,
+    "patients": 645,
+    "pooled_pfs6": 14.8,
+    "ci95": [
+     6.3,
+     31.2
+    ],
+    "pi95": [
+     0.5,
+     86.8
+    ],
+    "tau2": 2.049,
+    "I2": 0.95
+   },
+   "type=other": {
+    "k": 4,
+    "patients": 136,
+    "pooled_pfs6": 10.7,
+    "ci95": [
+     1.6,
+     46.9
+    ],
+    "pi95": [
+     0.3,
+     82.9
+    ],
+    "tau2": 0.961,
+    "I2": 0.69
+   },
+   "central_reader": {
+    "k": 5,
+    "patients": 346,
+    "pooled_pfs6": 24.6,
+    "ci95": [
+     12.4,
+     42.9
+    ],
+    "pi95": [
+     5.1,
+     66.5
+    ],
+    "tau2": 0.334,
+    "I2": 0.79
+   },
+   "local_reader": {
+    "k": 14,
+    "patients": 990,
+    "pooled_pfs6": 18.1,
+    "ci95": [
+     10.6,
+     29.2
+    ],
+    "pi95": [
+     2.4,
+     66.6
+    ],
+    "tau2": 0.951,
+    "I2": 0.9
+   },
+   "pct_arms_ge15": 63.2,
+   "pct_arms_ge9": 78.9,
+   "meta_regression_logit": {
+    "intercept": {
+     "b": -93.354,
+     "odds_ratio": 0.0,
+     "p": 0.5251
+    },
+    "year": {
+     "b": 0.045,
+     "odds_ratio": 1.046,
+     "p": 0.533
+    },
+    "central": {
+     "b": -0.116,
+     "odds_ratio": 0.89,
+     "p": 0.7907
+    },
+    "rano": {
+     "b": 0.673,
+     "odds_ratio": 1.96,
+     "p": 0.2294
+    },
+    "lom": {
+     "b": -0.441,
+     "odds_ratio": 0.643,
+     "p": 0.3823
+    }
+   }
+  }
+ },
+ "C_reader_pairs": {
+  "arms": 4,
+  "trials": 2,
+  "pmids": [
+   "24213559",
+   "35511454"
+  ],
+  "median_ratio_pfs6": null,
+  "median_ratio_median_pfs": 1.386
+ }
+}

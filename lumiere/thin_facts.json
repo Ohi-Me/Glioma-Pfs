@@ -1,0 +1,38 @@
+{
+ "scan_process": {
+  "patients": 81,
+  "followup_scans": 398,
+  "intervals": 317,
+  "interval_wk_p10_25_50_75_90": [
+   6.0,
+   10.0,
+   13.0,
+   16.0,
+   20.0
+  ],
+  "interval_mean": 13.68769716088328,
+  "interval_cv": 0.5304949395542171,
+  "frac_interval_6_10wk": 0.19558359621451105,
+  "frac_interval_11_13wk": 0.27129337539432175,
+  "frac_interval_gt16wk": 0.21451104100946372,
+  "first_followup_wk_p10_25_50_75_90": [
+   6.0,
+   14.0,
+   15.0,
+   20.0,
+   24.0
+  ],
+  "patients_with_PD": 73,
+  "first_PD_later_reversed": 19,
+  "frac_first_PD_reversed": 0.2602739726027397,
+  "first_PD_within_12wk": 4
+ },
+ "n_pfs_records": 81,
+ "kept_scans_per_patient": {
+  "dense": 4.91358024691358,
+  "every 16 wk": 3.617283950617284,
+  "every 24 wk": 2.3950617283950617,
+  "drop 25% at random": 2.432098765432099,
+  "every 2nd scan": 2.2098765432098766
+ }
+}

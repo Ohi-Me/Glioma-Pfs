@@ -1,0 +1,36 @@
+Arm,Group,n,Stated MRI interval (wk),Digitised PFS at 6 mo (%),Reported PFS6 (%),Source report
+ANG1005_A1,rGBM,15,,20.5,,Dmello et al. (2024) Neurooncol Adv; PMID 39713041
+ANG1005_A3,rGBM,28,,35.9,,Dmello et al. (2024) Neurooncol Adv; PMID 39713041
+Sagopilone,rGBM,38,6.0,7.9,6.7,Stupp et al. (2011) Ann Oncol; PMID 21321091
+Cediranib,rGBM,19,6.0,18.5,,Brown et al. (2016) PLoS One; PMID 27232884
+CediGefit,rGBM,19,6.0,15.9,,Brown et al. (2016) PLoS One; PMID 27232884
+STELLAR_lom1,rGBM,14,6.0,28.2,,Janssen et al. (2024) Brain Commun; PMID 39114330
+STELLAR_sun1,rGBM,12,6.0,7.5,,Janssen et al. (2024) Brain Commun; PMID 39114330
+STELLAR_lom2,rGBM,15,6.0,16.6,,Janssen et al. (2024) Brain Commun; PMID 39114330
+STELLAR_sun2,rGBM,14,6.0,13.0,,Janssen et al. (2024) Brain Commun; PMID 39114330
+Axi_Avel_1,rGBM,27,6.0,22.3,22.2,Awada et al. (2020) J Immunother Cancer; PMID 33067319
+Axi_Avel_2,rGBM,27,6.0,14.9,18.5,Awada et al. (2020) J Immunother Cancer; PMID 33067319
+Pembro_Bev,rGBM,50,6.0,26.1,26.0,Nayak et al. (2021) Clin Cancer Res; PMID 33199490
+Pembro,rGBM,30,6.0,6.5,6.7,Nayak et al. (2021) Clin Cancer Res; PMID 33199490
+GLOBE_VB111,rGBM,128,8.0,22.5,,Cloughesy et al. (2020) Neuro Oncol; PMID 31844890
+GLOBE_Bev,rGBM,128,8.0,30.9,,Cloughesy et al. (2020) Neuro Oncol; PMID 31844890
+BNCT,rGBM,19,,5.1,5.3,Kawabata et al. (2021) Neurooncol Adv; PMID 34151269
+Bev_Japan,rGBM,29,,32.9,33.9,Nagane et al. (2012) Jpn J Clin Oncol; PMID 22844129
+Bev_Fote,rGBM,54,,41.7,42.6,Soffietti et al. (2014) J Neurooncol; PMID 24293233
+Imatinib_HU,rGBM,231,,10.1,,Reardon et al. (2009) Br J Cancer; PMID 19904263
+Erlo_Siro,rGBM,32,8.7,3.4,3.1,Reardon et al. (2010) J Neurooncol; PMID 19562254
+Metro_Etop,rGBM,13,,7.7,,Reardon et al. (2011) J Neurooncol; PMID 20853132
+Metro_Temo,rGBM,10,,10.2,,Reardon et al. (2011) J Neurooncol; PMID 20853132
+Bosutinib,rGBM,9,,0.8,0.0,Taylor et al. (2015) J Neurooncol; PMID 25411098
+Cabo_prior100,rGBM,58,,3.1,,Cloughesy et al. (2018) Neuro Oncol; PMID 29036345
+Cabo_naive100,rGBM,118,,26.4,,Wen et al. (2018) Neuro Oncol; PMID 29016998
+Cabo_naive140,rGBM,34,,22.3,,Wen et al. (2018) Neuro Oncol; PMID 29016998
+Toci_Atezo,rGBM,29,,20.4,20.7,Bagley et al. (2026) Int J Radiat Oncol Biol Phys; PMID 42810412
+TRC102,rGBM,19,8.0,11.1,10.5,Ahluwalia et al. (2024) Clin Cancer Res; PMID 38836759
+Anlotinib,rGBM,25,6.0,40.1,,Zhao et al. (2024) BMC Cancer; PMID 38166698
+ON01,rGBM,30,4.35,23.3,,Zeng et al. (2026) Neuro Oncol; PMID 41527280
+Men_Bev_G1,MEN,10,,90.4,87.0,Kumthekar et al. (2022) Neurooncol Adv; PMID 36225651
+Men_Bev_G2,MEN,20,,79.8,77.0,Kumthekar et al. (2022) Neurooncol Adv; PMID 36225651
+Men_Bev_G3,MEN,12,,51.3,46.0,Kumthekar et al. (2022) Neurooncol Adv; PMID 36225651
+Men_ErloGef,MEN,25,8.0,26.4,,Norden et al. (2010) J Neurooncol; PMID 19562255
+Men_Sinti,MEN,40,,50.3,,Wang et al. (2025) CNS Neurosci Ther; PMID 41358608

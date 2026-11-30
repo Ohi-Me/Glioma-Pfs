@@ -1,0 +1,353 @@
+{
+ "mu_dictionary_progression": [
+  {
+   "Data Collection Name": "Progression",
+   "Data Descriptor /Metadata Name": "0 - No"
+  },
+  {
+   "Data Collection Name": "Time to first progression (days)",
+   "Data Descriptor /Metadata Name": "Time from diagnosis or surgical resection of the tumor to the occurrence of progression in days"
+  },
+  {
+   "Data Collection Name": "Type of Progression",
+   "Data Descriptor /Metadata Name": "0 - No progression"
+  },
+  {
+   "Data Collection Name": NaN,
+   "Data Descriptor /Metadata Name": "1- Progression by Imaging criteria"
+  },
+  {
+   "Data Collection Name": NaN,
+   "Data Descriptor /Metadata Name": "2- Progression on clinical findings"
+  },
+  {
+   "Data Collection Name": NaN,
+   "Data Descriptor /Metadata Name": "3- Progression on both imaging and clinical"
+  },
+  {
+   "Data Collection Name": "Second Progression/Recurrence",
+   "Data Descriptor /Metadata Name": "0 - No another incident of disease progression or recurrence during the course of the disease"
+  },
+  {
+   "Data Collection Name": NaN,
+   "Data Descriptor /Metadata Name": "1 - Ocurrence of second disease progression or recurrence during the course of the disease"
+  },
+  {
+   "Data Collection Name": "Type of 2nd Progression",
+   "Data Descriptor /Metadata Name": "0 - No progression"
+  },
+  {
+   "Data Collection Name": NaN,
+   "Data Descriptor /Metadata Name": "1- Progression by Imaging criteria"
+  },
+  {
+   "Data Collection Name": NaN,
+   "Data Descriptor /Metadata Name": "2- Progression on clinical findings"
+  },
+  {
+   "Data Collection Name": NaN,
+   "Data Descriptor /Metadata Name": "3- Progression on both imaging and clinical"
+  },
+  {
+   "Data Collection Name": "Ovrall Survival (Death)",
+   "Data Descriptor /Metadata Name": "0 - No death recorded (Patient alive, lost follow-up or unknown death status)"
+  },
+  {
+   "Data Collection Name": "Number of days from Diagnosis to date of First Progression",
+   "Data Descriptor /Metadata Name": "Indicate the # of days from the Time of Diagnosis to the Documented Day of First Progression"
+  },
+  {
+   "Data Collection Name": "Number of days from Diagnosis to date of Further Progression",
+   "Data Descriptor /Metadata Name": "Indicate the # of days from the Time of Diagnosis to the Documented Day of Further Progression"
+  },
+  {
+   "Data Collection Name": "Treatment started after 2nd progression",
+   "Data Descriptor /Metadata Name": "Indicate if any Type of Treatment after the Documented Day of second Progression"
+  },
+  {
+   "Data Collection Name": "Number of Days from Diagnosis to 1st MRI (Timepoint_1) ",
+   "Data Descriptor /Metadata Name": "Indicate the # of days from the Time of Diagnosis to the documented day of the first follow up (post-treatment) MRI"
+  },
+  {
+   "Data Collection Name": "Number of Days from Diagnosis to 2nd MRI (Timepoint_2) ",
+   "Data Descriptor /Metadata Name": "Indicate the # of days from the Time of Diagnosis to the documented day of the second follow up (post-treatment) MRI"
+  },
+  {
+   "Data Collection Name": "Number of Days from Diagnosis to 3rd MRI (Timepoint_3) ",
+   "Data Descriptor /Metadata Name": "Indicate the # of days from the Time of Diagnosis to the documented day of the third follow up (post-treatment) MRI"
+  },
+  {
+   "Data Collection Name": "Number of Days from Diagnosis to 4th MRI (Timepoint_4) ",
+   "Data Descriptor /Metadata Name": "Indicate the # of days from the Time of Diagnosis to the documented day of the fourth follow up (post-treatment) MRI"
+  },
+  {
+   "Data Collection Name": "Number of Days from Diagnosis to 5th MRI (Timepoint_5) ",
+   "Data Descriptor /Metadata Name": "Indicate the # of days from the Time of Diagnosis to the documented day of the fifth follow up (post-treatment) MRI"
+  },
+  {
+   "Data Collection Name": "Number of Days from Diagnosis to 6th MRI (Timepoint_6) ",
+   "Data Descriptor /Metadata Name": "Indicate the # of days from the Time of Diagnosis to the documented day of the fifth follow up (post-treatment) MRI"
+  }
+ ],
+ "mu_facts": {
+  "patients_with_mri": 192,
+  "gbm": 149,
+  "progressed": 150,
+  "progression_day_matches_an_mri_within_1wk": 102,
+  "scans_per_patient_median": 3.0,
+  "gap_weeks_median": 11.0,
+  "gap_weeks_iqr": [
+   7.0,
+   14.7
+  ],
+  "type_of_first_progression_counts": {
+   "1": 76,
+   "3": 56,
+   "0": 41,
+   "2": 19
+  }
+ },
+ "mu_thinning": [
+  {
+   "cohort": "all",
+   "n": 192,
+   "scheme": "dense (recorded day)",
+   "week": 26,
+   "pfs": 48.7,
+   "dense": 48.7,
+   "diff_points": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "cohort": "all",
+   "n": 192,
+   "scheme": "every 2nd scan",
+   "week": 26,
+   "pfs": 63.2,
+   "dense": 48.7,
+   "diff_points": 14.5,
+   "diff_ci95": [
+    7.5,
+    20.7
+   ],
+   "ratio": 1.297
+  },
+  {
+   "cohort": "all",
+   "n": 192,
+   "scheme": "every 12 wk",
+   "week": 26,
+   "pfs": 60.2,
+   "dense": 48.7,
+   "diff_points": 11.5,
+   "diff_ci95": [
+    5.8,
+    18.0
+   ],
+   "ratio": 1.235
+  },
+  {
+   "cohort": "all",
+   "n": 192,
+   "scheme": "every 16 wk",
+   "week": 26,
+   "pfs": 66.9,
+   "dense": 48.7,
+   "diff_points": 18.2,
+   "diff_ci95": [
+    12.0,
+    24.5
+   ],
+   "ratio": 1.373
+  },
+  {
+   "cohort": "all",
+   "n": 192,
+   "scheme": "every 24 wk",
+   "week": 26,
+   "pfs": 80.8,
+   "dense": 48.7,
+   "diff_points": 32.0,
+   "diff_ci95": [
+    23.6,
+    39.6
+   ],
+   "ratio": 1.657
+  },
+  {
+   "cohort": "GBM",
+   "n": 149,
+   "scheme": "dense (recorded day)",
+   "week": 26,
+   "pfs": 41.7,
+   "dense": 41.7,
+   "diff_points": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "cohort": "GBM",
+   "n": 149,
+   "scheme": "every 2nd scan",
+   "week": 26,
+   "pfs": 55.3,
+   "dense": 41.7,
+   "diff_points": 13.6,
+   "diff_ci95": [
+    6.2,
+    20.5
+   ],
+   "ratio": 1.327
+  },
+  {
+   "cohort": "GBM",
+   "n": 149,
+   "scheme": "every 12 wk",
+   "week": 26,
+   "pfs": 54.1,
+   "dense": 41.7,
+   "diff_points": 12.4,
+   "diff_ci95": [
+    5.4,
+    19.2
+   ],
+   "ratio": 1.298
+  },
+  {
+   "cohort": "GBM",
+   "n": 149,
+   "scheme": "every 16 wk",
+   "week": 26,
+   "pfs": 61.6,
+   "dense": 41.7,
+   "diff_points": 19.9,
+   "diff_ci95": [
+    13.0,
+    27.2
+   ],
+   "ratio": 1.478
+  },
+  {
+   "cohort": "GBM",
+   "n": 149,
+   "scheme": "every 24 wk",
+   "week": 26,
+   "pfs": 75.4,
+   "dense": 41.7,
+   "diff_points": 33.7,
+   "diff_ci95": [
+    23.7,
+    42.8
+   ],
+   "ratio": 1.809
+  },
+  {
+   "cohort": "GBM, progression on an MRI day",
+   "n": 112,
+   "scheme": "dense (recorded day)",
+   "week": 26,
+   "pfs": 35.9,
+   "dense": 35.9,
+   "diff_points": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "cohort": "GBM, progression on an MRI day",
+   "n": 112,
+   "scheme": "every 2nd scan",
+   "week": 26,
+   "pfs": 48.2,
+   "dense": 35.9,
+   "diff_points": 12.3,
+   "diff_ci95": [
+    5.4,
+    19.5
+   ],
+   "ratio": 1.341
+  },
+  {
+   "cohort": "GBM, progression on an MRI day",
+   "n": 112,
+   "scheme": "every 12 wk",
+   "week": 26,
+   "pfs": 44.9,
+   "dense": 35.9,
+   "diff_points": 8.9,
+   "diff_ci95": [
+    2.7,
+    15.9
+   ],
+   "ratio": 1.248
+  },
+  {
+   "cohort": "GBM, progression on an MRI day",
+   "n": 112,
+   "scheme": "every 16 wk",
+   "week": 26,
+   "pfs": 54.9,
+   "dense": 35.9,
+   "diff_points": 19.0,
+   "diff_ci95": [
+    11.8,
+    27.3
+   ],
+   "ratio": 1.528
+  },
+  {
+   "cohort": "GBM, progression on an MRI day",
+   "n": 112,
+   "scheme": "every 24 wk",
+   "week": 26,
+   "pfs": 70.3,
+   "dense": 35.9,
+   "diff_points": 34.4,
+   "diff_ci95": [
+    23.4,
+    46.1
+   ],
+   "ratio": 1.958
+  }
+ ],
+ "cfb_confirmation": {
+  "rano_file": "raw/CFB-GBM/CFB-GBM_rano_criteria_v04_20260909.tsv",
+  "patients": 165,
+  "with_t1": 160,
+  "with_t1_and_t2": 107,
+  "category_counts_t0_t1": {
+   "Stable Disease (SD)": 105,
+   "Progressive Disease (PD)": 38,
+   "Partial Response (PR)": 16,
+   "Complete Response (CR)": 1
+  },
+  "category_counts_t0_t2": {
+   "Stable Disease (SD)": 64,
+   "Progressive Disease (PD)": 30,
+   "Partial Response (PR)": 18
+  },
+  "pd_at_t1": 38,
+  "pd_at_t1_with_t2": 23,
+  "confirmed_at_t2": 19,
+  "not_confirmed_at_t2": 4,
+  "pct_t1_pd_not_confirmed": 17.4,
+  "progression_free_at_t2_without_confirmation": 68.2,
+  "progression_free_at_t2_with_confirmation": 72.0,
+  "ratio_with_over_without": 1.055,
+  "median_os_weeks": {
+   "confirmed": 57.0,
+   "not_confirmed": 64.5,
+   "no_pd_at_t1": 61.0
+  },
+  "note": "t0 is the pre-chemoradiation MRI; t1 (~4 months) falls in the pseudoprogression window, where RANO 2.0 requires confirmation"
+ }
+}

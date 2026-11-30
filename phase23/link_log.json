@@ -1,0 +1,12 @@
+{
+ "phase2_reports": 219,
+ "with_any_agent": 200,
+ "backbone_only": 74,
+ "reports_linked_to_randomised": 135,
+ "reports_linked_to_ct_phase3": 90,
+ "agents": 122,
+ "nonbackbone_agents": 115,
+ "nonbackbone_agents_with_phase2_beating_15": 38,
+ "of_those_with_randomised_report": 21,
+ "of_those_with_ct_phase3": 9
+}

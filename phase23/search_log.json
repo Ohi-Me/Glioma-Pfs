@@ -1,0 +1,28 @@
+{
+ "run_date": "2026-12-02",
+ "queries": {
+  "phase2": {
+   "query": "(\"glioblastoma\"[tiab] OR \"high-grade glioma\"[tiab] OR \"malignant glioma\"[tiab] OR \"gliosarcoma\"[tiab]) AND (recurrent[tiab] OR recurrence[tiab] OR progressive[tiab] OR relapsed[tiab] OR refractory[tiab]) AND (\"phase II\"[tiab] OR \"phase 2\"[tiab] OR \"Clinical Trial, Phase II\"[pt]) AND (\"progression-free\"[tiab] OR PFS[tiab]) AND (\"6-month\"[tiab] OR \"six-month\"[tiab] OR \"6 months\"[tiab] OR \"six months\"[tiab] OR PFS6[tiab] OR \"PFS-6\"[tiab] OR \"PFS 6\"[tiab] OR \"6-mo\"[tiab]) NOT (review[pt] OR \"systematic review\"[tiab] OR meta-analysis[pt])",
+   "count": 265,
+   "retrieved": 265,
+   "translation": "((\"glioblastoma\"[Title/Abstract] OR \"high-grade glioma\"[Title/Abstract] OR \"malignant glioma\"[Title/Abstract] OR \"gliosarcoma\"[Title/Abstract]) AND (\"recurrent\"[Title/Abstract] OR \"recurrence\"[Title/Abstract] OR \"progressive\"[Title/Abstract] OR \"relapsed\"[Title/Abstract] OR \"refractory\"[Title/Abstract]) AND (\"phase II\"[Title/Abstract] OR \"phase 2\"[Title/Abstract] OR \"clinical trial, phase ii\"[Publication Type]) AND (\"progression-free\"[Title/Abstract] OR \"PFS\"[Title/Abstract]) AND (\"6-month\"[Title/Abstract] OR \"six-month\"[Title/Abstract] OR \"6 months\"[Title/Abstract] OR \"six months\"[Title/Abstract] OR \"PFS6\"[Title/Abstract] OR \"pfs 6\"[Title/Abstract] OR \"pfs 6\"[Title/Abstract] OR \"6-mo\"[Title/Abstract])) NOT (\"review\"[Publication Type] OR \"systematic review\"[Title/Abstract] OR \"meta-analysis\"[Publication Type])"
+  },
+  "phase3": {
+   "query": "(\"glioblastoma\"[tiab] OR \"high-grade glioma\"[tiab] OR \"malignant glioma\"[tiab]) AND (\"Clinical Trial, Phase III\"[pt] OR \"phase III\"[tiab] OR \"phase 3\"[tiab] OR (\"Randomized Controlled Trial\"[pt] AND (\"phase II\"[tiab] OR \"phase 2\"[tiab]))) AND (randomized[tiab] OR randomised[tiab] OR \"Randomized Controlled Trial\"[pt]) NOT (review[pt] OR meta-analysis[pt] OR \"systematic review\"[tiab] OR protocol[ti] OR \"secondary analysis\"[ti] OR \"post hoc\"[tiab])",
+   "count": 340,
+   "retrieved": 340,
+   "translation": "((\"glioblastoma\"[Title/Abstract] OR \"high-grade glioma\"[Title/Abstract] OR \"malignant glioma\"[Title/Abstract]) AND (\"clinical trial, phase iii\"[Publication Type] OR \"phase III\"[Title/Abstract] OR \"phase 3\"[Title/Abstract] OR (\"Randomized Controlled Trial\"[Publication Type] AND (\"phase II\"[Title/Abstract] OR \"phase 2\"[Title/Abstract]))) AND (\"randomized\"[Title/Abstract] OR \"randomised\"[Title/Abstract] OR \"Randomized Controlled Trial\"[Publication Type])) NOT (\"review\"[Publication Type] OR \"meta-analysis\"[Publication Type] OR \"systematic review\"[Title/Abstract] OR \"protocol\"[Title] OR \"secondary analysis\"[Title] OR \"post hoc\"[Title/Abstract])"
+  }
+ },
+ "ctgov_phase3_count": 122,
+ "summary": {
+  "phase2_records": 265,
+  "phase2_likely_single_arm": 219,
+  "phase2_with_pfs6_value": 111,
+  "phase2_pfs6_ge15": 79,
+  "phase2_central_review": 8,
+  "phase2_benchmark_cited": 90,
+  "phase3_pubmed": 340,
+  "ctgov_phase3": 122
+ }
+}
