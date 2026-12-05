@@ -1,4 +1,4 @@
-"""Revision R5 (CPU): tables requested in the internal review.
+"""Linkage table, control arms by type and population, and related tables.
 1. Complete drug-linkage table: every go drug (phase II PFS6 >= 15%) with its phase II trials and every later randomised report,
    with phase, setting, primary endpoint, the extracted 'met' call, whether it counted as a success under the rules, the supporting
    quotation, and whether arm-level PFS6 was available (which explains the 12 drugs / 9 drugs / 22 pairs counts).

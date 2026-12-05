@@ -12,7 +12,7 @@ This study examines three factors that shape these go decisions, using only publ
 2. **Selection.** Drugs advance because their phase II result was high.
 3. **Benchmarks.** The bar may not match the control treatment of a later randomised trial.
 
-The study links digitised trial curves, three patient cohorts, within-study comparisons, 128 single-arm phase II trials, the later randomised trials of the same drugs and contemporary control arms. An exploratory decision model compares alternative go rules.
+The study links digitised trial curves, three patient cohorts, within-study comparisons, 128 single-arm phase II trials, the later randomised trials of the same drugs and contemporary control arms. It adds a selection correction for phase II PFS6 with an interactive calculator, reference PFS curves for control arms, automated-reader comparisons, a second database, a second extraction model and risk-of-bias items. An exploratory decision model compares alternative go rules.
 
 ## Study design
 | Part | Folder | Question | Data |
@@ -24,6 +24,7 @@ The study links digitised trial curves, three patient cohorts, within-study comp
 | Comparability assessment (PFS-MCA) | `paired/mca.py` | Can a trial's PFS6 be compared directly with a benchmark, given its assessment procedures? | Coded procedures of trial arms and benchmarks |
 | Phase II go decisions and randomised trials | `phase23/` | How are phase II trials assessed and reported, and what happened to the drugs that passed the screen? | PubMed, PubMed Central and ClinicalTrials.gov |
 | Control arms and decision model | `phase23/` | What do control treatments achieve, and which go rule works better? | Randomised-trial control arms; simulation |
+| Automated readers, selection correction, reference curves, extraction reliability, risk of bias, surrogacy | `extended/` | Do automated volumetric readers agree with experts and each other? How much of a phase II PFS6 is the drug, and what will it show in a randomised trial? | LUMIERE segmentation volumes; included phase II and randomised trials; Europe PMC; a second language-model family |
 | Result figures and tables | `outputs/` | Summary of the assessment analyses | Output files of the parts above |
 
 ## Methods
@@ -59,6 +60,14 @@ The study links digitised trial curves, three patient cohorts, within-study comp
 - **Control arms.** Published and registry control arms in recurrent glioma, pooled on the logit scale by control treatment and by trial population (glioblastoma only or mixed high-grade glioma), with meta-regression of heterogeneity.
 - **Exploratory decision model.** Simulated drugs and phase II trials using the measured assessment effects and the procedures of the full-text trials; four go rules and thresholds of 15–30% compared, with sensitivity analyses for the measurement effects, control PFS6 and active-drug success.
 
+### Automated readers, selection correction and further analyses (`extended/`)
+- **Automated volumetric readers.** For 78 LUMIERE patients, progression was called from the published tumour volumes of two segmentation tools (DeepBraTumIA and HD-GLIO-AUTO) with the RANO 2.0 volumetric rule (contrast-enhancing volume up at least 40% and 1 mL from the nadir), on exactly the scans the expert rated; sensitivity rules vary the threshold, minimum change, baseline, confirmation and T2/FLAIR growth.
+- **Selection correction.** A two-level empirical-Bayes model of logit PFS6 (trials within drugs; bevacizumab backbone and mixed high-grade glioma population as covariates) fitted to all 128 included phase II trials; it predicts later randomised arms of the same drug. Validation leaves out one drug at a time and fits only earlier trials (before 2013 or 2016); a fully Bayesian version propagates hyperparameter uncertainty. `calculator.html` turns an observed single-arm PFS6 into the expected randomised PFS6.
+- **Reference curves.** Weibull curves through each control arm's PFS6 and median PFS, pooled by control type, with an external check against the digitised GLOBE bevacizumab arm.
+- **Extraction reliability.** All 466 documents were extracted again, independently, by a second model family (phi-4, same three-pass procedure; `llm2/`), and agreement was summarised by field.
+- **Second database.** Europe PMC (including full text) for records not found in PubMed, extracted in one pass (`epmc/`).
+- **Risk of bias and survival.** MINORS-type items for phase II trials and RoB 2-type items for randomised trials, with overall survival, pre-filled with supporting quotations (`extra/`); PFS vs overall survival at arm and trial level; small-study effects.
+
 ## Results
 ### Assessment procedures and PFS
 - **Published curves.**
@@ -77,6 +86,14 @@ The study links digitised trial curves, three patient cohorts, within-study comp
 - **Control arms.** 29 arms with 2,063 patients; pooled PFS6 23.3% (17.2–30.6). In glioblastoma-only trials, bevacizumab-containing controls reached 31.4% and lomustine alone 10.9%.
 - **Exploratory decision model.** Under the 15% rule, 89% of go decisions were false and expected randomised success was 11%. Procedure-matched assessment with a 20% bar raised expected success to 26%. Higher bars raised success further while stopping more active drugs.
 
+### Automated readers, selection correction and further analyses
+- **Automated readers.** On identical scans the expert gave PFS at 26 weeks of 60.8%; the two automated readers gave 87.7% and 58.9% and agreed poorly with each other (κ = 0.21). With confirmation they gave 91.8% and 78.4%.
+- **Selection correction.** The drug explained about a quarter of the variation between phase II trials. Leaving out one drug at a time, the corrected prediction of randomised PFS6 had an error of 10.6 points against 19.1 for the raw phase II value, and its mean error for go drugs fell from +11.2 to +0.9 points; temporal validation gave 11.2 and 12.3 against 21.2 and 22.9 points.
+- **Reference curve.** Bevacizumab-containing controls: PFS 61, 33, 17 and 8% at 3, 6, 9 and 12 months; the GLOBE control curve lay inside the 80% band at all four times.
+- **Extraction reliability.** The second model reproduced 124 of 128 inclusions, PFS6 within 1 point in 95% and the 15% go class in 99%; agreement was lowest for whether a primary endpoint was met (κ 0.35–0.47), the field checked by hand for successes.
+- **Europe PMC.** 348 records not found in PubMed added 13 eligible phase II reports and 18 randomised records in recurrent disease; the one testing a go drug did not meet its endpoint.
+- **Risk of bias and survival.** Independent or blinded progression assessment was reported in 10% of phase II trials; allocation concealment in 11% of randomised trials in recurrent disease. Trial-level R² between PFS and overall-survival hazard ratios was 0.48.
+
 ## Conclusions
 - Reported PFS in glioblastoma depends on MRI timing, confirmation rules and reader, by amounts comparable to the margins single-arm trials are designed to detect.
 - Drugs selected for high phase II PFS6 lost about half of it in randomised trials.
@@ -91,6 +108,7 @@ lumiere/       LUMIERE download, schedule thinning, bootstrap intervals and sens
 cohort2/       MU-Glioma-Post and CFB-GBM clinical tables: download, schedule thinning, confirmation
 paired/        within-study search and screening, comparison data, summaries, PFS-MCA
 phase23/       phase II and randomised-trial search, extraction records, drug linkage, arm pairs, control arms, decision model
+extended/      automated readers, selection correction and calculator, reference curves, Europe PMC, second-model extraction, risk of bias, surrogacy
 verification/  workbook listing every extracted value with its source and supporting quotation
 outputs/       make_outputs.py, figures/ (PNG, 300 dpi) and tables/ (CSV)
 ```
@@ -134,6 +152,15 @@ python link.py; python analyse.py; python arms_analyse.py  # linkage, drug- and 
 python ctgov_results.py; python bench2.py                  # ClinicalTrials.gov posted results, control arms
 python decision_model.py                                   # exploratory decision model (FT_ONLY=1 for full-text procedure shares)
 python r5_analyses.py; python r6_analyses.py               # linkage table, control arms by type and population, thresholds
+
+cd ../extended
+python reader_auto.py; SEG_TOOL=hdglioauto python reader_auto.py; python tools_compare.py   # automated readers (needs both LUMIERE feature tables)
+python winners_curse.py; python strengthen.py              # selection correction, validation, full Bayes, corrected go rule
+python refcurves.py; python extras.py                      # reference curves; small-study effects
+python epmc_search.py                                      # Europe PMC records not found in PubMed -> epmc/docs.jsonl
+python qwen_small.py                                       # main model: Europe PMC records, survival and risk-of-bias fields (GPU)
+(cd llm2 && cp ../../phase23/docs.jsonl . && LLM_MODEL=phi-4 LLM_QUANT=fp8 python ../../phase23/llm_extract.py)   # second model (GPU)
+python analyse_new.py                                      # agreement, Europe PMC additions, risk of bias, PFS vs overall survival
 
 cd ../outputs
 python make_outputs.py    # result figures and tables -> figures/, tables/

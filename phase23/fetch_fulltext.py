@@ -1,4 +1,4 @@
-"""Revision R2, step 3 (CPU): assemble the documents for model-assisted extraction.
+"""Assemble the documents for model-assisted extraction.
 Documents: every likely single-arm phase II report (phase2_links.csv) and every randomised report linked to one of their
 agents (rand_pmids). Full text is taken from PubMed Central when the article body is available (open access);
 otherwise the PubMed abstract is used. Reference lists are removed; text is capped at 60,000 characters.

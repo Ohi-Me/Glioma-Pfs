@@ -1,4 +1,4 @@
-"""Revision R4, item 2c (CPU): contemporary control-arm PFS6 benchmark from the literature arms (arms_controls.csv) plus control arms
+"""Contemporary control-arm PFS6 benchmark from the literature arms (arms_controls.csv) plus control arms
 posted on ClinicalTrials.gov (ctgov_arms.csv) that are not already in the literature set (same n within 5 and same PFS6 within
 2 points or median within 0.3 months = duplicate). Random effects (DerSimonian-Laird, Hartung-Knapp CI) on logit PFS6.
 Reported PFS6 only, and reported or derived from median PFS (exponential 0.5^(6/median)). Writes bench2_results.json, bench2_arms.csv."""

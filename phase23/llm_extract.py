@@ -1,4 +1,4 @@
-"""Revision R2, step 4 (GPU): model-assisted screening and data extraction, two independent passes.
+"""Model-assisted screening and data extraction, two independent passes.
 Model: Qwen3.8-27B-FP8 (local weights, vLLM offline, greedy decoding, thinking disabled).
 Pass A and pass B use differently worded instructions (B asks for the supporting quotations first), so that the two passes
 act as independent extractions; every field where they disagree is listed for human adjudication.
@@ -88,7 +88,7 @@ if __name__ == '__main__':   # vLLM starts worker processes with spawn, which re
     t0 = time.time()
     llm = LLM(model=MODEL, max_model_len=MAXLEN, gpu_memory_utilization=float(os.environ.get('LLM_GPU_UTIL', '0.92')),
               max_num_seqs=int(os.environ.get('LLM_SEQS', '16')), cpu_offload_gb=float(os.environ.get('LLM_CPU_OFFLOAD_GB', '0')),
-              kv_cache_dtype='fp8', enforce_eager=True, trust_remote_code=True)
+              kv_cache_dtype='fp8', enforce_eager=True, trust_remote_code=True, quantization=os.environ.get('LLM_QUANT') or None)
     tok = llm.get_tokenizer()
     print('model loaded', round(time.time() - t0), 's', flush=True)
 
@@ -115,7 +115,7 @@ if __name__ == '__main__':   # vLLM starts worker processes with spawn, which re
         print(fn, 'already', len(have), 'todo', len(todo), flush=True)
         for i in range(0, len(todo), CHUNK):
             if time.time() > DEADLINE:
-                print('deadline reached; stopping to resume in the next job', flush=True)
+                print('deadline reached; stopping to resume in the next run', flush=True)
                 sys.exit(10)
             part = todo[i:i + CHUNK]
             outs = llm.chat([c for _, c in part], sp, chat_template_kwargs={'enable_thinking': False}, use_tqdm=False)

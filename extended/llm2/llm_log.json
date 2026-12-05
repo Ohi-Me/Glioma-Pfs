@@ -1,0 +1,34 @@
+{
+ "phase2_A": {
+  "n": 219,
+  "parsed": 219,
+  "minutes": 3.4
+ },
+ "phase2_B": {
+  "n": 219,
+  "parsed": 219,
+  "minutes": 6.6
+ },
+ "rand_A": {
+  "n": 247,
+  "parsed": 247,
+  "minutes": 8.8
+ },
+ "rand_B": {
+  "n": 247,
+  "parsed": 247,
+  "minutes": 11.2
+ },
+ "phase2_C": {
+  "docs_adjudicated": 210,
+  "fields_adjudicated": 932,
+  "minutes": 12.5
+ },
+ "rand_C": {
+  "docs_adjudicated": 197,
+  "fields_adjudicated": 410,
+  "minutes": 13.7
+ },
+ "disagreements": 1342,
+ "minutes_total": 13.7
+}

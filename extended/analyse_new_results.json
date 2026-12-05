@@ -1,0 +1,237 @@
+{
+ "second_model_agreement": {
+  "phase2": {
+   "documents": 219,
+   "is_trial_report": {
+    "agreement": 0.936,
+    "kappa": 0.522
+   },
+   "phase": {
+    "agreement": 0.95,
+    "kappa": 0.877
+   },
+   "design": {
+    "agreement": 0.849,
+    "kappa": 0.544
+   },
+   "population": {
+    "agreement": 0.863,
+    "kappa": 0.766
+   },
+   "include": {
+    "agreement": 0.772,
+    "kappa": 0.489
+   },
+   "primary_endpoint_met": {
+    "agreement": 0.621,
+    "kappa": 0.474
+   },
+   "authors_conclusion": {
+    "agreement": 0.868,
+    "kappa": 0.782
+   },
+   "response_criteria": {
+    "agreement": 0.858,
+    "kappa": 0.77
+   },
+   "confirmation_required": {
+    "agreement": 0.881,
+    "kappa": 0.473
+   },
+   "reader": {
+    "agreement": 0.813,
+    "kappa": 0.538
+   },
+   "n_enrolled": {
+    "both_reported": 213,
+    "both_missing": 4,
+    "one_missing": 2,
+    "agree_within_tol": 0.934,
+    "exact_or_both_missing": 0.927
+   },
+   "n_glioblastoma": {
+    "both_reported": 175,
+    "both_missing": 26,
+    "one_missing": 18,
+    "agree_within_tol": 0.949,
+    "exact_or_both_missing": 0.877
+   },
+   "pfs6_percent": {
+    "both_reported": 167,
+    "both_missing": 33,
+    "one_missing": 19,
+    "agree_within_tol": 0.94,
+    "exact_or_both_missing": 0.868
+   },
+   "historical_benchmark_percent": {
+    "both_reported": 34,
+    "both_missing": 161,
+    "one_missing": 24,
+    "agree_within_tol": 0.824,
+    "exact_or_both_missing": 0.863
+   },
+   "mri_interval_weeks": {
+    "both_reported": 75,
+    "both_missing": 125,
+    "one_missing": 19,
+    "agree_within_tol": 0.8,
+    "exact_or_both_missing": 0.845
+   },
+   "included_trials_compared": 128,
+   "included_by_second_model": 124,
+   "included_pfs6_within_1pt": 0.952,
+   "included_pfs6_go15_agree": 0.992,
+   "reporting_shares_included": {
+    "reader stated": {
+     "main": 0.195,
+     "second": 0.227
+    },
+    "confirmation stated": {
+     "main": 0.078,
+     "second": 0.086
+    },
+    "criteria stated": {
+     "main": 0.391,
+     "second": 0.383
+    }
+   }
+  },
+  "rand": {
+   "documents": 247,
+   "is_randomized": {
+    "agreement": 0.939,
+    "kappa": 0.808
+   },
+   "phase": {
+    "agreement": 0.858,
+    "kappa": 0.789
+   },
+   "setting": {
+    "agreement": 0.903,
+    "kappa": 0.814
+   },
+   "primary_endpoint_met": {
+    "agreement": 0.457,
+    "kappa": 0.349
+   },
+   "n_randomized": {
+    "both_reported": 141,
+    "both_missing": 82,
+    "one_missing": 24,
+    "agree_within_tol": 0.943,
+    "exact_or_both_missing": 0.87
+   },
+   "os_hr": {
+    "both_reported": 56,
+    "both_missing": 171,
+    "one_missing": 20,
+    "agree_within_tol": 0.982,
+    "exact_or_both_missing": 0.915
+   },
+   "pfs_hr": {
+    "both_reported": 37,
+    "both_missing": 199,
+    "one_missing": 11,
+    "agree_within_tol": 1.0,
+    "exact_or_both_missing": 0.955
+   }
+  }
+ },
+ "europe_pmc": {
+  "search": {
+   "run_date": "2026-12-04",
+   "pubmed_records_before": 574,
+   "queries": {
+    "phase2": {
+     "query": "TITLE_ABS:(\"glioblastoma\" OR \"high-grade glioma\" OR \"malignant glioma\" OR \"gliosarcoma\") AND TITLE_ABS:(recurrent OR recurrence OR progressive OR relapsed OR refractory) AND TITLE_ABS:(\"phase II\" OR \"phase 2\" OR \"phase IIa\" OR \"phase IIb\") AND (\"progression-free\" OR PFS) AND (\"6-month\" OR \"six-month\" OR \"6 months\" OR \"six months\" OR PFS6 OR \"PFS-6\" OR \"PFS 6\") NOT PUB_TYPE:\"review\" NOT PUB_TYPE:\"systematic-review\" NOT SRC:PPR",
+     "hits": 481,
+     "retrieved": 481,
+     "already_in_pubmed_set": 251,
+     "new": 230
+    },
+    "rand": {
+     "query": "TITLE_ABS:(\"glioblastoma\" OR \"high-grade glioma\" OR \"malignant glioma\") AND (TITLE_ABS:(\"phase III\" OR \"phase 3\") OR (TITLE_ABS:(\"phase II\" OR \"phase 2\") AND PUB_TYPE:\"Randomized Controlled Trial\")) AND TITLE_ABS:(randomized OR randomised OR randomly) NOT PUB_TYPE:\"review\" NOT TITLE:(protocol OR \"secondary analysis\" OR \"post hoc\") NOT SRC:PPR",
+     "hits": 404,
+     "retrieved": 404,
+     "already_in_pubmed_set": 286,
+     "new": 118
+    }
+   },
+   "documents_written": 321,
+   "documents_fulltext": 58,
+   "by_kind": {
+    "phase2": 209,
+    "rand": 112
+   }
+  },
+  "screened_phase2": 209,
+  "screened_rand": 112,
+  "new_eligible_phase2": 13,
+  "new_randomised_recurrent": 18,
+  "new_randomised_recurrent_go_drug": 1,
+  "new_randomised_recurrent_go_drug_met": 0,
+  "new_phase2_pfs6_median": 25.3
+ },
+ "risk_of_bias_prefill": {
+  "included phase II, all": {
+   "clearly_stated_aim": 1.0,
+   "consecutive_or_all_eligible_enrolled": 0.0,
+   "endpoints_prespecified": 0.773,
+   "unbiased_assessment": 0.102,
+   "follow_up_adequate": 0.617,
+   "loss_to_follow_up_under_5pct": 0.016,
+   "sample_size_calculation": 0.352,
+   "industry_funding": 0.094,
+   "registered_or_protocol": 0.305,
+   "n": 128
+  },
+  "included phase II, full text": {
+   "clearly_stated_aim": 1.0,
+   "consecutive_or_all_eligible_enrolled": 0.0,
+   "endpoints_prespecified": 1.0,
+   "unbiased_assessment": 0.262,
+   "follow_up_adequate": 0.857,
+   "loss_to_follow_up_under_5pct": 0.048,
+   "sample_size_calculation": 0.905,
+   "industry_funding": 0.286,
+   "registered_or_protocol": 0.667,
+   "n": 42
+  },
+  "randomised, recurrent": {
+   "random_sequence_described": 0.169,
+   "allocation_concealment_described": 0.113,
+   "outcome_assessment_central_or_blinded": 0.211,
+   "intention_to_treat": 0.183,
+   "attrition_reported": 0.521,
+   "industry_funding": 0.099,
+   "open_label": 0.338,
+   "n": 71
+  }
+ },
+ "surrogacy": {
+  "phase2_arm_level": {
+   "trials": 72,
+   "weighted_R2_logitPFS6_vs_logOS": 0.328,
+   "spearman": 0.558,
+   "slope_logOS_per_logit": 0.255
+  },
+  "trial_level_all randomised": {
+   "trials": 38,
+   "R2_logHR": 0.479,
+   "r": 0.692,
+   "ci95_r": [
+    0.478,
+    0.828
+   ]
+  },
+  "trial_level_recurrent": {
+   "trials": 16,
+   "R2_logHR": 0.435,
+   "r": 0.66,
+   "ci95_r": [
+    0.244,
+    0.871
+   ]
+  }
+ }
+}

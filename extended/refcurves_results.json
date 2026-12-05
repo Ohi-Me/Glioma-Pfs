@@ -1,0 +1,140 @@
+{
+ "arms_with_both": 9,
+ "by_type": {
+  "bevacizumab": 5,
+  "other": 3,
+  "lomustine": 1
+ },
+ "reference": {
+  "bevacizumab": {
+   "arms": 5,
+   "lam": 5.454631553170819,
+   "k": 1.1781140578969893,
+   "median_months": 4.0,
+   "landmarks": {
+    "3": {
+     "pooled": 61.0,
+     "pi80": [
+      54.1,
+      68.3
+     ]
+    },
+    "6": {
+     "pooled": 32.7,
+     "pi80": [
+      26.1,
+      39.0
+     ]
+    },
+    "9": {
+     "pooled": 16.5,
+     "pi80": [
+      10.3,
+      23.0
+     ]
+    },
+    "12": {
+     "pooled": 8.0,
+     "pi80": [
+      3.4,
+      13.9
+     ]
+    }
+   }
+  },
+  "other": {
+   "arms": 3,
+   "lam": 2.8975188355505646,
+   "k": 1.3240443242574942,
+   "median_months": 2.2,
+   "landmarks": {
+    "3": {
+     "pooled": 35.1,
+     "pi80": [
+      19.9,
+      50.6
+     ]
+    },
+    "6": {
+     "pooled": 7.3,
+     "pi80": [
+      0.9,
+      19.2
+     ]
+    },
+    "9": {
+     "pooled": 1.1,
+     "pi80": [
+      0.0,
+      7.5
+     ]
+    },
+    "12": {
+     "pooled": 0.1,
+     "pi80": [
+      0.0,
+      2.9
+     ]
+    }
+   }
+  },
+  "all": {
+   "arms": 9,
+   "lam": 4.469570098866928,
+   "k": 1.1335611372340395,
+   "median_months": 3.23,
+   "landmarks": {
+    "3": {
+     "pooled": 52.9,
+     "pi80": [
+      42.7,
+      62.2
+     ]
+    },
+    "6": {
+     "pooled": 24.8,
+     "pi80": [
+      15.4,
+      35.0
+     ]
+    },
+    "9": {
+     "pooled": 11.0,
+     "pi80": [
+      4.8,
+      19.3
+     ]
+    },
+    "12": {
+     "pooled": 4.7,
+     "pi80": [
+      1.4,
+      10.6
+     ]
+    }
+   }
+  }
+ },
+ "external_check_GLOBE_bevacizumab": {
+  "3": {
+   "globe_digitised": 67.4,
+   "reference": 61.0,
+   "inside_pi80": true
+  },
+  "6": {
+   "globe_digitised": 30.9,
+   "reference": 32.7,
+   "inside_pi80": true
+  },
+  "9": {
+   "globe_digitised": 16.2,
+   "reference": 16.5,
+   "inside_pi80": true
+  },
+  "12": {
+   "globe_digitised": 5.4,
+   "reference": 8.0,
+   "inside_pi80": true
+  }
+ }
+}

@@ -1,4 +1,4 @@
-"""Revision R4, item 1 (CPU): decision model tying the layers together. PROVISIONAL inputs from the model-assisted extraction.
+"""Decision model tying the layers together. PROVISIONAL inputs from the model-assisted extraction.
 Question: under the assessment procedures actually used in single-arm recurrent-glioblastoma phase II trials and the 15% PFS6 bar,
 what share of 'go' decisions are false positives, how much of the observed phase II -> randomised drop does the model reproduce,
 and how much would a contemporary or procedure-matched benchmark help?

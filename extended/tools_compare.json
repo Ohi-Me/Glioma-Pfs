@@ -1,0 +1,8 @@
+{
+ "patients": 78,
+ "event_by_26wk_agreement": 0.667,
+ "kappa": 0.208,
+ "both_events": 63,
+ "same_week": 14,
+ "median_diff_wk": -7.0
+}

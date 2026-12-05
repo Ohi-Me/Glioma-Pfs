@@ -1,4 +1,4 @@
-"""Revision R3, step 1 (GPU): arm-level extraction from the randomised-trial reports (docs.jsonl, kind == 'rand').
+"""Arm-level extraction from the randomised-trial reports (docs.jsonl, kind == 'rand').
 For every arm: treatment, control flag, n, PFS6, median PFS, median OS, and for the trial the assessment procedure
 (reader, criteria, confirmation, MRI interval), plus PFS by investigator AND by central review when both are reported.
 Two independently worded passes (A, B); trials whose arm tables disagree are re-read once with both answers shown (C).
@@ -108,7 +108,7 @@ if __name__ == '__main__':
         print(fn, 'already', len(have), 'todo', len(todo), flush=True)
         for i in range(0, len(todo), CHUNK):
             if time.time() > DEADLINE:
-                print('deadline reached; stopping to resume in the next job', flush=True)
+                print('deadline reached; stopping to resume in the next run', flush=True)
                 sys.exit(10)
             part = todo[i:i + CHUNK]
             outs = llm.chat([c for _, c in part], sp, chat_template_kwargs={'enable_thinking': False}, use_tqdm=False)

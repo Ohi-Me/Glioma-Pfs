@@ -1,0 +1,306 @@
+{
+ "volume_rows": 595,
+ "patients_common": 78,
+ "scans_common": 369,
+ "patients_with_postop_volume": 74,
+ "rules": {
+  "primary: +40% & >=1 mL, post-op nadir, no confirmation": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 58.9,
+   "pfs26_diff_points": -1.9,
+   "pfs26_diff_ci": [
+    -15.7,
+    11.8
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 38.0,
+   "median_ratio": 1.31,
+   "median_ratio_ci": [
+    0.821,
+    1.536
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 67,
+   "agreement": 0.872,
+   "kappa": 0.376,
+   "both_called": 64,
+   "date_diff_wk_median": 0.0,
+   "date_diff_wk_iqr": [
+    0.0,
+    14.75
+   ],
+   "auto_earlier": 15,
+   "same_scan": 26,
+   "auto_later": 23
+  },
+  "primary + confirmation": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 78.4,
+   "pfs26_diff_points": 17.6,
+   "pfs26_diff_ci": [
+    5.0,
+    30.5
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 61.0,
+   "median_ratio": 2.103,
+   "median_ratio_ci": [
+    1.571,
+    2.462
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 51,
+   "agreement": 0.718,
+   "kappa": 0.245,
+   "both_called": 50,
+   "date_diff_wk_median": 11.5,
+   "date_diff_wk_iqr": [
+    0.0,
+    37.75
+   ],
+   "auto_earlier": 9,
+   "same_scan": 14,
+   "auto_later": 27
+  },
+  "post-RT baseline (week >=12), +40% & >=1 mL": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 88.8,
+   "pfs26_diff_points": 28.0,
+   "pfs26_diff_ci": [
+    17.2,
+    38.6
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 53.0,
+   "median_ratio": 1.828,
+   "median_ratio_ci": [
+    1.461,
+    2.143
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 54,
+   "agreement": 0.782,
+   "kappa": 0.363,
+   "both_called": 54,
+   "date_diff_wk_median": 13.5,
+   "date_diff_wk_iqr": [
+    0.0,
+    36.75
+   ],
+   "auto_earlier": 1,
+   "same_scan": 17,
+   "auto_later": 36
+  },
+  "post-RT baseline + confirmation": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 91.6,
+   "pfs26_diff_points": 30.8,
+   "pfs26_diff_ci": [
+    20.6,
+    41.1
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 62.0,
+   "median_ratio": 2.138,
+   "median_ratio_ci": [
+    1.724,
+    2.655
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 43,
+   "agreement": 0.641,
+   "kappa": 0.216,
+   "both_called": 43,
+   "date_diff_wk_median": 18.0,
+   "date_diff_wk_iqr": [
+    6.5,
+    43.5
+   ],
+   "auto_earlier": 0,
+   "same_scan": 10,
+   "auto_later": 33
+  },
+  "+25% & >=1 mL": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 58.9,
+   "pfs26_diff_points": -1.9,
+   "pfs26_diff_ci": [
+    -15.1,
+    11.6
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 38.0,
+   "median_ratio": 1.31,
+   "median_ratio_ci": [
+    0.821,
+    1.536
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 67,
+   "agreement": 0.872,
+   "kappa": 0.376,
+   "both_called": 64,
+   "date_diff_wk_median": 0.0,
+   "date_diff_wk_iqr": [
+    0.0,
+    14.75
+   ],
+   "auto_earlier": 15,
+   "same_scan": 26,
+   "auto_later": 23
+  },
+  "+73% & >=1 mL": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 58.9,
+   "pfs26_diff_points": -1.9,
+   "pfs26_diff_ci": [
+    -14.9,
+    11.8
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 38.0,
+   "median_ratio": 1.31,
+   "median_ratio_ci": [
+    0.821,
+    1.548
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 67,
+   "agreement": 0.872,
+   "kappa": 0.376,
+   "both_called": 64,
+   "date_diff_wk_median": 0.0,
+   "date_diff_wk_iqr": [
+    0.0,
+    14.75
+   ],
+   "auto_earlier": 15,
+   "same_scan": 26,
+   "auto_later": 23
+  },
+  "+40% & >=0.5 mL": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 53.9,
+   "pfs26_diff_points": -6.9,
+   "pfs26_diff_ci": [
+    -20.2,
+    7.3
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 33.0,
+   "median_ratio": 1.138,
+   "median_ratio_ci": [
+    0.677,
+    1.387
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 70,
+   "agreement": 0.885,
+   "kappa": 0.336,
+   "both_called": 66,
+   "date_diff_wk_median": 0.0,
+   "date_diff_wk_iqr": [
+    -7.75,
+    12.75
+   ],
+   "auto_earlier": 19,
+   "same_scan": 26,
+   "auto_later": 21
+  },
+  "+40% & >=2 mL": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 66.7,
+   "pfs26_diff_points": 5.9,
+   "pfs26_diff_ci": [
+    -7.0,
+    19.1
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 45.0,
+   "median_ratio": 1.552,
+   "median_ratio_ci": [
+    1.207,
+    1.906
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 62,
+   "agreement": 0.833,
+   "kappa": 0.354,
+   "both_called": 60,
+   "date_diff_wk_median": 0.0,
+   "date_diff_wk_iqr": [
+    0.0,
+    28.75
+   ],
+   "auto_earlier": 12,
+   "same_scan": 22,
+   "auto_later": 26
+  },
+  "+40% & >=1 mL, enhancing or edema": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 57.5,
+   "pfs26_diff_points": -3.3,
+   "pfs26_diff_ci": [
+    -16.0,
+    10.8
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 32.0,
+   "median_ratio": 1.103,
+   "median_ratio_ci": [
+    0.793,
+    1.308
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 69,
+   "agreement": 0.897,
+   "kappa": 0.444,
+   "both_called": 66,
+   "date_diff_wk_median": 0.0,
+   "date_diff_wk_iqr": [
+    -12.5,
+    0.0
+   ],
+   "auto_earlier": 20,
+   "same_scan": 30,
+   "auto_later": 16
+  }
+ },
+ "expert_first_pd_rationale_examples": {
+  "T2-Progr.": 9,
+  "Non-Target L.: 1": 9,
+  "New non-Target L.": 3,
+  "T2-Progr., new non-target L.": 3,
+  "Non-measurable L.": 3,
+  "New non-measurable L.": 2,
+  "New non-Target L.: 1": 2,
+  "T2-Progr., Non-Target L.: 1": 2,
+  "T2-Progr., new non-measurable L.": 2,
+  "New non-target L.": 2,
+  "Target L.: 1 12mm x 13mm, new non-target L.": 1,
+  "Target L.: 13mm x 26mm": 1,
+  "T2-Progr., new non-target L.: 1": 1,
+  "T2-Progr., target L. 24.5mm x 19.5mm, non-target L.": 1,
+  "Target L. 13mm x 12mm": 1,
+  "T2-Progr, target L. 31mm x 17mm, new non-measurable L.": 1,
+  "New target L. 13mm x 27mm": 1,
+  "Target L. 57mm x 33mm": 1,
+  "dural recurrence despite within 3 months of radiochemotherapy": 1,
+  "T2-Progr., target L. 34mm x 38mm, 32mm x 24mm, 26mm x 15mm, non-target L.: 1": 1,
+  "Target L.: 11mm x 14mm": 1,
+  "New target L.: 13mm x 14mm": 1,
+  "Target L.: 1, new non-measurable L. dorsomedial resection cavity": 1,
+  "T2-Progr., Non-Target L.: 1, new non-target L.": 1,
+  "T2-Progr., Non-Target L.: 3": 1
+ },
+ "mu_volume_inventory": "not readable: `Import openpyxl` failed.  Use pip, conda, or your preferred package management tool to install the openpyxl package."
+}

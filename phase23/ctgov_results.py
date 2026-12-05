@@ -1,4 +1,4 @@
-"""Revision R4, item 2b (CPU): arm-level PFS results posted on ClinicalTrials.gov (API v2) for randomised phase II/III glioma trials.
+"""Arm-level PFS results posted on ClinicalTrials.gov (API v2) for randomised phase II/III glioma trials.
 For each study with posted results: arm groups (type, interventions) and every outcome about progression-free survival that gives
 either a 6-month rate (percent, probability or participants without progression at 6 months / 24-26 weeks) or a median in months.
 Writes ctgov_arms.csv and ctgov_log.json."""

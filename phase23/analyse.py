@@ -1,4 +1,4 @@
-"""Revision R2, step 5 (CPU): phase II -> randomised-trial analysis on the model-assisted extraction.
+"""Phase II -> randomised-trial analysis on the model-assisted extraction.
 All values come from llm_*_final.jsonl (passes A/B with model adjudication) and are PROVISIONAL until two human reviewers
 have verified them; the same script is re-run on the verified tables.
 Analyses

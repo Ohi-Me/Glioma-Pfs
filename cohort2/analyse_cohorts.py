@@ -1,4 +1,4 @@
-"""Revision R3, step 4 (CPU): second and third patient-level cohorts for Layer 2 (public TCIA tables, CC BY 4.0; no images).
+"""Second and third patient-level cohorts for Layer 2 (public TCIA tables, CC BY 4.0; no images).
 1. MU-Glioma-Post: scan-thinning replication of the LUMIERE experiment. Real MRI days from diagnosis (up to 6 per patient) and the
    day of first progression. 'Dense' = progression at its recorded day; thinned schedules keep only part of the real scans and
    progression is detected at the first kept scan on/after the recorded day (else censored at the last kept scan; death within

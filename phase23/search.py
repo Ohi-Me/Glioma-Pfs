@@ -1,4 +1,4 @@
-"""Revision R2, step 1: candidate pull for the phase II -> phase III analysis.
+"""Candidate pull for the phase II -> phase III analysis.
 Question: do agents that 'beat' the PFS6 benchmark in single-arm phase II trials of recurrent glioblastoma succeed in later
 randomised trials, and are assessment procedures (MRI interval, criteria, reader, landmark) linked to the calls that failed?
 This step only retrieves and pre-codes records for screening by two reviewers; it decides nothing.

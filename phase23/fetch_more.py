@@ -1,4 +1,4 @@
-"""Revision R4, item 2a (CPU): more full texts for the reporting audit. For phase II documents that so far have only the PubMed
+"""More full texts for the reporting audit. For phase II documents that so far have only the PubMed
 abstract, look the PMID up in Europe PMC and take the open full-text XML when it exists (reference list removed, 60,000-character cap).
 Writes ft2/docs.jsonl (same doc_id, text_source 'epmc_fulltext'), ft2/fetch_more_log.json."""
 import json

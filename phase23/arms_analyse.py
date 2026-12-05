@@ -1,4 +1,4 @@
-"""Revision R3, step 2 (CPU): analyses on the arm-level extraction (arms_final.jsonl) and the phase II table (p23_trials.csv).
+"""Analyses on the arm-level extraction (arms_final.jsonl) and the phase II table (p23_trials.csv).
 PROVISIONAL until the extracted values are verified by two human reviewers.
   A. PFS6 shrinkage: phase II single-arm PFS6 of an agent vs PFS6 of the experimental arm with the same agent in a later
      randomised trial in recurrent glioma; log ratio; cluster bootstrap by agent; moderators = phase II assessment procedure

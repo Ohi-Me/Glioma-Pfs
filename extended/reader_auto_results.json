@@ -1,0 +1,403 @@
+{
+ "volume_rows": 588,
+ "patients_common": 78,
+ "scans_common": 361,
+ "patients_with_postop_volume": 74,
+ "rules": {
+  "primary: +40% & >=1 mL, post-op nadir, no confirmation": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 87.7,
+   "pfs26_diff_points": 26.9,
+   "pfs26_diff_ci": [
+    14.7,
+    38.2
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 45.0,
+   "median_ratio": 1.552,
+   "median_ratio_ci": [
+    1.233,
+    1.742
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 55,
+   "agreement": 0.795,
+   "kappa": 0.382,
+   "both_called": 55,
+   "date_diff_wk_median": 10.0,
+   "date_diff_wk_iqr": [
+    0.0,
+    27.5
+   ],
+   "auto_earlier": 10,
+   "same_scan": 16,
+   "auto_later": 29
+  },
+  "primary + confirmation": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 91.8,
+   "pfs26_diff_points": 31.0,
+   "pfs26_diff_ci": [
+    19.6,
+    42.9
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 55.0,
+   "median_ratio": 1.897,
+   "median_ratio_ci": [
+    1.516,
+    2.207
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 38,
+   "agreement": 0.577,
+   "kappa": 0.171,
+   "both_called": 38,
+   "date_diff_wk_median": 12.5,
+   "date_diff_wk_iqr": [
+    0.0,
+    32.25
+   ],
+   "auto_earlier": 8,
+   "same_scan": 8,
+   "auto_later": 22
+  },
+  "post-RT baseline (week >=12), +40% & >=1 mL": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 95.9,
+   "pfs26_diff_points": 35.1,
+   "pfs26_diff_ci": [
+    24.8,
+    46.1
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 48.0,
+   "median_ratio": 1.655,
+   "median_ratio_ci": [
+    1.424,
+    2.0
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 50,
+   "agreement": 0.731,
+   "kappa": 0.299,
+   "both_called": 50,
+   "date_diff_wk_median": 17.0,
+   "date_diff_wk_iqr": [
+    0.0,
+    34.0
+   ],
+   "auto_earlier": 6,
+   "same_scan": 11,
+   "auto_later": 33
+  },
+  "post-RT baseline + confirmation": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 95.9,
+   "pfs26_diff_points": 35.1,
+   "pfs26_diff_ci": [
+    24.1,
+    45.8
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 58.0,
+   "median_ratio": 2.0,
+   "median_ratio_ci": [
+    1.568,
+    2.286
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 37,
+   "agreement": 0.564,
+   "kappa": 0.163,
+   "both_called": 37,
+   "date_diff_wk_median": 17.0,
+   "date_diff_wk_iqr": [
+    0.0,
+    43.0
+   ],
+   "auto_earlier": 6,
+   "same_scan": 7,
+   "auto_later": 24
+  },
+  "+25% & >=1 mL": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 87.7,
+   "pfs26_diff_points": 26.9,
+   "pfs26_diff_ci": [
+    15.2,
+    39.5
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 44.0,
+   "median_ratio": 1.517,
+   "median_ratio_ci": [
+    1.179,
+    1.741
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 57,
+   "agreement": 0.821,
+   "kappa": 0.422,
+   "both_called": 57,
+   "date_diff_wk_median": 8.0,
+   "date_diff_wk_iqr": [
+    0.0,
+    29.0
+   ],
+   "auto_earlier": 10,
+   "same_scan": 18,
+   "auto_later": 29
+  },
+  "+73% & >=1 mL": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 90.4,
+   "pfs26_diff_points": 29.6,
+   "pfs26_diff_ci": [
+    19.3,
+    41.0
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 46.0,
+   "median_ratio": 1.586,
+   "median_ratio_ci": [
+    1.297,
+    1.862
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 52,
+   "agreement": 0.756,
+   "kappa": 0.329,
+   "both_called": 52,
+   "date_diff_wk_median": 10.0,
+   "date_diff_wk_iqr": [
+    0.0,
+    30.5
+   ],
+   "auto_earlier": 9,
+   "same_scan": 15,
+   "auto_later": 28
+  },
+  "+40% & >=0.5 mL": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 86.4,
+   "pfs26_diff_points": 25.6,
+   "pfs26_diff_ci": [
+    13.5,
+    37.9
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 42.0,
+   "median_ratio": 1.448,
+   "median_ratio_ci": [
+    1.161,
+    1.654
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 56,
+   "agreement": 0.808,
+   "kappa": 0.401,
+   "both_called": 56,
+   "date_diff_wk_median": 4.0,
+   "date_diff_wk_iqr": [
+    0.0,
+    24.25
+   ],
+   "auto_earlier": 11,
+   "same_scan": 17,
+   "auto_later": 28
+  },
+  "+40% & >=2 mL": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 89.0,
+   "pfs26_diff_points": 28.2,
+   "pfs26_diff_ci": [
+    15.9,
+    40.6
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 47.0,
+   "median_ratio": 1.621,
+   "median_ratio_ci": [
+    1.355,
+    2.0
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 52,
+   "agreement": 0.756,
+   "kappa": 0.329,
+   "both_called": 52,
+   "date_diff_wk_median": 12.5,
+   "date_diff_wk_iqr": [
+    0.0,
+    32.5
+   ],
+   "auto_earlier": 9,
+   "same_scan": 15,
+   "auto_later": 28
+  },
+  "+40% & >=1 mL, enhancing or edema": {
+   "n": 78,
+   "pfs26_expert": 60.8,
+   "pfs26_auto": 73.4,
+   "pfs26_diff_points": 12.6,
+   "pfs26_diff_ci": [
+    1.2,
+    25.0
+   ],
+   "median_expert_wk": 29.0,
+   "median_auto_wk": 33.0,
+   "median_ratio": 1.138,
+   "median_ratio_ci": [
+    1.0,
+    1.321
+   ],
+   "pd_called_expert": 71,
+   "pd_called_auto": 63,
+   "agreement": 0.897,
+   "kappa": 0.586,
+   "both_called": 63,
+   "date_diff_wk_median": 0.0,
+   "date_diff_wk_iqr": [
+    0.0,
+    11.5
+   ],
+   "auto_earlier": 15,
+   "same_scan": 27,
+   "auto_later": 21
+  }
+ },
+ "expert_first_pd_rationale_examples": {
+  "T2-Progr.": 9,
+  "Non-Target L.: 1": 9,
+  "New non-Target L.": 3,
+  "T2-Progr., new non-target L.": 3,
+  "Non-measurable L.": 3,
+  "New non-measurable L.": 2,
+  "T2-Progr., Non-Target L.: 1": 2,
+  "T2-Progr., new non-measurable L.": 2,
+  "New non-target L.": 2,
+  "Target L.: 1 12mm x 13mm, new non-target L.": 1,
+  "Target L.: 13mm x 26mm": 1,
+  "T2-Progr., new non-target L.: 1": 1,
+  "New non-Target L.: 1": 1,
+  "T2-Progr., target L. 24.5mm x 19.5mm, non-target L.": 1,
+  "Target L. 13mm x 12mm": 1,
+  "T2-Progr, target L. 31mm x 17mm, new non-measurable L.": 1,
+  "New target L. 13mm x 27mm": 1,
+  "Target L. 57mm x 33mm": 1,
+  "dural recurrence despite within 3 months of radiochemotherapy": 1,
+  "T2-Progr., target L. 34mm x 38mm, 32mm x 24mm, 26mm x 15mm, non-target L.: 1": 1,
+  "Target L.: 11mm x 14mm": 1,
+  "New target L.: 13mm x 14mm": 1,
+  "Target L.: 1, new non-measurable L. dorsomedial resection cavity": 1,
+  "T2-Progr., Non-Target L.: 1, new non-target L.": 1,
+  "T2-Progr., Non-Target L.: 3": 1
+ },
+ "mu_volume_inventory": {
+  "Necrotic Tumor Core (Label1)": {
+   "rows": 334,
+   "columns": [
+    "Patient ID",
+    "Label Id",
+    "Label Name",
+    "Number Of Voxels",
+    "Volume (mm^3)",
+    "Image mean (brain_t1c)",
+    "Image stdev (brain_t1c)",
+    "Image mean (brain_t1n)"
+   ],
+   "patients": 173,
+   "first_ids": [
+    "PatientID_0003",
+    "PatientID_0003",
+    "PatientID_0003",
+    "PatientID_0004",
+    "PatientID_0005",
+    "PatientID_0005",
+    "PatientID_0006",
+    "PatientID_0009"
+   ]
+  },
+  "Tumor Infiltration and Edema": {
+   "rows": 614,
+   "columns": [
+    "Patient ID",
+    "Label Id",
+    "Label Name",
+    "Number Of Voxels",
+    "Volume (mm^3)",
+    "Image mean (brain_t1c)",
+    "Image stdev (brain_t1c)",
+    "Image mean (brain_t1n)"
+   ],
+   "patients": 321,
+   "first_ids": [
+    "PatientID_0003",
+    "PatientID_0003",
+    "PatientID_0003",
+    "PatientID_0004",
+    "PatientID_0005",
+    "PatientID_0005",
+    "PatientID_0006",
+    "PatientID_0006"
+   ]
+  },
+  "Enhancing Tumor Core (Label3)": {
+   "rows": 569,
+   "columns": [
+    "Patient ID",
+    "Label Id",
+    "Label Name",
+    "Number Of Voxels",
+    "Volume (mm^3)",
+    "Image mean (brain_t1c)",
+    "Image stdev (brain_t1c)",
+    "Image mean (brain_t1n)"
+   ],
+   "patients": 286,
+   "first_ids": [
+    "PatientID_0003",
+    "PatientID_0003",
+    "PatientID_0003",
+    "PatientID_0004",
+    "PatientID_0005",
+    "PatientID_0005",
+    "PatientID_0006",
+    "PatientID_0006"
+   ]
+  },
+  "Resection Cavity (Label4)": {
+   "rows": 542,
+   "columns": [
+    "Patient ID",
+    "Label Id",
+    "Label Name",
+    "Number Of Voxels",
+    "Volume (mm^3)",
+    "Image mean (brain_t1c)",
+    "Image stdev (brain_t1c)",
+    "Image mean (brain_t1n)"
+   ],
+   "patients": 291,
+   "first_ids": [
+    "PatientID_0004",
+    "PatientID_0006",
+    "PatientID_0006",
+    "PatientID_0006",
+    "PatientID_0006",
+    "PatientID_0007",
+    "PatientID_0007",
+    "PatientID_0007"
+   ]
+  }
+ }
+}

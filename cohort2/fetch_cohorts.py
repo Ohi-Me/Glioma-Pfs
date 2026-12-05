@@ -1,4 +1,4 @@
-"""Revision R3, step 3 (CPU, server): fetch the small clinical/RANO tables (no images) of two public CC BY 4.0 TCIA collections
+"""Fetch the small clinical/RANO tables (no images) of two public CC BY 4.0 TCIA collections
 and write an inventory of their columns, so the second patient-level cohort analysis can be designed.
   MU-Glioma-Post (DOI 10.7937/7K9K-3C83): 203 patients, up to 6 post-treatment MRI timepoints, progression/recurrence dates.
   CFB-GBM (DOI 10.7937/v9pn-2f72): 264 patients, t0/t1/t2 MRI, volumetric RANO 2.0 categories, overall survival.

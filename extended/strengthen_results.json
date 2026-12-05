@@ -1,0 +1,172 @@
+{
+ "full_bayes": {
+  "acceptance": 0.439,
+  "draws": 2000,
+  "mu": [
+   -1.795,
+   -1.593,
+   -1.4
+  ],
+  "beta_bev": [
+   0.388,
+   0.826,
+   1.227
+  ],
+  "beta_mixed": [
+   -0.169,
+   0.148,
+   0.462
+  ],
+  "tau": [
+   0.029,
+   0.312,
+   0.565
+  ],
+  "sigma": [
+   0.345,
+   0.556,
+   0.739
+  ],
+  "drug_share_of_variance": [
+   0.002,
+   0.241,
+   0.68
+  ]
+ },
+ "full_bayes_prediction": {
+  "arms": 16,
+  "rmse": 10.76,
+  "cover80": 0.75,
+  "mean_width80_points": 26.9,
+  "note": "hyperparameters from phase II trials only; randomised outcomes are not used in fitting"
+ },
+ "corrected_rule": {
+  "go15_drugs": 49,
+  "corrected_go": 40,
+  "failed_in_recurrent_rct": 10,
+  "failed_stopped_by_corrected_rule": 4,
+  "failed_drugs": [
+   {
+    "drug": "fotemustine",
+    "best_phase2_pfs6": 52.0,
+    "expected_randomised_pfs6": 24.1,
+    "control_pfs6": 10.9,
+    "p_meaningful_gain": 0.993
+   },
+   {
+    "drug": "pembrolizumab",
+    "best_phase2_pfs6": 40.0,
+    "expected_randomised_pfs6": 19.5,
+    "control_pfs6": 10.9,
+    "p_meaningful_gain": 0.833
+   },
+   {
+    "drug": "cediranib",
+    "best_phase2_pfs6": 25.8,
+    "expected_randomised_pfs6": 18.3,
+    "control_pfs6": 10.9,
+    "p_meaningful_gain": 0.757
+   },
+   {
+    "drug": "depatuxizumab",
+    "best_phase2_pfs6": 25.6,
+    "expected_randomised_pfs6": 17.9,
+    "control_pfs6": 10.9,
+    "p_meaningful_gain": 0.733
+   },
+   {
+    "drug": "cyclophosphamide",
+    "best_phase2_pfs6": 20.0,
+    "expected_randomised_pfs6": 17.4,
+    "control_pfs6": 10.9,
+    "p_meaningful_gain": 0.691
+   },
+   {
+    "drug": "erlotinib",
+    "best_phase2_pfs6": 28.0,
+    "expected_randomised_pfs6": 16.3,
+    "control_pfs6": 10.9,
+    "p_meaningful_gain": 0.595
+   },
+   {
+    "drug": "etoposide",
+    "best_phase2_pfs6": 44.4,
+    "expected_randomised_pfs6": 34.1,
+    "control_pfs6": 31.4,
+    "p_meaningful_gain": 0.153
+   },
+   {
+    "drug": "vorinostat",
+    "best_phase2_pfs6": 53.8,
+    "expected_randomised_pfs6": 34.8,
+    "control_pfs6": 31.4,
+    "p_meaningful_gain": 0.142
+   },
+   {
+    "drug": "carboplatin",
+    "best_phase2_pfs6": 46.5,
+    "expected_randomised_pfs6": 32.5,
+    "control_pfs6": 31.4,
+    "p_meaningful_gain": 0.087
+   },
+   {
+    "drug": "trebananib",
+    "best_phase2_pfs6": 24.3,
+    "expected_randomised_pfs6": 30.8,
+    "control_pfs6": 31.4,
+    "p_meaningful_gain": 0.061
+   }
+  ],
+  "rule": "go if P(expected randomised PFS6 beats the backbone-matched control by OR 1.5) >= 0.5"
+ },
+ "lumiere_files": [
+  {
+   "article": "LUMIERE dataset - Readme file",
+   "name": "LUMIERE-readme.pdf",
+   "size_mb": 0.2
+  },
+  {
+   "article": "LUMIERE dataset - Information on completeness of individual MR studies",
+   "name": "LUMIERE-datacompleteness.csv",
+   "size_mb": 0.0
+  },
+  {
+   "article": "LUMIERE dataset - MRI parameters",
+   "name": "LUMIERE-MRinfo.csv",
+   "size_mb": 0.4
+  },
+  {
+   "article": "LUMIERE dataset - Expert RANO rating",
+   "name": "LUMIERE-ExpertRating-v202211.csv",
+   "size_mb": 0.0
+  },
+  {
+   "article": "LUMIERE dataset - MRI data and automated segmentations",
+   "name": "Imaging-v202211.zip",
+   "size_mb": 32565.5
+  },
+  {
+   "article": "LUMIERE dataset - Demographics and pathology information",
+   "name": "LUMIERE-Demographics_Pathology.csv",
+   "size_mb": 0.0
+  },
+  {
+   "article": "LUMIERE dataset - CoLIAGe radiomic features",
+   "name": "Radiomics-CoLlAGe-v202211.zip",
+   "size_mb": 54206.5
+  },
+  {
+   "article": "LUMIERE dataset - Pyradiomics features based on HD-GLIO-AUTO segmentations",
+   "name": "LUMIERE-pyradiomics-hdglioauto-features.csv",
+   "size_mb": 13.5
+  },
+  {
+   "article": "LUMIERE dataset - Pyradiomics features based on DeepBraTumIA segmentations",
+   "name": "LUMIERE-pyradiomics-deepbratumia-features.csv",
+   "size_mb": 21.8
+  }
+ ],
+ "downloaded": [
+  "LUMIERE-pyradiomics-hdglioauto-features.csv"
+ ]
+}

@@ -1,4 +1,4 @@
-"""Revision R2, step 2: automatic pre-linkage of phase II agents to later randomised trials (for human checking).
+"""Automatic pre-linkage of phase II agents to later randomised trials (for human checking).
 Reads phase2_candidates.csv, phase3_pubmed.csv and ctgov_phase3.csv (from search.py); no network.
 For each likely single-arm phase II report: extract the investigational agents (drug dictionary + drug-name suffixes + code
 names such as ABT-414), separate standard backbones (temozolomide, bevacizumab, lomustine, ...), and find randomised

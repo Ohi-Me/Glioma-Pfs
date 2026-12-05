@@ -1,0 +1,26 @@
+{
+ "run_date": "2026-12-04",
+ "pubmed_records_before": 574,
+ "queries": {
+  "phase2": {
+   "query": "TITLE_ABS:(\"glioblastoma\" OR \"high-grade glioma\" OR \"malignant glioma\" OR \"gliosarcoma\") AND TITLE_ABS:(recurrent OR recurrence OR progressive OR relapsed OR refractory) AND TITLE_ABS:(\"phase II\" OR \"phase 2\" OR \"phase IIa\" OR \"phase IIb\") AND (\"progression-free\" OR PFS) AND (\"6-month\" OR \"six-month\" OR \"6 months\" OR \"six months\" OR PFS6 OR \"PFS-6\" OR \"PFS 6\") NOT PUB_TYPE:\"review\" NOT PUB_TYPE:\"systematic-review\" NOT SRC:PPR",
+   "hits": 481,
+   "retrieved": 481,
+   "already_in_pubmed_set": 251,
+   "new": 230
+  },
+  "rand": {
+   "query": "TITLE_ABS:(\"glioblastoma\" OR \"high-grade glioma\" OR \"malignant glioma\") AND (TITLE_ABS:(\"phase III\" OR \"phase 3\") OR (TITLE_ABS:(\"phase II\" OR \"phase 2\") AND PUB_TYPE:\"Randomized Controlled Trial\")) AND TITLE_ABS:(randomized OR randomised OR randomly) NOT PUB_TYPE:\"review\" NOT TITLE:(protocol OR \"secondary analysis\" OR \"post hoc\") NOT SRC:PPR",
+   "hits": 404,
+   "retrieved": 404,
+   "already_in_pubmed_set": 286,
+   "new": 118
+  }
+ },
+ "documents_written": 321,
+ "documents_fulltext": 58,
+ "by_kind": {
+  "phase2": 209,
+  "rand": 112
+ }
+}

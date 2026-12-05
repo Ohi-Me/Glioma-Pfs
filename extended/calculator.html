@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PFS6 phase II to randomised calculator (recurrent glioblastoma)</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 760px; margin: 32px auto; padding: 0 16px; color: #1d2433; line-height: 1.5; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  p.sub { color: #55607a; margin-top: 0; }
+  fieldset { border: 1px solid #d5dae5; border-radius: 8px; padding: 16px 18px; margin: 18px 0; }
+  label { display: block; margin: 10px 0 4px; font-weight: bold; font-size: 14px; }
+  input, select { font-size: 15px; padding: 6px 8px; width: 220px; }
+  .out { background: #f3f6fb; border-radius: 8px; padding: 16px 18px; }
+  .big { font-size: 28px; font-weight: bold; }
+  table { border-collapse: collapse; margin-top: 10px; }
+  td { padding: 4px 14px 4px 0; }
+  .note { font-size: 13px; color: #55607a; }
+</style>
+</head>
+<body>
+<h1>From a single-arm PFS6 to the expected randomised PFS6</h1>
+<p class="sub">Recurrent glioblastoma. Empirical-Bayes model fitted to 128 single-arm phase II trials and validated on later randomised arms.</p>
+
+<fieldset>
+  <label for="n">Patients in the phase II trial</label>
+  <input id="n" type="number" min="5" max="500" value="45">
+  <label for="p">Observed PFS6 (%)</label>
+  <input id="p" type="number" min="0" max="100" step="0.1" value="30">
+  <label for="bev">Bevacizumab backbone (in phase II and in the planned randomised arm)</label>
+  <select id="bev"><option value="0">No</option><option value="1">Yes</option></select>
+  <label for="pop">Phase II population</label>
+  <select id="pop"><option value="0">Glioblastoma only</option><option value="1">Mixed high-grade glioma</option></select>
+</fieldset>
+
+<div class="out">
+  <div>Expected PFS6 in a randomised arm (glioblastoma, same backbone)</div>
+  <div class="big" id="res">-</div>
+  <div id="ci"></div>
+  <table>
+    <tr><td>Probability the true PFS6 exceeds the lomustine control (10.9%)</td><td id="plom"></td></tr>
+    <tr><td>Probability the true PFS6 exceeds the bevacizumab control (31.4%)</td><td id="pbev"></td></tr>
+  </table>
+</div>
+
+<p class="note">Model: logit PFS6 of trial t of drug d ~ N(theta_d + 0.869 x bevacizumab + 0.163 x mixed population, binomial variance + 0.536^2);
+theta_d ~ N(-1.603, 0.311^2). The shrunken drug value is carried to a randomised glioblastoma arm with the same backbone.
+In leave-one-drug-out validation this halved the error of the raw phase II value (RMSE 10.6 vs 19.1 points; 16 randomised arms, 13 drugs).
+Interval and probabilities describe the drug's true randomised-arm PFS6 and do not include sampling error of a future trial. For research use; the model rests on a small validation set.</p>
+
+<script>
+  const MU = -1.6029, TAU = 0.3113, SIG = 0.5356, BBEV = 0.8690, BMIX = 0.1635;
+  const logit = x => Math.log(x / (1 - x)), expit = x => 1 / (1 + Math.exp(-x));
+  function phi(z) {
+    const t = 1 / (1 + 0.2316419 * Math.abs(z));
+    const d = 0.3989423 * Math.exp(-z * z / 2);
+    const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274))));
+    return z > 0 ? 1 - p : p;
+  }
+  function run() {
+    const n = Math.max(5, +document.getElementById('n').value || 0);
+    const pct = Math.min(100, Math.max(0, +document.getElementById('p').value || 0));
+    const bev = +document.getElementById('bev').value, mix = +document.getElementById('pop').value;
+    const q = (pct / 100 * n + 0.5) / (n + 1);
+    const y = logit(q) - BBEV * bev - BMIX * mix, v = 1 / ((n + 1) * q * (1 - q));
+    const w = 1 / (v + SIG * SIG), prec = 1 / (TAU * TAU) + w;
+    const m = (MU / (TAU * TAU) + w * y) / prec + BBEV * bev, s = Math.sqrt(1 / prec);
+    const f = x => (100 * x).toFixed(1) + '%';
+    document.getElementById('res').textContent = f(expit(m));
+    document.getElementById('ci').textContent = '80% interval ' + f(expit(m - 1.2816 * s)) + ' to ' + f(expit(m + 1.2816 * s));
+    document.getElementById('plom').textContent = (1 - phi((logit(0.109) - m) / s)).toFixed(2);
+    document.getElementById('pbev').textContent = (1 - phi((logit(0.314) - m) / s)).toFixed(2);
+  }
+  ['n', 'p', 'bev', 'pop'].forEach(id => document.getElementById(id).addEventListener('input', run));
+  run();
+</script>
+</body>
+</html>

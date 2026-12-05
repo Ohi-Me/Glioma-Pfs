@@ -1,0 +1,32 @@
+kind,id,text_source,agents,pfs6,n,population,reader,confirmation,met,go_drug
+phase2,PMC7650421,abstract,napabucasin,28.1,30.0,recurrent glioblastoma,not stated,not stated,,
+phase2,PMC7651046,abstract,abemaciclib,9.37,32.0,recurrent glioblastoma,not stated,not stated,,
+phase2,PMC6847843,abstract,ttfields,71.0,25.0,recurrent glioblastoma,not stated,not stated,,
+phase2,PMC6216160,abstract,apatinib,47.8,33.0,recurrent high-grade glioma (mixed grades),not stated,not stated,,
+phase2,29108308,epmc_fulltext,onc201,11.8,17.0,recurrent glioblastoma,not stated,not stated,,
+phase2,PMC6846918,abstract,nilotinib,9.0,34.0,recurrent glioblastoma,not stated,not stated,,
+phase2,PMC6144045,abstract,ortataxel,11.4,40.0,recurrent glioblastoma,not stated,not stated,,
+phase2,PMC6216120,abstract,pembrolizumab,53.0,15.0,recurrent glioblastoma,not stated,not stated,,
+phase2,PMC4217830,abstract,carboplatin|etoposide|ifosfamide,35.0,42.0,recurrent glioblastoma,not stated,not stated,,
+phase2,PMC6794996,abstract,selinexor,18.9,76.0,recurrent glioblastoma,investigator/local,not stated,,
+phase2,PMC4217825,abstract,vorinostat,22.6,38.0,recurrent glioblastoma,not stated,not stated,,
+phase2,PMC5463590,abstract,abt-414,25.3,60.0,recurrent glioblastoma,not stated,not stated,,
+phase2,PMC4185858,abstract,fotemustine,42.6,54.0,recurrent glioblastoma,not stated,not stated,,
+rand_recurrent,PMC9354168,epmc_fulltext,bevacizumab,,,,,,unclear,False
+rand_recurrent,PMC7715530,epmc_fulltext,5-fluorocytosine|toca 511,,,,,,no,False
+rand_recurrent,PMC9354199,epmc_fulltext,chemoid assay-guided therapy,,,,,,yes,False
+rand_recurrent,PMC7651187,abstract,bevacizumab|ofranergene obadenovec,,,,,,unclear,False
+rand_recurrent,PMC7651697,abstract,chemoid-guided therapy,,,,,,unclear,False
+rand_recurrent,PMC6847312,abstract,chemoid-guided therapy,,,,,,unclear,False
+rand_recurrent,PMC5782536,abstract,bevacizumab|lomustine,,,,,,unclear,False
+rand_recurrent,PMC6847735,abstract,bevacizumab|vb-111,,,,,,unclear,False
+rand_recurrent,PMC6216132,abstract,bevacizumab|ofranergene obadenovec,,,,,,no,False
+rand_recurrent,PMC5782502,abstract,bevacizumab|lomustine,,,,,,no,False
+rand_recurrent,PMC5464231,abstract,peptide vaccine,,,,,,unclear,False
+rand_recurrent,PMC5463583,abstract,nivolumab,,,,,,no,False
+rand_recurrent,PMC4185857,abstract,bevacizumab|lomustine,,,,,,no,False
+rand_recurrent,PMC5692183,abstract,bevacizumab|lomustine,,,,,,unclear,False
+rand_recurrent,PMC6144013,abstract,regorafenib,,,,,,yes,False
+rand_recurrent,PMC4217835,abstract,bevacizumab|lomustine,,,,,,unclear,False
+rand_recurrent,PMC4217822,abstract,cediranib|gefitinib,,,,,,no,True
+rand_recurrent,PMC5782535,abstract,bevacizumab|lomustine,,,,,,unclear,False

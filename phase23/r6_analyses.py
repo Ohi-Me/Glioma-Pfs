@@ -1,4 +1,4 @@
-"""Revision R6 (CPU): analyses requested in the second internal review.
+"""Control arms by population, meta-regression and alternative go thresholds.
 1. Control arms: glioblastoma-only versus mixed high-grade glioma trials; heterogeneity explained by meta-regression
    (treatment type, population, registry source, derived value, era); within-type I2.
 2. Observed go thresholds 15/20/25/30%: number of go drugs, how many were later tested in randomised recurrent-disease
