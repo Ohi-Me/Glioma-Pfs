@@ -67,6 +67,7 @@ The study links digitised trial curves, three patient cohorts, within-study comp
 - **Extraction reliability.** All 466 documents were extracted again, independently, by a second model family (phi-4, same three-pass procedure; `llm2/`), and agreement was summarised by field.
 - **Second database.** Europe PMC (including full text) for records not found in PubMed, extracted in one pass (`epmc/`).
 - **Risk of bias and survival.** MINORS-type items for phase II trials and RoB 2-type items for randomised trials, with overall survival, pre-filled with supporting quotations (`extra/`); PFS vs overall survival at arm and trial level; small-study effects.
+- **Robustness and validation (`robustness.py`, `decision_model_extended.py`).** Derived PFS6 recomputed under Weibull shapes 0.8–1.5; the selection correction validated on 21 randomised arms of 14 drugs (including arms added from the survival fields), in temporal splits (2010–2019) and with drug-level bootstrap intervals and calibration; separate analyses for recurrent glioblastoma and mixed high-grade glioma; an independent automated reader (MU-Glioma-Post volumes vs the clinical record); and the decision model on an extended grid (2–50% of drugs active, odds ratios 1.25–3.0).
 
 ## Results
 ### Assessment procedures and PFS
@@ -93,6 +94,7 @@ The study links digitised trial curves, three patient cohorts, within-study comp
 - **Extraction reliability.** The second model reproduced 124 of 128 inclusions, PFS6 within 1 point in 95% and the 15% go class in 99%; agreement was lowest for whether a primary endpoint was met (κ 0.35–0.47), the field checked by hand for successes.
 - **Europe PMC.** 348 records not found in PubMed added 13 eligible phase II reports and 18 randomised records in recurrent disease; the one testing a go drug did not meet its endpoint.
 - **Risk of bias and survival.** Independent or blinded progression assessment was reported in 10% of phase II trials; allocation concealment in 11% of randomised trials in recurrent disease. Trial-level R² between PFS and overall-survival hazard ratios was 0.48.
+- **Robustness and validation.** On 21 randomised arms of 14 drugs the corrected prediction had an error of 13.1 points against 20.4 for the raw value (difference 95% CI 3.6–10.2); every temporal split favoured the correction (8.7–11.3 points). It worked in recurrent glioblastoma (10.2 vs 17.3) but not in mixed high-grade glioma (22.1 vs 24.0). Under Weibull shapes 0.8–1.5 the PFS6 ratio was 0.55–0.23 and the bevacizumab benchmark 27–34%, while the lomustine benchmark ranged 2–16%. A third automated reader (MU-Glioma-Post) gave PFS at 26 weeks of 45.7% against 38.8% from the clinical record (κ = 0.25). Matched assessment beat the 15% rule in all 24 settings of the extended decision grid.
 
 ## Conclusions
 - Reported PFS in glioblastoma depends on MRI timing, confirmation rules and reader, by amounts comparable to the margins single-arm trials are designed to detect.
@@ -161,6 +163,8 @@ python epmc_search.py                                      # Europe PMC records 
 python qwen_small.py                                       # main model: Europe PMC records, survival and risk-of-bias fields (GPU)
 (cd llm2 && cp ../../phase23/docs.jsonl . && LLM_MODEL=phi-4 LLM_QUANT=fp8 python ../../phase23/llm_extract.py)   # second model (GPU)
 python analyse_new.py                                      # agreement, Europe PMC additions, risk of bias, PFS vs overall survival
+python robustness.py                                       # survival assumption, wider validation, populations, MU-Glioma-Post reader
+FT_ONLY=1 OUTER=100 OUT_SUFFIX=_ext python decision_model_extended.py   # extended decision grid
 
 cd ../outputs
 python make_outputs.py    # result figures and tables -> figures/, tables/

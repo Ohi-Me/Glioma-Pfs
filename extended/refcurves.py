@@ -1,4 +1,4 @@
-"""Contemporary reference PFS curves for control arms.
+"""Item 7 (adapted): contemporary reference PFS curves for control arms.
 Each control arm with both PFS6 and median PFS gives a Weibull curve S(t) = exp(-(t/lam)^k) through S(6) = PFS6 and S(median) = 0.5.
 log(lam) and log(k) are pooled by control type with random effects; the pooled curve and an 80% prediction band (between-arm spread)
 give landmark PFS at 3, 6, 9 and 12 months. External check: the digitised bevacizumab control curve of the GLOBE trial (not an input).
@@ -63,7 +63,7 @@ out['reference'] = res
 
 # external check against the digitised GLOBE bevacizumab control curve (grid in days)
 try:
-    C = pd.read_csv('../real_curves/curves.csv').set_index('id')
+    C = pd.read_csv('../real_curves/curves2.csv').set_index('id')
     if 'GLOBE_Bev' in C.index and 'bevacizumab' in res:
         days = np.array([float(c) for c in C.columns]); surv = C.loc['GLOBE_Bev'].to_numpy(float)
         mo = days / 30.44
