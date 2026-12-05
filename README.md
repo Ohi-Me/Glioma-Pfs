@@ -84,7 +84,7 @@ The study links digitised trial curves, three patient cohorts, within-study comp
 ### Phase II go decisions and randomised trials
 - **Reporting.** 128 single-arm phase II trials were included (42 with full text). Among the full-text reports, 24% stated a confirmation rule, and 2 of 42 stated all six assessment items.
 - **Go drugs.** 54 drugs reached PFS6 ≥ 15%. Of these, 12 were later tested in randomised trials in recurrent disease, and none met its primary endpoint; the result was the same at thresholds of 9–30%. Nine of the 12 drugs gave 22 arm-level pairs, and PFS6 fell from a median of 27% to 12% (ratio 0.47, 0.31–0.73).
-- **Control arms.** 29 arms with 2,063 patients; pooled PFS6 23.3% (17.2–30.6). In glioblastoma-only trials, bevacizumab-containing controls reached 31.4% and lomustine alone 10.9%.
+- **Control arms.** 28 arms with 2,059 patients; pooled PFS6 23.2% (17.0–30.8). In glioblastoma-only trials, bevacizumab-containing controls reached 31.4% and lomustine alone 10.9%.
 - **Exploratory decision model.** Under the 15% rule, 89% of go decisions were false and expected randomised success was 11%. Procedure-matched assessment with a 20% bar raised expected success to 26%. Higher bars raised success further while stopping more active drugs.
 
 ### Automated readers, selection correction and further analyses

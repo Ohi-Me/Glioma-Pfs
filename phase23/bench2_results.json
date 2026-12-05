@@ -1,6 +1,6 @@
 {
  "note": "PROVISIONAL",
- "ctgov_control_arms": 16,
+ "ctgov_control_arms": 15,
  "ctgov_duplicates": 6,
  "reported": {
   "literature": {
@@ -52,85 +52,73 @@
    "pct_arms_ge15": 66.7
   },
   "ctgov_new": {
-   "k": 5,
-   "patients": 316,
-   "pooled_pfs6": 20.9,
+   "k": 4,
+   "patients": 312,
+   "pooled_pfs6": 20.4,
    "ci95": [
-    7.1,
-    47.6
+    4.3,
+    59.2
    ],
    "pi95": [
-    1.9,
-    78.2
+    1.0,
+    86.8
    ],
-   "I2": 0.84,
-   "pct_arms_ge15": 60.0
+   "I2": 0.88,
+   "pct_arms_ge15": 50.0
   },
   "ctgov_new_type=bevacizumab": {
-   "k": 4,
-   "patients": 196,
-   "pooled_pfs6": 32.6,
-   "ci95": [
-    25.6,
-    40.5
-   ],
-   "pi95": [
-    25.6,
-    40.5
-   ],
-   "I2": 0.0,
-   "pct_arms_ge15": 75.0
+   "k": 2
   },
   "ctgov_new_type=other": {
-   "k": 1
+   "k": 2
   },
   "combined": {
-   "k": 12,
-   "patients": 588,
-   "pooled_pfs6": 22.5,
+   "k": 11,
+   "patients": 584,
+   "pooled_pfs6": 22.3,
    "ci95": [
-    15.1,
-    32.0
+    14.5,
+    32.7
    ],
    "pi95": [
-    7.0,
-    52.8
+    6.6,
+    54.0
    ],
-   "I2": 0.71,
-   "pct_arms_ge15": 75.0
+   "I2": 0.74,
+   "pct_arms_ge15": 72.7
   },
   "combined_type=bevacizumab": {
-   "k": 7,
-   "patients": 328,
-   "pooled_pfs6": 31.1,
+   "k": 5,
+   "patients": 319,
+   "pooled_pfs6": 30.9,
    "ci95": [
-    23.7,
-    39.5
+    21.2,
+    42.6
    ],
    "pi95": [
-    19.9,
-    45.1
+    15.7,
+    51.7
    ],
-   "I2": 0.24,
-   "pct_arms_ge15": 85.7
+   "I2": 0.45,
+   "pct_arms_ge15": 100.0
   },
   "combined_type=lomustine": {
    "k": 1
   },
   "combined_type=other": {
-   "k": 4,
-   "patients": 215,
-   "pooled_pfs6": 11.9,
+   "k": 5,
+   "patients": 220,
+   "pooled_pfs6": 11.7,
    "ci95": [
-    2.9,
-    37.6
+    3.9,
+    30.2
    ],
    "pi95": [
-    0.6,
-    75.8
+    1.0,
+    64.3
    ],
-   "I2": 0.77,
-   "pct_arms_ge15": 50.0
+   "I2": 0.69,
+   "pct_arms_ge15": 40.0
   }
  },
  "reported_or_derived": {
@@ -195,79 +183,79 @@
    "pct_arms_ge15": 50.0
   },
   "ctgov_new": {
-   "k": 10,
-   "patients": 727,
-   "pooled_pfs6": 31.1,
+   "k": 9,
+   "patients": 723,
+   "pooled_pfs6": 31.4,
    "ci95": [
-    18.2,
-    47.9
+    17.3,
+    50.1
    ],
    "pi95": [
-    6.6,
-    74.3
+    6.2,
+    75.9
    ],
-   "I2": 0.87,
-   "pct_arms_ge15": 70.0
-  },
-  "ctgov_new_type=bevacizumab": {
-   "k": 6,
-   "patients": 244,
-   "pooled_pfs6": 32.9,
-   "ci95": [
-    22.2,
-    45.7
-   ],
-   "pi95": [
-    17.5,
-    53.2
-   ],
-   "I2": 0.29,
+   "I2": 0.88,
    "pct_arms_ge15": 66.7
   },
-  "ctgov_new_type=other": {
+  "ctgov_new_type=bevacizumab": {
    "k": 4,
-   "patients": 483,
-   "pooled_pfs6": 31.9,
+   "patients": 235,
+   "pooled_pfs6": 32.9,
    "ci95": [
-    5.4,
-    79.5
+    16.6,
+    54.7
    ],
    "pi95": [
-    0.6,
-    97.2
+    11.0,
+    66.0
    ],
-   "I2": 0.94,
+   "I2": 0.53,
    "pct_arms_ge15": 75.0
   },
-  "combined": {
-   "k": 29,
-   "patients": 2063,
-   "pooled_pfs6": 23.3,
+  "ctgov_new_type=other": {
+   "k": 5,
+   "patients": 488,
+   "pooled_pfs6": 31.0,
    "ci95": [
-    17.2,
-    30.6
+    7.6,
+    71.1
+   ],
+   "pi95": [
+    1.1,
+    94.6
+   ],
+   "I2": 0.92,
+   "pct_arms_ge15": 60.0
+  },
+  "combined": {
+   "k": 28,
+   "patients": 2059,
+   "pooled_pfs6": 23.2,
+   "ci95": [
+    17.0,
+    30.8
    ],
    "pi95": [
     5.2,
-    62.4
+    62.6
    ],
-   "I2": 0.88,
-   "pct_arms_ge15": 65.5
+   "I2": 0.89,
+   "pct_arms_ge15": 64.3
   },
   "combined_type=bevacizumab": {
-   "k": 14,
-   "patients": 799,
+   "k": 12,
+   "patients": 790,
    "pooled_pfs6": 31.4,
    "ci95": [
-    27.1,
-    36.0
+    26.5,
+    36.6
    ],
    "pi95": [
-    23.7,
-    40.2
+    22.4,
+    42.0
    ],
-   "I2": 0.2,
-   "pct_arms_ge15": 85.7
+   "I2": 0.3,
+   "pct_arms_ge15": 91.7
   },
   "combined_type=lomustine": {
    "k": 7,
@@ -285,19 +273,19 @@
    "pct_arms_ge15": 28.6
   },
   "combined_type=other": {
-   "k": 8,
-   "patients": 619,
-   "pooled_pfs6": 20.2,
+   "k": 9,
+   "patients": 624,
+   "pooled_pfs6": 19.9,
    "ci95": [
-    7.1,
-    45.4
+    7.6,
+    42.8
    ],
    "pi95": [
-    1.3,
-    83.2
+    1.4,
+    81.5
    ],
-   "I2": 0.91,
-   "pct_arms_ge15": 62.5
+   "I2": 0.9,
+   "pct_arms_ge15": 55.6
   }
  }
 }

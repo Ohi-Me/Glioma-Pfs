@@ -290,21 +290,10 @@
    {
     "source": "ctgov",
     "id": "NCT04406272",
-    "n": 4.0,
-    "pfs6_rep": 25.0,
-    "pfs6_any": 25.0,
-    "type": "bevacizumab-containing",
-    "gbm": true,
-    "derived": false,
-    "year": NaN
-   },
-   {
-    "source": "ctgov",
-    "id": "NCT04406272",
     "n": 5.0,
     "pfs6_rep": 0.0,
     "pfs6_any": 0.0,
-    "type": "bevacizumab-containing",
+    "type": "other",
     "gbm": true,
     "derived": false,
     "year": NaN
@@ -323,18 +312,18 @@
   ],
   "population": {
    "glioblastoma only": {
-    "k": 25,
-    "patients": 1694,
+    "k": 24,
+    "patients": 1690,
     "pooled": 23.0,
     "ci95": [
-     17.6,
-     29.6
+     17.4,
+     29.8
     ],
     "pi95": [
      6.2,
-     57.4
+     57.6
     ],
-    "tau": 0.708,
+    "tau": 0.711,
     "I2": 0.85
    },
    "mixed high-grade glioma": {
@@ -355,19 +344,19 @@
   },
   "type_by_population": {
    "bevacizumab-containing | GBM only": {
-    "k": 14,
-    "patients": 799,
+    "k": 12,
+    "patients": 790,
     "pooled": 31.4,
     "ci95": [
-     27.1,
-     36.0
+     26.5,
+     36.6
     ],
     "pi95": [
-     23.6,
-     40.3
+     22.3,
+     42.2
     ],
-    "tau": 0.15,
-    "I2": 0.2
+    "tau": 0.181,
+    "I2": 0.3
    },
    "lomustine without bevacizumab | mixed HGG": {
     "k": 1,
@@ -407,36 +396,36 @@
     "I2": 0.95
    },
    "other | GBM only": {
-    "k": 5,
-    "patients": 421,
-    "pooled": 25.7,
+    "k": 6,
+    "patients": 426,
+    "pooled": 25.3,
     "ci95": [
-     8.3,
-     56.8
+     9.7,
+     51.9
     ],
     "pi95": [
-     1.5,
-     88.9
+     2.3,
+     83.2
     ],
-    "tau": 0.863,
-    "I2": 0.85
+    "tau": 0.856,
+    "I2": 0.81
    }
   },
   "by_type": {
    "bevacizumab-containing": {
-    "k": 14,
-    "patients": 799,
+    "k": 12,
+    "patients": 790,
     "pooled": 31.4,
     "ci95": [
-     27.1,
-     36.0
+     26.5,
+     36.6
     ],
     "pi95": [
-     23.6,
-     40.3
+     22.3,
+     42.2
     ],
-    "tau": 0.15,
-    "I2": 0.2
+    "tau": 0.181,
+    "I2": 0.3
    },
    "lomustine without bevacizumab": {
     "k": 7,
@@ -454,88 +443,88 @@
     "I2": 0.95
    },
    "other": {
-    "k": 8,
-    "patients": 619,
-    "pooled": 20.2,
+    "k": 9,
+    "patients": 624,
+    "pooled": 19.9,
     "ci95": [
-     7.1,
-     45.4
+     7.6,
+     42.8
     ],
     "pi95": [
-     1.1,
-     84.6
+     1.3,
+     82.6
     ],
-    "tau": 1.155,
-    "I2": 0.91
+    "tau": 1.152,
+    "I2": 0.9
    }
   },
   "all": {
-   "k": 29,
-   "patients": 2063,
-   "pooled": 23.3,
+   "k": 28,
+   "patients": 2059,
+   "pooled": 23.2,
    "ci95": [
-    17.2,
-    30.6
+    17.0,
+    30.8
    ],
    "pi95": [
     5.2,
-    62.5
+    62.7
    ],
-   "tau": 0.81,
-   "I2": 0.88
+   "tau": 0.812,
+   "I2": 0.89
   },
   "counts": {
-   "arms": 29,
-   "gbm_only": 25,
+   "arms": 28,
+   "gbm_only": 24,
    "mixed": 4,
-   "registry": 10,
+   "registry": 9,
    "derived": 17
   },
   "meta_regression": {
    "reference": "other control, mixed high-grade glioma, literature, reported value",
-   "tau2_total": 0.656,
-   "tau2_residual": 0.7,
+   "tau2_total": 0.66,
+   "tau2_residual": 0.708,
    "share_explained": -0.07,
    "terms": {
     "bevacizumab-containing": {
-     "odds_ratio": 1.91,
+     "odds_ratio": 1.99,
      "ci95": [
-      0.73,
-      5.0
+      0.75,
+      5.29
      ],
-     "p": 0.188
+     "p": 0.166
     },
     "lomustine without bevacizumab": {
-     "odds_ratio": 0.79,
+     "odds_ratio": 0.82,
      "ci95": [
-      0.25,
-      2.46
+      0.26,
+      2.6
      ],
-     "p": 0.684
+     "p": 0.736
     },
     "glioblastoma only": {
      "odds_ratio": 0.68,
      "ci95": [
-      0.22,
-      2.13
+      0.21,
+      2.12
      ],
-     "p": 0.507
+     "p": 0.502
     },
     "registry source": {
-     "odds_ratio": 1.5,
+     "odds_ratio": 1.55,
      "ci95": [
-      0.63,
-      3.56
+      0.64,
+      3.76
      ],
-     "p": 0.357
+     "p": 0.336
     },
     "derived from median": {
-     "odds_ratio": 1.39,
+     "odds_ratio": 1.37,
      "ci95": [
-      0.65,
-      2.98
+      0.63,
+      2.97
      ],
-     "p": 0.394
+     "p": 0.429
     }
    }
   },

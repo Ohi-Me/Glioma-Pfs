@@ -38,46 +38,46 @@
  "controls": {
   "reported_or_derived": {
    "all": {
-    "k": 29,
-    "patients": 2063,
-    "pooled": 23.3,
+    "k": 28,
+    "patients": 2059,
+    "pooled": 23.2,
     "ci95": [
-     17.2,
-     30.6
+     17.0,
+     30.8
     ],
     "pi95": [
      5.2,
-     62.5
+     62.7
     ],
-    "tau": 0.81,
-    "I2": 0.88,
-    "share_ge15": 65.5,
-    "share_ge20": 58.6,
-    "median": 24.0,
+    "tau": 0.812,
+    "I2": 0.89,
+    "share_ge15": 64.3,
+    "share_ge20": 57.1,
+    "median": 23.9,
     "range": [
      0.5,
      57.0
     ]
    },
    "bevacizumab-containing": {
-    "k": 14,
-    "patients": 799,
+    "k": 12,
+    "patients": 790,
     "pooled": 31.4,
     "ci95": [
-     27.1,
-     36.0
+     26.5,
+     36.6
     ],
     "pi95": [
-     23.6,
-     40.3
+     22.3,
+     42.2
     ],
-    "tau": 0.15,
-    "I2": 0.2,
-    "share_ge15": 85.7,
-    "share_ge20": 78.6,
-    "median": 29.8,
+    "tau": 0.181,
+    "I2": 0.3,
+    "share_ge15": 91.7,
+    "share_ge20": 83.3,
+    "median": 31.5,
     "range": [
-     0.5,
+     9.9,
      46.3
     ]
    },
@@ -104,51 +104,51 @@
     ]
    },
    "other": {
-    "k": 8,
-    "patients": 619,
-    "pooled": 20.2,
+    "k": 9,
+    "patients": 624,
+    "pooled": 19.9,
     "ci95": [
-     7.1,
-     45.4
+     7.6,
+     42.8
     ],
     "pi95": [
-     1.1,
-     84.6
+     1.3,
+     82.6
     ],
-    "tau": 1.155,
-    "I2": 0.91,
-    "share_ge15": 62.5,
-    "share_ge20": 50.0,
-    "median": 20.9,
+    "tau": 1.152,
+    "I2": 0.9,
+    "share_ge15": 55.6,
+    "share_ge20": 44.4,
+    "median": 15.8,
     "range": [
-     2.3,
+     0.5,
      57.0
     ]
    },
    "all without bevacizumab": {
-    "k": 15,
-    "patients": 1264,
-    "pooled": 17.4,
+    "k": 16,
+    "patients": 1269,
+    "pooled": 17.3,
     "ci95": [
-     9.7,
-     29.3
+     9.8,
+     28.7
     ],
     "pi95": [
      1.5,
-     74.3
+     73.7
     ],
-    "tau": 1.172,
-    "I2": 0.94,
-    "share_ge15": 46.7,
-    "share_ge20": 40.0,
-    "median": 12.5,
+    "tau": 1.171,
+    "I2": 0.93,
+    "share_ge15": 43.8,
+    "share_ge20": 37.5,
+    "median": 11.9,
     "range": [
-     2.3,
+     0.5,
      57.0
     ]
    },
    "all_leave_one_out_range": [
-    22.2,
+    22.1,
     24.6
    ],
    "published before 2015": {
@@ -193,22 +193,22 @@
     ]
    },
    "registry (posted results)": {
-    "k": 10,
-    "patients": 727,
-    "pooled": 31.1,
+    "k": 9,
+    "patients": 723,
+    "pooled": 31.4,
     "ci95": [
-     18.2,
-     47.9
+     17.3,
+     50.1
     ],
     "pi95": [
-     6.4,
-     75.0
+     5.9,
+     76.8
     ],
-    "tau": 0.758,
-    "I2": 0.87,
-    "share_ge15": 70.0,
-    "share_ge20": 70.0,
-    "median": 30.3,
+    "tau": 0.765,
+    "I2": 0.88,
+    "share_ge15": 66.7,
+    "share_ge20": 66.7,
+    "median": 31.5,
     "range": [
      0.5,
      57.0
@@ -217,46 +217,46 @@
   },
   "reported_only": {
    "all": {
-    "k": 12,
-    "patients": 588,
-    "pooled": 22.5,
+    "k": 11,
+    "patients": 584,
+    "pooled": 22.3,
     "ci95": [
-     15.1,
-     32.0
+     14.5,
+     32.7
     ],
     "pi95": [
-     6.9,
-     53.2
+     6.4,
+     54.6
     ],
-    "tau": 0.573,
-    "I2": 0.71,
-    "share_ge15": 75.0,
-    "share_ge20": 58.3,
-    "median": 23.8,
+    "tau": 0.587,
+    "I2": 0.74,
+    "share_ge15": 72.7,
+    "share_ge20": 54.5,
+    "median": 23.6,
     "range": [
      0.5,
      41.1
     ]
    },
    "bevacizumab-containing": {
-    "k": 7,
-    "patients": 328,
-    "pooled": 31.1,
+    "k": 5,
+    "patients": 319,
+    "pooled": 30.9,
     "ci95": [
-     23.7,
-     39.5
+     21.2,
+     42.6
     ],
     "pi95": [
-     19.4,
-     45.9
+     14.1,
+     54.9
     ],
-    "tau": 0.193,
-    "I2": 0.24,
-    "share_ge15": 85.7,
-    "share_ge20": 71.4,
-    "median": 25.0,
+    "tau": 0.256,
+    "I2": 0.45,
+    "share_ge15": 100.0,
+    "share_ge20": 80.0,
+    "median": 29.1,
     "range": [
-     0.5,
+     18.4,
      41.1
     ]
    },
@@ -268,52 +268,52 @@
     "patients": 45
    },
    "other": {
-    "k": 4,
-    "patients": 215,
-    "pooled": 11.9,
+    "k": 5,
+    "patients": 220,
+    "pooled": 11.7,
     "ci95": [
-     2.9,
-     37.6
+     3.9,
+     30.2
     ],
     "pi95": [
-     0.2,
-     90.5
+     0.7,
+     72.5
     ],
-    "tau": 0.87,
-    "I2": 0.77,
-    "share_ge15": 50.0,
-    "share_ge20": 25.0,
-    "median": 11.2,
+    "tau": 0.837,
+    "I2": 0.69,
+    "share_ge15": 40.0,
+    "share_ge20": 20.0,
+    "median": 6.6,
     "range": [
-     3.8,
+     0.5,
      26.0
     ]
    },
    "all without bevacizumab": {
-    "k": 5,
-    "patients": 260,
-    "pooled": 14.4,
+    "k": 6,
+    "patients": 265,
+    "pooled": 14.3,
     "ci95": [
-     5.3,
-     33.5
+     6.2,
+     29.9
     ],
     "pi95": [
-     1.2,
-     70.5
+     1.8,
+     60.6
     ],
-    "tau": 0.733,
-    "I2": 0.74,
-    "share_ge15": 60.0,
-    "share_ge20": 40.0,
-    "median": 15.8,
+    "tau": 0.711,
+    "I2": 0.68,
+    "share_ge15": 50.0,
+    "share_ge20": 33.3,
+    "median": 11.2,
     "range": [
-     3.8,
+     0.5,
      26.0
     ]
    },
    "all_leave_one_out_range": [
-    20.6,
-    27.2
+    20.3,
+    27.1
    ],
    "published before 2015": {
     "k": 1,
@@ -345,22 +345,22 @@
     ]
    },
    "registry (posted results)": {
-    "k": 5,
-    "patients": 316,
-    "pooled": 20.9,
+    "k": 4,
+    "patients": 312,
+    "pooled": 20.4,
     "ci95": [
-     7.1,
-     47.6
+     4.3,
+     59.2
     ],
     "pi95": [
-     1.3,
-     84.0
+     0.3,
+     95.4
     ],
-    "tau": 0.828,
-    "I2": 0.84,
-    "share_ge15": 60.0,
-    "share_ge20": 60.0,
-    "median": 25.0,
+    "tau": 0.862,
+    "I2": 0.88,
+    "share_ge15": 50.0,
+    "share_ge20": 50.0,
+    "median": 17.9,
     "range": [
      0.5,
      35.4

@@ -48,6 +48,18 @@ for (nct, g), d in C.groupby(['nct', 'group']):
                      pfs6_any=r if np.isfinite(r) else (100 * 0.5 ** (6 / m) if m > 0 else np.nan), ctype=ctype(str(d.interventions.iloc[0]).lower() + ' ' + g.lower()),
                      gbm_only=bool(d.gbm_only.astype(str).str.lower().eq('true').any()) if 'gbm_only' in d else np.nan))
 CG = pd.DataFrame(rows)
+# Hand-verified corrections against the registry record (ClinicalTrials.gov NCT04406272). The control type above is read from the
+# trial's intervention list, which is shared by all its groups. In this trial Group B received VB-111 after surgery (not a control),
+# and Group C ("placebo before surgery; standard of care after surgery") is the control, but its standard of care is not named and
+# bevacizumab is listed only for Groups A and B (supportive care at progression), so it is classed as 'other'.
+VERIFIED_DROP = {('NCT04406272', 'Group B: Placebo Before Surgery; VB-111 After Surgery')}
+VERIFIED_CTYPE = {('NCT04406272', 'Group C: Placebo Before Surgery; Standard of Care After Surgery'): 'other'}
+if len(CG):
+    CG['_g'] = [g for (_, g), _ in C.groupby(['nct', 'group'])]
+    CG = CG[[(i, g) not in VERIFIED_DROP for i, g in zip(CG.id, CG._g)]].copy()
+    CG['ctype'] = [VERIFIED_CTYPE.get((i, g), t) for i, g, t in zip(CG.id, CG._g, CG.ctype)]
+    assert not any(i == 'NCT04406272' and t == 'bevacizumab' for i, t in zip(CG.id, CG.ctype))
+    CG = CG.rename(columns={'_g': 'group'})
 dup = []
 for _, c in CG.iterrows():
     same = L[(abs(L.n - c.n) <= 5) & ((abs(L.pfs6_any - c.pfs6_any) <= 2) | (abs(L['median'] - c['median']) <= 0.3))]
