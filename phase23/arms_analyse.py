@@ -58,6 +58,9 @@ for j in map(json.loads, open('arms_final.jsonl', encoding='utf-8')):
                          pfs6_c=num(a.get('pfs6_central_percent')), pfs6_i=num(a.get('pfs6_investigator_percent')),
                          mpfs_c=num(a.get('median_pfs_central_months')), mpfs_i=num(a.get('median_pfs_investigator_months'))))
 AR = pd.DataFrame(rows).merge(yr, on='pmid', how='left')
+from link_exclusions import keep_report, drop_agents   # hand-verified linkage corrections
+AR = AR[AR.pmid.map(keep_report)].copy()
+AR['inv'] = [drop_agents(p, s) for p, s in zip(AR.pmid, AR.inv)]
 AR['year'] = pd.to_numeric(AR.year, errors='coerce')
 AR['pfs6_der'] = np.where(AR.median_pfs > 0, 100 * 0.5 ** (6 / AR.median_pfs.where(AR.median_pfs > 0)), np.nan)
 AR['pfs6_any'] = AR.pfs6_rep.fillna(AR.pfs6_der)

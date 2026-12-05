@@ -32,6 +32,9 @@ for j in map(json.loads, open('llm_rand_final.jsonl', encoding='utf-8')):
                   experimental=f.get('experimental_agents'), control=f.get('control'), primary_endpoint=f.get('primary_endpoint'),
                   met_extracted=str(f.get('primary_endpoint_met')).lower(), quote=f.get('quote_primary_result'), inv=inv(f.get('experimental_agents'))))
 R = pd.DataFrame(R)
+from link_exclusions import keep_report, drop_agents   # hand-verified linkage corrections
+R = R[R.pmid.map(keep_report)].copy()
+R['inv'] = [drop_agents(p, s) for p, s in zip(R.pmid, R.inv)]
 R['year'] = pd.to_numeric(R.year, errors='coerce')
 R['eligible'] = R.randomized & R.phase.str.upper().str.contains('II')
 NOT_EFF = r'\bMTD\b|maximum tolerated|well tolerated|tolerab|feasib|safety|toxicit|recommended phase'

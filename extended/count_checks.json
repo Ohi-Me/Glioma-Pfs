@@ -1,0 +1,76 @@
+{
+ "go_agents_p23": 54,
+ "go_agents_from_trials": 54,
+ "same_go_set": true,
+ "only_in_p23": [],
+ "only_in_trials": [],
+ "failed_recurrent": [
+  "carboplatin",
+  "cediranib",
+  "depatuxizumab",
+  "erlotinib",
+  "etoposide",
+  "imatinib",
+  "pembrolizumab",
+  "trebananib",
+  "vorinostat"
+ ],
+ "succeeded_recurrent": [],
+ "corrected_rule_agents": {
+  "regimens_go15": 49,
+  "go_agents": 54,
+  "agents_missing_from_backtest": [],
+  "corrected_go_agents": 47,
+  "failed_agents": 9,
+  "failed_stopped": 2,
+  "failed_stopped_list": [
+   "trebananib",
+   "vorinostat"
+  ],
+  "failed_kept_list": [
+   "carboplatin",
+   "cediranib",
+   "depatuxizumab",
+   "erlotinib",
+   "etoposide",
+   "imatinib",
+   "pembrolizumab"
+  ]
+ },
+ "populations_agent_level": {
+  "glioblastoma-only": {
+   "trials": 89,
+   "go_agents": 44,
+   "go_tested_failed_recurrent": [
+    "carboplatin",
+    "cediranib",
+    "erlotinib",
+    "etoposide",
+    "imatinib",
+    "pembrolizumab",
+    "trebananib",
+    "vorinostat"
+   ],
+   "n_failed": 8
+  },
+  "mixed high-grade glioma": {
+   "trials": 39,
+   "go_agents": 19,
+   "go_tested_failed_recurrent": [
+    "carboplatin",
+    "depatuxizumab",
+    "erlotinib",
+    "etoposide",
+    "vorinostat"
+   ],
+   "n_failed": 5
+  },
+  "overlap": [
+   "carboplatin",
+   "erlotinib",
+   "etoposide",
+   "vorinostat"
+  ],
+  "union": 9
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "phase2": {
+  "trials": 128,
+  "source_found": 128,
+  "quote_exact": 125,
+  "quote_close": 125,
+  "pfs6_in_quote": 121,
+  "pfs6_in_source": 123,
+  "n_in_source": 84
+ },
+ "arms": {
+  "pair_arms": 30,
+  "control_arms": 46,
+  "quote_ok": 30,
+  "value_in_source": 46,
+  "values": 63
+ },
+ "linkage": {
+  "rows": 11,
+  "drugs": 9,
+  "reports": 11,
+  "quote_ok": 10,
+  "drug_in_source": 11
+ },
+ "linkage_rows": [
+  {
+   "drug": "carboplatin",
+   "pmid": "26130744",
+   "endpoint": "progression-free survival (PFS) using modified Response Assessment in Neuro-Oncology criteria",
+   "met": "no",
+   "credited": false,
+   "quote_match": 1.0,
+   "drug_in_source": true,
+   "quote": "Median PFS was 3.5 months for each arm (hazard ratio [HR]: 0.92, 95% CI: 0.64-1.33, P = .66).",
+   "title": "Randomized phase 2 study of carboplatin and bevacizumab in recurrent glioblastoma."
+  },
+  {
+   "drug": "cediranib",
+   "pmid": "23940216",
+   "endpoint": "progression-free survival based on blinded, independent radiographic assessment of postcontrast T1-weighted and noncontrast T2-weighted magnetic resonance imaging (MRI) brain scans",
+   "met": "no",
+   "credited": false,
+   "quote_match": 0.64,
+   "drug_in_source": true,
+   "quote": "The primary end point of progression-free survival (PFS) was not significantly different for either cediranib alone... or cediranib in combination with lomustine... versus lomustine",
+   "title": "Phase III randomized trial comparing the efficacy of cediranib as monotherapy, and in combination with lomustine, versus lomustine alone in patients with recurrent glioblastoma."
+  },
+  {
+   "drug": "cediranib",
+   "pmid": "26929887",
+   "endpoint": "progressive-free survival (PFS)",
+   "met": "no",
+   "credited": false,
+   "quote_match": 1.0,
+   "drug_in_source": true,
+   "quote": "A previous Phase III study of patients with recurrent glioblastoma treated with this drug did not meet the primary end of progressive-free survival (PFS).",
+   "title": "Long-term Remission Over Six Years for a Patient with Recurrent Glioblastoma Treated with Cediranib/Lomustine."
+  },
+  {
+   "drug": "cediranib",
+   "pmid": "27232884",
+   "endpoint": "progression free survival (PFS)",
+   "met": "no",
+   "credited": false,
+   "quote_match": 1.0,
+   "drug_in_source": true,
+   "quote": "Median PFS with cediranib plus gefitinib was 3.6 months compared to 2.8 months for cediranib plus placebo (HR; 0.72, 90% CI; 0.41 to 1.26).",
+   "title": "Multi-Center Randomized Phase II Study Comparing Cediranib plus Gefitinib with Cediranib plus Placebo in Subjects with Recurrent/Progressive Glioblastoma."
+  },
+  {
+   "drug": "depatuxizumab",
+   "pmid": "33601293",
+   "endpoint": "overall survival",
+   "met": "no",
+   "credited": false,
+   "quote_match": 1.0,
+   "drug_in_source": true,
+   "quote": "the primary end-point (overall survival) was not met",
+   "title": "Impact of depatuxizumab mafodotin on health-related quality of life and neurological functioning in the phase II EORTC 1410/INTELLANCE 2 trial for EGFR-amplified recurrent glioblastoma."
+  },
+  {
+   "drug": "erlotinib",
+   "pmid": "19204207",
+   "endpoint": "6-month progression-free survival (PFS)",
+   "met": "no",
+   "credited": false,
+   "quote_match": 1.0,
+   "drug_in_source": true,
+   "quote": "The 6-month PFS rate in the erlotinib arm was 11.4% (95% CI, 4.6% to 21.5%), and it was 24% in the control arm.",
+   "title": "Randomized phase II trial of erlotinib versus temozolomide or carmustine in recurrent glioblastoma: EORTC brain tumor group study 26034."
+  },
+  {
+   "drug": "etoposide",
+   "pmid": "20853132",
+   "endpoint": "6-month progression-free survival (PFS-6)",
+   "met": "no",
+   "credited": false,
+   "quote_match": 1.0,
+   "drug_in_source": true,
+   "quote": "PFS-6 was 4.4% and the median PFS was 7.3 weeks.",
+   "title": "Phase II study of metronomic chemotherapy with bevacizumab for recurrent glioblastoma after progression on bevacizumab therapy."
+  },
+  {
+   "drug": "imatinib",
+   "pmid": "19688297",
+   "endpoint": "progression-free survival (PFS)",
+   "met": "no",
+   "credited": false,
+   "quote_match": 1.0,
+   "drug_in_source": true,
+   "quote": "The primary comparison of combination therapy versus monotherapy for PFS was not significant (adjusted P = 0.56).",
+   "title": "Imatinib in combination with hydroxyurea versus hydroxyurea alone as oral therapy in patients with progressive pretreated glioblastoma resistant to standard dose temozolomide."
+  },
+  {
+   "drug": "pembrolizumab",
+   "pmid": "33199490",
+   "endpoint": "6-month progression-free survival (PFS-6)",
+   "met": "no",
+   "credited": false,
+   "quote_match": 1.0,
+   "drug_in_source": true,
+   "quote": "Pembrolizumab was ineffective as monotherapy and with bevacizumab for recurrent glioblastoma.",
+   "title": "Randomized Phase II and Biomarker Study of Pembrolizumab plus Bevacizumab versus Pembrolizumab Alone for Patients with Recurrent Glioblastoma."
+  },
+  {
+   "drug": "trebananib",
+   "pmid": "32154928",
+   "endpoint": "6-month progression-free survival (PFS)",
+   "met": "no",
+   "credited": false,
+   "quote_match": 1.0,
+   "drug_in_source": true,
+   "quote": "Twelve of the 53 (22.6%) in the experimental arm were progression-free at 6 months after randomization, as compared with 23 of the 56 (41.1%) in the control arm",
+   "title": "NRG/RTOG 1122: A phase 2, double-blinded, placebo-controlled study of bevacizumab with and without trebananib in patients with recurrent glioblastoma or gliosarcoma."
+  },
+  {
+   "drug": "vorinostat",
+   "pmid": "32166308",
+   "endpoint": "progression-free survival (PFS)",
+   "met": "no",
+   "credited": false,
+   "quote_match": 1.0,
+   "drug_in_source": true,
+   "quote": "Bevacizumab combined with vorinostat did not yield improvement in PFS or OS or clinical benefit compared with bevacizumab alone",
+   "title": "A Bayesian adaptive randomized phase II multicenter trial of bevacizumab with or without vorinostat in adults with recurrent glioblastoma."
+  }
+ ]
+}

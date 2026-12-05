@@ -191,23 +191,20 @@
  "agent_level": {
   "go15_recurrent": {
    "go_agents": 54,
-   "later_randomised": 12,
-   "pct_tested": 22.2,
+   "later_randomised": 9,
+   "pct_tested": 16.7,
    "succeeded": 0,
    "pct_success": 0.0,
    "success_ci95": [
     0.0,
-    24.3
+    29.9
    ],
    "failed_agents": [
     "carboplatin",
     "cediranib",
-    "cyclophosphamide",
     "depatuxizumab",
     "erlotinib",
     "etoposide",
-    "fotemustine",
-    "hydroxyurea",
     "imatinib",
     "pembrolizumab",
     "trebananib",
@@ -217,13 +214,13 @@
   },
   "go15_any": {
    "go_agents": 54,
-   "later_randomised": 22,
-   "pct_tested": 40.7,
+   "later_randomised": 20,
+   "pct_tested": 37.0,
    "succeeded": 1,
-   "pct_success": 4.5,
+   "pct_success": 5.0,
    "success_ci95": [
-    0.8,
-    21.8
+    0.9,
+    23.6
    ],
    "failed_agents": [
     "13-cis-retinoic acid",
@@ -233,12 +230,10 @@
     "cediranib",
     "celecoxib",
     "cisplatin",
-    "cyclophosphamide",
     "cytosine arabinoside",
     "depatuxizumab",
     "erlotinib",
     "etoposide",
-    "fotemustine",
     "hydroxyurea",
     "imatinib",
     "marizomib",
@@ -254,24 +249,21 @@
   },
   "go9_recurrent": {
    "go_agents": 63,
-   "later_randomised": 13,
-   "pct_tested": 20.6,
+   "later_randomised": 10,
+   "pct_tested": 15.9,
    "succeeded": 0,
    "pct_success": 0.0,
    "success_ci95": [
-    0.0,
-    22.8
+    -0.0,
+    27.8
    ],
    "failed_agents": [
     "carboplatin",
     "cediranib",
-    "cyclophosphamide",
     "depatuxizumab",
     "erlotinib",
     "etoposide",
-    "fotemustine",
     "gefitinib",
-    "hydroxyurea",
     "imatinib",
     "pembrolizumab",
     "trebananib",
@@ -281,13 +273,13 @@
   },
   "go9_any": {
    "go_agents": 63,
-   "later_randomised": 23,
-   "pct_tested": 36.5,
+   "later_randomised": 21,
+   "pct_tested": 33.3,
    "succeeded": 1,
-   "pct_success": 4.3,
+   "pct_success": 4.8,
    "success_ci95": [
     0.8,
-    21.0
+    22.7
    ],
    "failed_agents": [
     "13-cis-retinoic acid",
@@ -297,12 +289,10 @@
     "cediranib",
     "celecoxib",
     "cisplatin",
-    "cyclophosphamide",
     "cytosine arabinoside",
     "depatuxizumab",
     "erlotinib",
     "etoposide",
-    "fotemustine",
     "gefitinib",
     "hydroxyurea",
     "imatinib",
@@ -319,20 +309,18 @@
   },
   "promising_recurrent": {
    "go_agents": 31,
-   "later_randomised": 7,
-   "pct_tested": 22.6,
+   "later_randomised": 5,
+   "pct_tested": 16.1,
    "succeeded": 0,
    "pct_success": 0.0,
    "success_ci95": [
-    0.0,
-    35.4
+    -0.0,
+    43.4
    ],
    "failed_agents": [
     "carboplatin",
     "cediranib",
     "etoposide",
-    "fotemustine",
-    "hydroxyurea",
     "imatinib",
     "pembrolizumab"
    ],
@@ -340,13 +328,13 @@
   },
   "promising_any": {
    "go_agents": 31,
-   "later_randomised": 13,
-   "pct_tested": 41.9,
+   "later_randomised": 12,
+   "pct_tested": 38.7,
    "succeeded": 1,
-   "pct_success": 7.7,
+   "pct_success": 8.3,
    "success_ci95": [
-    1.4,
-    33.3
+    1.5,
+    35.4
    ],
    "failed_agents": [
     "13-cis-retinoic acid",
@@ -355,7 +343,6 @@
     "celecoxib",
     "cisplatin",
     "etoposide",
-    "fotemustine",
     "hydroxyurea",
     "imatinib",
     "pembrolizumab",
@@ -375,8 +362,8 @@
      0
     ],
     [
-     13,
-     8
+     12,
+     7
     ]
    ],
    "fisher_p": 1.0
@@ -388,8 +375,8 @@
      0
     ],
     [
-     14,
-     7
+     13,
+     6
     ]
    ],
    "fisher_p": 1.0
@@ -462,7 +449,7 @@
     "42.6": 1
    }
   },
-  "rand_eligible": 183,
+  "rand_eligible": 178,
   "rand_met_raw": 40,
   "rand_met_kept": 28,
   "successes": [

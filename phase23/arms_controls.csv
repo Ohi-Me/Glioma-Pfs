@@ -16,8 +16,6 @@ pmid,text_source,setting,tumour,phase,randomized,reader,criteria,confirmation,in
 27232884,pmc_fulltext,recurrent,glioblastoma,II,True,not stated,mRANO,not stated,6.0,cediranib plus placebo,cediranib|placebo,True,19.0,15.8,2.8,,,,,2016,22.643091606597668,15.8,False,False,True,other,True
 27406589,pmc_fulltext,recurrent,glioblastoma,II,True,central/independent,RANO,not stated,6.0,Bevacizumab alone,bevacizumab,True,36.0,23.6,4.1,23.6,,4.1,,2016,36.26338151190562,23.6,False,True,True,bevacizumab,True
 27918718,abstract,recurrent,glioblastoma,II,True,not stated,RANO,not stated,,Pla + Bev,placebo|bevacizumab,True,65.0,,2.9,,,,,2017,23.833033273665848,23.833033273665848,True,False,True,bevacizumab,True
-28534153,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,bevacizumab monotherapy,bevacizumab,True,,,,,,,,2017,,,False,False,True,bevacizumab,False
-28678383,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,2.0,bevacizumab,bevacizumab,True,,,,,,,,2017,,,False,False,True,bevacizumab,False
 28988341,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,AXI,axitinib,True,50.0,26.0,,,,,,2018,,26.0,False,False,True,other,False
 29298660,pmc_fulltext,recurrent,glioblastoma,II,True,not stated,other,not stated,,Arm B – Standard Arm,observation,True,81.0,,,,,,,2018,,,False,False,True,other,False
 30157683,pmc_fulltext,recurrent,glioblastoma,II,True,not stated,iRANO,not stated,8.0,Placebo control + bevacizumab,placebo|bevacizumab,True,4.0,,5.4,,,,,2018,46.29373561436453,46.29373561436453,True,False,True,bevacizumab,True
@@ -35,7 +33,6 @@ pmid,text_source,setting,tumour,phase,randomized,reader,criteria,confirmation,in
 33601293,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,TMZ or oral lomustine (CCNU) 110 mg/m2,temozolomide|lomustine,True,,,,,,,,2021,,,False,False,True,lomustine,False
 34377989,pmc_fulltext,recurrent,glioblastoma,III,True,not stated,RANO,not stated,,Bevacizumab,bevacizumab,True,80.0,,,,,,,2021,,,False,False,True,bevacizumab,True
 34388515,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,8.0,lomustine,lomustine,True,60.0,,,,,,,2021,,,False,False,True,lomustine,False
-34863458,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,bevacizumab,bevacizumab,True,,,,,,,,2021,,,False,False,True,bevacizumab,False
 35045869,pmc_fulltext,recurrent,glioblastoma,II,True,investigator/local,RANO,not stated,8.0,standard treatment arm,temozolomide,True,30.0,,,,,,,2022,,,False,False,True,other,True
 36260832,abstract,recurrent,glioblastoma,II,True,not stated,not stated,not stated,,BEV alone,bevacizumab,True,,29.1,3.8,,,,,2023,33.47260253061181,29.1,False,False,True,bevacizumab,False
 36807048,abstract,recurrent,high-grade glioma (mixed),II,True,not stated,not stated,not stated,,placebo,placebo,True,15.0,,,,,,,2023,,,False,False,True,other,False

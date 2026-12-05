@@ -198,14 +198,14 @@
    "n": 42
   },
   "randomised, recurrent": {
-   "random_sequence_described": 0.169,
-   "allocation_concealment_described": 0.113,
-   "outcome_assessment_central_or_blinded": 0.211,
-   "intention_to_treat": 0.183,
-   "attrition_reported": 0.521,
-   "industry_funding": 0.099,
-   "open_label": 0.338,
-   "n": 71
+   "random_sequence_described": 0.182,
+   "allocation_concealment_described": 0.121,
+   "outcome_assessment_central_or_blinded": 0.227,
+   "intention_to_treat": 0.197,
+   "attrition_reported": 0.515,
+   "industry_funding": 0.106,
+   "open_label": 0.348,
+   "n": 66
   }
  },
  "surrogacy": {

@@ -1,0 +1,7 @@
+{
+ "trials": 8,
+ "median_observed": 22.1,
+ "median_expected": 17.799999999999997,
+ "share_all_four_items": 0.25,
+ "share_meaningful_gain_likely": 0.75
+}

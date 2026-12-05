@@ -55,7 +55,7 @@ The study links digitised trial curves, three patient cohorts, within-study comp
   - Records: `llm_*_pass[ABC].jsonl`, `arms_pass[ABC].jsonl`, `llm_*_final.jsonl`, `arms_final.jsonl` and the pass agreement in `llm_agreement.csv`.
   - Checked by hand: the success claims of all randomised trials labelled successful, and the units of all registry control-arm values.
   - `verification/Verification_Sheet.xlsx` lists every value with its source and quotation for further checking.
-- **Linkage.** Drug names were standardised and backbone drugs set aside, so each phase II trial links to later randomised reports of the same investigational drug (`linkage_table.csv`).
+- **Linkage.** Drug names were standardised and backbone drugs set aside, so each phase II trial links to later randomised reports of the same investigational drug (`linkage_table.csv`). Every link was then read against the report, and `link_exclusions.py` removes those that are not primary randomised glioma reports (a meningioma trial, three secondary CABARET reports, a pooled retrospective analysis) or in which the drug was not the agent under test (fotemustine as the AVAREG reference arm, hydroxyurea as a backbone in both arms, cyclophosphamide as a vaccine adjuvant). `verify_extraction.py` checks every supporting quotation and PFS6 value against the source text (`verify_report.json`; needs `docs.jsonl` from `fetch_fulltext.py`).
 - **Levels of analysis.** Trial level (reporting of six assessment items), drug level (go at PFS6 ≥ 15%, with 9–30% in sensitivity analyses) and arm level (phase II trial paired with each later randomised experimental arm of the same drug).
 - **Control arms.** Published and registry control arms in recurrent glioma, pooled on the logit scale by control treatment and by trial population (glioblastoma only or mixed high-grade glioma), with meta-regression of heterogeneity.
 - **Exploratory decision model.** Simulated drugs and phase II trials using the measured assessment effects and the procedures of the full-text trials; four go rules and thresholds of 15–30% compared, with sensitivity analyses for the measurement effects, control PFS6 and active-drug success.
@@ -67,7 +67,7 @@ The study links digitised trial curves, three patient cohorts, within-study comp
 - **Extraction reliability.** All 466 documents were extracted again, independently, by a second model family (phi-4, same three-pass procedure; `llm2/`), and agreement was summarised by field.
 - **Second database.** Europe PMC (including full text) for records not found in PubMed, extracted in one pass (`epmc/`).
 - **Risk of bias and survival.** MINORS-type items for phase II trials and RoB 2-type items for randomised trials, with overall survival, pre-filled with supporting quotations (`extra/`); PFS vs overall survival at arm and trial level; small-study effects.
-- **Robustness and validation (`robustness.py`, `decision_model_extended.py`).** Derived PFS6 recomputed under Weibull shapes 0.8–1.5; the selection correction validated on 21 randomised arms of 14 drugs (including arms added from the survival fields), in temporal splits (2010–2019) and with drug-level bootstrap intervals and calibration; separate analyses for recurrent glioblastoma and mixed high-grade glioma; an independent automated reader (MU-Glioma-Post volumes vs the clinical record); and the decision model on an extended grid (2–50% of drugs active, odds ratios 1.25–3.0).
+- **Robustness and validation (`robustness.py`, `decision_model_extended.py`).** Derived PFS6 recomputed under Weibull shapes 0.8–1.5; the selection correction validated on 19 randomised arms of 13 drugs (including arms added from the survival fields), in temporal splits (2010–2019) and with drug-level bootstrap intervals and calibration; separate analyses for recurrent glioblastoma and mixed high-grade glioma; an independent automated reader (MU-Glioma-Post volumes vs the clinical record); and the decision model on an extended grid (2–50% of drugs active, odds ratios 1.25–3.0).
 
 ## Results
 ### Assessment procedures and PFS
@@ -83,7 +83,7 @@ The study links digitised trial curves, three patient cohorts, within-study comp
 
 ### Phase II go decisions and randomised trials
 - **Reporting.** 128 single-arm phase II trials were included (42 with full text). Among the full-text reports, 24% stated a confirmation rule, and 2 of 42 stated all six assessment items.
-- **Go drugs.** 54 drugs reached PFS6 ≥ 15%. Of these, 12 were later tested in randomised trials in recurrent disease, and none met its primary endpoint; the result was the same at thresholds of 9–30%. Nine of the 12 drugs gave 22 arm-level pairs, and PFS6 fell from a median of 27% to 12% (ratio 0.47, 0.31–0.73).
+- **Go drugs.** 54 drugs reached PFS6 ≥ 15%. Drugs are counted as single agents (the 54 come from 49 regimens). Of these, 9 were later tested in randomised trials in recurrent disease, and none met its primary endpoint (0 of 9; 95% CI 0–30%); the result was the same at thresholds of 9–30%. By population, 8 had go trials in recurrent glioblastoma and 5 in mixed high-grade glioma (4 in both; `count_checks.py`). Seven of the 9 drugs gave 19 arm-level pairs, and PFS6 fell from a median of 30% to 16% (ratio 0.46, 0.31–0.70).
 - **Control arms.** 28 arms with 2,059 patients; pooled PFS6 23.2% (17.0–30.8). In glioblastoma-only trials, bevacizumab-containing controls reached 31.4% and lomustine alone 10.9%.
 - **Exploratory decision model.** Under the 15% rule, 89% of go decisions were false and expected randomised success was 11%. Procedure-matched assessment with a 20% bar raised expected success to 26%. Higher bars raised success further while stopping more active drugs.
 
@@ -94,7 +94,7 @@ The study links digitised trial curves, three patient cohorts, within-study comp
 - **Extraction reliability.** The second model reproduced 124 of 128 inclusions, PFS6 within 1 point in 95% and the 15% go class in 99%; agreement was lowest for whether a primary endpoint was met (κ 0.35–0.47), the field checked by hand for successes.
 - **Europe PMC.** 348 records not found in PubMed added 13 eligible phase II reports and 18 randomised records in recurrent disease; the one testing a go drug did not meet its endpoint.
 - **Risk of bias and survival.** Independent or blinded progression assessment was reported in 10% of phase II trials; allocation concealment in 11% of randomised trials in recurrent disease. Trial-level R² between PFS and overall-survival hazard ratios was 0.48.
-- **Robustness and validation.** On 21 randomised arms of 14 drugs the corrected prediction had an error of 13.1 points against 20.4 for the raw value (difference 95% CI 3.6–10.2); every temporal split favoured the correction (8.7–11.3 points). It worked in recurrent glioblastoma (10.2 vs 17.3) but not in mixed high-grade glioma (22.1 vs 24.0). Under Weibull shapes 0.8–1.5 the PFS6 ratio was 0.55–0.23 and the bevacizumab benchmark 27–34%, while the lomustine benchmark ranged 2–16%. A third automated reader (MU-Glioma-Post) gave PFS at 26 weeks of 45.7% against 38.8% from the clinical record (κ = 0.25). Matched assessment beat the 15% rule in all 24 settings of the extended decision grid.
+- **Robustness and validation.** On 19 randomised arms of 13 drugs the corrected prediction had an error of 11.6 points against 18.4 for the raw value (difference 95% CI 1.6–10.1; calibration slope 0.65, 0.03–1.28, imprecise with so few arms); every temporal split favoured the correction (5.1–12.1 points). It worked in recurrent glioblastoma (7.9 vs 14.9) but not in mixed high-grade glioma (22.6 vs 22.8). A selection-corrected go rule kept 47 of 54 go drugs and would have stopped 2 of the 9 later failures. Under Weibull shapes 0.8–1.5 the PFS6 ratio was 0.57–0.21 and the bevacizumab benchmark 27–34%, while the lomustine benchmark ranged 2–16%. A third automated reader (MU-Glioma-Post) gave PFS at 26 weeks of 45.7% against 38.8% from the clinical record (κ = 0.25). Matched assessment beat the 15% rule in all 24 settings of the extended decision grid.
 
 ## Conclusions
 - Reported PFS in glioblastoma depends on MRI timing, confirmation rules and reader, by amounts comparable to the margins single-arm trials are designed to detect.
@@ -150,7 +150,8 @@ python mca.py             # PFS-MCA -> mca_results.json, mca_application.csv
 cd ../phase23             # extraction needs a GPU and the model weights (LLM_MODEL environment variable)
 python search.py; python pm.py; python fetch_fulltext.py   # PubMed and PubMed Central retrieval
 python llm_extract.py; python arms_extract.py              # two extraction passes and adjudication
-python link.py; python analyse.py; python arms_analyse.py  # linkage, drug- and arm-level analyses
+python link.py; python analyse.py; python arms_analyse.py  # linkage (with link_exclusions.py), drug- and arm-level analyses
+python verify_extraction.py                                # quotation and value checks against the source text
 python ctgov_results.py; python bench2.py                  # ClinicalTrials.gov posted results, control arms
 python decision_model.py                                   # exploratory decision model (FT_ONLY=1 for full-text procedure shares)
 python r5_analyses.py; python r6_analyses.py               # linkage table, control arms by type and population, thresholds
@@ -164,6 +165,7 @@ python qwen_small.py                                       # main model: Europe 
 (cd llm2 && cp ../../phase23/docs.jsonl . && LLM_MODEL=phi-4 LLM_QUANT=fp8 python ../../phase23/llm_extract.py)   # second model (GPU)
 python analyse_new.py                                      # agreement, Europe PMC additions, risk of bias, PFS vs overall survival
 python robustness.py                                       # survival assumption, wider validation, populations, MU-Glioma-Post reader
+python count_checks.py; python examples.py                 # agent-level counts and corrected go rule; worked examples (Table 3)
 FT_ONLY=1 OUTER=100 OUT_SUFFIX=_ext python decision_model_extended.py   # extended decision grid
 
 cd ../outputs

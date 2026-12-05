@@ -1,17 +1,17 @@
 {
  "survival_assumption": {
   "note": "derived PFS6 = 100*0.5^((6/median)^k); k = 1 is the exponential assumption used in the paper",
-  "derived_pairs": 19,
+  "derived_pairs": 17,
   "derived_control_arms": 19,
   "results": {
    "k=0.8": {
     "pfs6_ratio_go15": {
-     "pairs": 22,
-     "drugs": 9,
-     "ratio": 0.552,
+     "pairs": 19,
+     "drugs": 7,
+     "ratio": 0.566,
      "ci95": [
-      0.311,
-      0.84
+      0.306,
+      0.816
      ]
     },
     "control_bevacizumab": {
@@ -41,12 +41,12 @@
    },
    "k=1.0": {
     "pfs6_ratio_go15": {
-     "pairs": 22,
-     "drugs": 9,
-     "ratio": 0.465,
+     "pairs": 19,
+     "drugs": 7,
+     "ratio": 0.464,
      "ci95": [
-      0.304,
-      0.741
+      0.308,
+      0.733
      ]
     },
     "control_bevacizumab": {
@@ -76,12 +76,12 @@
    },
    "k=1.2": {
     "pfs6_ratio_go15": {
-     "pairs": 22,
-     "drugs": 9,
-     "ratio": 0.372,
+     "pairs": 19,
+     "drugs": 7,
+     "ratio": 0.358,
      "ci95": [
-      0.268,
-      0.699
+      0.265,
+      0.67
      ]
     },
     "control_bevacizumab": {
@@ -111,12 +111,12 @@
    },
    "k=1.5": {
     "pfs6_ratio_go15": {
-     "pairs": 22,
-     "drugs": 9,
-     "ratio": 0.234,
+     "pairs": 19,
+     "drugs": 7,
+     "ratio": 0.209,
      "ci95": [
-      0.123,
-      0.666
+      0.108,
+      0.606
      ]
     },
     "control_bevacizumab": {
@@ -154,144 +154,144 @@
    "tau": 0.31130989956536914,
    "sigma": 0.5355694753959226
   },
-  "arms_total": 21,
-  "arms_added": 7,
+  "arms_total": 19,
+  "arms_added": 6,
   "results": {
    "all arms": {
-    "arms": 21,
-    "drugs": 14,
-    "rmse_corrected": 13.08,
-    "rmse_raw": 20.39,
-    "rmse_difference": 7.31,
+    "arms": 19,
+    "drugs": 13,
+    "rmse_corrected": 11.63,
+    "rmse_raw": 18.4,
+    "rmse_difference": 6.76,
     "rmse_difference_ci95": [
-     3.57,
-     10.18
+     1.61,
+     10.13
     ],
-    "mean_error_corrected": 0.22,
-    "mean_error_raw": 1.51,
-    "calibration_slope": 0.67,
+    "mean_error_corrected": 2.62,
+    "mean_error_raw": 5.24,
+    "calibration_slope": 0.65,
     "calibration_slope_ci95": [
-     0.05,
-     1.31
+     0.03,
+     1.28
     ],
-    "calibration_intercept": -0.51
+    "calibration_intercept": -0.67
    },
    "original arms (arm extraction)": {
-    "arms": 14,
-    "drugs": 13,
-    "rmse_corrected": 10.45,
-    "rmse_raw": 18.2,
-    "rmse_difference": 7.75,
+    "arms": 13,
+    "drugs": 12,
+    "rmse_corrected": 8.75,
+    "rmse_raw": 16.06,
+    "rmse_difference": 7.31,
     "rmse_difference_ci95": [
-     2.2,
-     12.5
+     0.66,
+     12.65
     ],
-    "mean_error_corrected": 0.61,
-    "mean_error_raw": 4.04,
-    "calibration_slope": 1.48,
+    "mean_error_corrected": 2.43,
+    "mean_error_raw": 7.11,
+    "calibration_slope": 1.18,
     "calibration_slope_ci95": [
-     0.71,
-     2.53
+     0.54,
+     3.43
     ],
-    "calibration_intercept": 0.57
+    "calibration_intercept": 0.06
    },
    "added arms only": {
-    "arms": 7,
-    "drugs": 7,
-    "rmse_corrected": 17.17,
-    "rmse_raw": 24.19,
-    "rmse_difference": 7.02,
+    "arms": 6,
+    "drugs": 6,
+    "rmse_corrected": 16.21,
+    "rmse_raw": 22.65,
+    "rmse_difference": 6.44,
     "rmse_difference_ci95": [
-     3.73,
-     10.38
+     2.35,
+     11.76
     ],
-    "mean_error_corrected": -0.57,
-    "mean_error_raw": -3.54,
-    "calibration_slope": -0.52,
+    "mean_error_corrected": 3.02,
+    "mean_error_raw": 1.19,
+    "calibration_slope": -0.4,
     "calibration_slope_ci95": [
-     -1.55,
-     0.35
+     -2.69,
+     0.67
     ],
-    "calibration_intercept": -1.68
+    "calibration_intercept": -1.59
    },
    "go drugs, all arms": {
-    "arms": 12,
-    "drugs": 8,
-    "rmse_corrected": 13.24,
-    "rmse_raw": 22.36,
-    "rmse_difference": 9.12,
+    "arms": 11,
+    "drugs": 7,
+    "rmse_corrected": 11.95,
+    "rmse_raw": 20.7,
+    "rmse_difference": 8.76,
     "rmse_difference_ci95": [
-     4.47,
-     12.42
+     2.73,
+     12.49
     ],
-    "mean_error_corrected": 3.23,
-    "mean_error_raw": 11.59,
-    "calibration_slope": 0.77,
+    "mean_error_corrected": 5.62,
+    "mean_error_raw": 15.9,
+    "calibration_slope": 0.52,
     "calibration_slope_ci95": [
-     0.12,
-     1.47
+     -0.03,
+     1.03
     ],
-    "calibration_intercept": -0.47
+    "calibration_intercept": -0.87
    },
    "temporal, fitted before 2010": {
     "phase2_trials": 44,
-    "arms": 8,
-    "drugs": 5,
-    "rmse_corrected": 19.04,
-    "rmse_raw": 27.78,
-    "rmse_difference": 8.74,
+    "arms": 6,
+    "drugs": 4,
+    "rmse_corrected": 20.28,
+    "rmse_raw": 25.4,
+    "rmse_difference": 5.12,
     "rmse_difference_ci95": [
-     5.52,
-     14.7
+     -2.12,
+     7.8
     ],
-    "mean_error_corrected": 4.69,
-    "mean_error_raw": -4.42,
-    "calibration_slope": 0.42,
+    "mean_error_corrected": 11.12,
+    "mean_error_raw": 5.4,
+    "calibration_slope": 0.19,
     "calibration_slope_ci95": [
-     -0.83,
-     1.65
+     -1.13,
+     11.49
     ],
-    "calibration_intercept": -0.88
+    "calibration_intercept": -1.48
    },
    "temporal, fitted before 2013": {
     "phase2_trials": 74,
-    "arms": 9,
-    "drugs": 6,
-    "rmse_corrected": 12.99,
-    "rmse_raw": 22.25,
-    "rmse_difference": 9.26,
+    "arms": 7,
+    "drugs": 4,
+    "rmse_corrected": 10.99,
+    "rmse_raw": 17.54,
+    "rmse_difference": 6.55,
     "rmse_difference_ci95": [
-     5.75,
-     13.53
+     3.93,
+     9.0
     ],
-    "mean_error_corrected": -4.29,
-    "mean_error_raw": -6.0,
-    "calibration_slope": 0.84,
+    "mean_error_corrected": -0.29,
+    "mean_error_raw": 1.96,
+    "calibration_slope": 0.65,
     "calibration_slope_ci95": [
-     0.05,
-     1.54
+     -30.81,
+     0.97
     ],
-    "calibration_intercept": 0.01
+    "calibration_intercept": -0.41
    },
    "temporal, fitted before 2016": {
     "phase2_trials": 92,
-    "arms": 8,
-    "drugs": 7,
-    "rmse_corrected": 12.84,
-    "rmse_raw": 24.1,
-    "rmse_difference": 11.26,
+    "arms": 6,
+    "drugs": 5,
+    "rmse_corrected": 7.64,
+    "rmse_raw": 19.77,
+    "rmse_difference": 12.13,
     "rmse_difference_ci95": [
-     8.05,
-     14.3
+     7.46,
+     15.65
     ],
-    "mean_error_corrected": -4.64,
-    "mean_error_raw": -10.7,
-    "calibration_slope": 0.98,
+    "mean_error_corrected": 1.13,
+    "mean_error_raw": -2.97,
+    "calibration_slope": 0.99,
     "calibration_slope_ci95": [
-     -0.56,
-     2.57
+     -0.0,
+     3.07
     ],
-    "calibration_intercept": 0.19
+    "calibration_intercept": -0.08
    },
    "temporal, fitted before 2019": {
     "phase2_trials": 106,
@@ -321,36 +321,36 @@
    "trials": 39,
    "drugs": 27,
    "median_pfs6": 19.0,
-   "go15_drugs": 17,
+   "go15_drugs": 19,
    "go15_tested_recurrent": 5,
    "go15_success_recurrent": 0,
    "pairs_ratio_go15": {
-    "pairs": 6,
-    "drugs": 2,
-    "ratio": 0.512,
+    "pairs": 5,
+    "drugs": 3,
+    "ratio": 0.436,
     "ci95": [
-     0.245,
-     1.071
+     0.258,
+     0.625
     ]
    },
    "selection_model": {
-    "arms": 9,
+    "arms": 8,
     "drugs": 6,
-    "rmse_corrected": 22.12,
-    "rmse_raw": 24.0,
-    "rmse_difference": 1.88,
+    "rmse_corrected": 22.61,
+    "rmse_raw": 22.82,
+    "rmse_difference": 0.21,
     "rmse_difference_ci95": [
-     -1.48,
-     4.81
+     -5.13,
+     2.33
     ],
-    "mean_error_corrected": 10.36,
-    "mean_error_raw": 5.02,
-    "calibration_slope": 0.12,
+    "mean_error_corrected": 13.87,
+    "mean_error_raw": 9.64,
+    "calibration_slope": 0.31,
     "calibration_slope_ci95": [
-     -0.62,
-     3.48
+     -0.46,
+     7.94
     ],
-    "calibration_intercept": -1.55
+    "calibration_intercept": -1.52
    },
    "tau": 0.3836505164632424,
    "sigma": 0.647347990471869
@@ -359,36 +359,36 @@
    "trials": 89,
    "drugs": 64,
    "median_pfs6": 19.0,
-   "go15_drugs": 38,
+   "go15_drugs": 44,
    "go15_tested_recurrent": 8,
    "go15_success_recurrent": 0,
    "pairs_ratio_go15": {
-    "pairs": 16,
-    "drugs": 6,
-    "ratio": 0.62,
+    "pairs": 14,
+    "drugs": 7,
+    "ratio": 0.474,
     "ci95": [
-     0.454,
-     1.202
+     0.316,
+     0.782
     ]
    },
    "selection_model": {
-    "arms": 14,
-    "drugs": 10,
-    "rmse_corrected": 10.24,
-    "rmse_raw": 17.25,
-    "rmse_difference": 7.01,
+    "arms": 13,
+    "drugs": 9,
+    "rmse_corrected": 7.89,
+    "rmse_raw": 14.88,
+    "rmse_difference": 7.0,
     "rmse_difference_ci95": [
-     3.69,
-     9.19
+     2.15,
+     9.49
     ],
-    "mean_error_corrected": -0.93,
-    "mean_error_raw": 0.41,
-    "calibration_slope": 1.19,
+    "mean_error_corrected": 0.98,
+    "mean_error_raw": 3.2,
+    "calibration_slope": 0.94,
     "calibration_slope_ci95": [
-     0.45,
-     2.12
+     0.33,
+     1.55
     ],
-    "calibration_intercept": 0.25
+    "calibration_intercept": -0.15
    },
    "tau": 0.26066414132600163,
    "sigma": 0.47591782940830146
@@ -401,7 +401,7 @@
   "difference": 6.9,
   "difference_ci95": [
    -5.9,
-   19.3
+   19.7
   ],
   "event_by_26wk_agreement": 0.625,
   "kappa": 0.245,

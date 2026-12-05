@@ -541,57 +541,57 @@
  "observed_thresholds": {
   "15": {
    "go_drugs": 54,
-   "tested_recurrent": 12,
+   "tested_recurrent": 9,
    "success_recurrent": 0,
-   "tested_any": 22,
+   "tested_any": 20,
    "success_any": 1,
    "pair_ratio": {
-    "pairs": 22,
-    "drugs": 9,
+    "pairs": 19,
+    "drugs": 7,
     "ratio": 0.46,
     "ci95": [
      0.3,
-     0.74
+     0.71
     ]
    }
   },
   "20": {
    "go_drugs": 44,
-   "tested_recurrent": 12,
+   "tested_recurrent": 9,
    "success_recurrent": 0,
-   "tested_any": 20,
+   "tested_any": 18,
    "success_any": 0,
    "pair_ratio": {
-    "pairs": 19,
-    "drugs": 9,
-    "ratio": 0.41,
+    "pairs": 16,
+    "drugs": 7,
+    "ratio": 0.4,
     "ci95": [
      0.3,
-     0.67
+     0.58
     ]
    }
   },
   "25": {
    "go_drugs": 33,
-   "tested_recurrent": 10,
+   "tested_recurrent": 8,
    "success_recurrent": 0,
-   "tested_any": 16,
+   "tested_any": 15,
    "success_any": 0,
    "pair_ratio": {
-    "pairs": 14,
-    "drugs": 7,
-    "ratio": 0.32,
+    "pairs": 12,
+    "drugs": 6,
+    "ratio": 0.34,
     "ci95": [
-     0.23,
-     0.48
+     0.25,
+     0.54
     ]
    }
   },
   "30": {
    "go_drugs": 22,
-   "tested_recurrent": 5,
+   "tested_recurrent": 4,
    "success_recurrent": 0,
-   "tested_any": 7,
+   "tested_any": 6,
    "success_any": 0,
    "pair_ratio": {
     "pairs": 10,

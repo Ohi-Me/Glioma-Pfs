@@ -140,6 +140,9 @@ R['ok'] = R.primary_endpoint_met.astype(str).str.lower().eq('yes') & \
           ~R.quote_primary_result.astype(str).str.contains(NOT_EFFICACY, case=False, regex=True)
 R['recurrent'] = R.setting.astype(str).str.lower().eq('recurrent')
 R['inv'] = R.experimental_agents.map(norm_agents).map(lambda s: s - BACKBONE)
+from link_exclusions import keep_report, drop_agents   # hand-verified linkage corrections
+R = R[R.pmid.map(keep_report)].copy()
+R['inv'] = [drop_agents(p, s) for p, s in zip(R.pmid, R.inv)]
 RR = R[R.rand]
 rows = []
 for g in sorted({a for s in I.inv for a in s}):

@@ -18,6 +18,9 @@ from scipy.optimize import minimize
 
 rng = np.random.default_rng(2026)
 P23 = '../phase23/'
+import sys
+sys.path.insert(0, P23)
+from link_exclusions import keep_report, drop_agents
 out = {}
 lg = lambda p: np.log(p / (1 - p))
 ex = lambda x: 1 / (1 + np.exp(-x))
@@ -168,6 +171,10 @@ for did, f in RF.items():
     if not (np.isfinite(p6) and 0 < p6 < 100):
         continue
     ag = [str(a).lower().strip() for a in (f.get('experimental_agents') or [])]
+    pm_ = str(did).split('_', 1)[-1]
+    if not keep_report(pm_):          # hand-verified linkage corrections (../phase23/link_exclusions.py)
+        continue
+    ag = sorted(drop_agents(pm_, ag))
     hit = next((dr for dr in drugs if dr not in BACK and any(dr == a or (len(dr) > 4 and dr in a) for a in ag)), None)
     if hit is None:
         continue
@@ -244,7 +251,8 @@ L['drug'] = L['drug'].astype(str).str.lower()
 L['succ'] = L['success credited to drug'].astype(str).eq('True')
 pops = {}
 for pop, g in T.groupby('pop'):
-    go_d = set(g[g['pfs6'] >= 15]['drug'])
+    # go drugs counted per agent (a combination trial counts for each investigational agent), as in the headline counts
+    go_d = set().union(set(), *[{x.strip() for x in str(s).split('|') if x.strip() and x.strip() != 'nan'} for s in g[g['pfs6'] >= 15]['drug']])
     lr = L[L['drug'].isin(go_d) & (L['setting'].astype(str).str.lower() == 'recurrent')]
     Hg = fit(g) if g['drug'].nunique() > 10 else None
     Rg = R[R['drug'].isin(set(g['drug']))].reset_index(drop=True)
@@ -253,7 +261,9 @@ for pop, g in T.groupby('pop'):
         a_, b_ = predict(Rg, Hg, g)
         if np.isfinite(a_).sum() >= 3:
             vg = metrics(Rg, a_, b_, B=1000)
-    sel = A.go15 & A.agent.astype(str).str.lower().isin(go_d)
+    # arm pairs belong to the population of their own phase II trial
+    pm_g = set(pd.to_numeric(g['pmid'], errors='coerce').dropna().astype('int64'))
+    sel = A.go15 & pd.to_numeric(A.p2_pmid, errors='coerce').isin(pm_g)
     pops[pop] = dict(trials=int(len(g)), drugs=int(g['drug'].nunique()), median_pfs6=float(g['pfs6'].median()),
                      go15_drugs=len(go_d), go15_tested_recurrent=int(lr['drug'].nunique()), go15_success_recurrent=int(lr[lr.succ]['drug'].nunique()),
                      pairs_ratio_go15=gm_ratio(A[sel], B=2000) if sel.sum() >= 3 else None,

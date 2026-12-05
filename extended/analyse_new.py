@@ -121,7 +121,11 @@ for scope, ids in (('included phase II, all', sub), ('included phase II, full te
 ITEMSR = ['random_sequence_described', 'allocation_concealment_described', 'outcome_assessment_central_or_blinded', 'intention_to_treat',
           'attrition_reported', 'industry_funding']
 RF = {j['doc_id']: j['final'] for j in rj(P23 + 'llm_rand_final.jsonl')}
-rec = [i for i in XR if i in RF and norm(RF[i].get('setting')) == 'recurrent' and norm(RF[i].get('is_randomized')) == 'true']
+import sys
+sys.path.insert(0, P23)
+from link_exclusions import keep_report   # hand-verified: drops a meningioma trial and non-primary reports
+rec = [i for i in XR if i in RF and norm(RF[i].get('setting')) == 'recurrent' and norm(RF[i].get('is_randomized')) == 'true'
+       and keep_report(str(i).split('_', 1)[-1])]
 if rec:
     r = {k: round(float(np.mean([norm(XR[i].get(k)) == 'yes' for i in rec])), 3) for k in ITEMSR}
     r['open_label'] = round(float(np.mean([norm(XR[i].get('blinding')) == 'open-label' for i in rec])), 3)

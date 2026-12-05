@@ -34,25 +34,18 @@
   ]
  },
  "full_bayes_prediction": {
-  "arms": 16,
-  "rmse": 10.76,
-  "cover80": 0.75,
-  "mean_width80_points": 26.9,
+  "arms": 15,
+  "rmse": 9.25,
+  "cover80": 0.733,
+  "mean_width80_points": 25.0,
   "note": "hyperparameters from phase II trials only; randomised outcomes are not used in fitting"
  },
  "corrected_rule": {
   "go15_drugs": 49,
   "corrected_go": 40,
-  "failed_in_recurrent_rct": 10,
+  "failed_in_recurrent_rct": 8,
   "failed_stopped_by_corrected_rule": 4,
   "failed_drugs": [
-   {
-    "drug": "fotemustine",
-    "best_phase2_pfs6": 52.0,
-    "expected_randomised_pfs6": 24.1,
-    "control_pfs6": 10.9,
-    "p_meaningful_gain": 0.993
-   },
    {
     "drug": "pembrolizumab",
     "best_phase2_pfs6": 40.0,
@@ -73,13 +66,6 @@
     "expected_randomised_pfs6": 17.9,
     "control_pfs6": 10.9,
     "p_meaningful_gain": 0.733
-   },
-   {
-    "drug": "cyclophosphamide",
-    "best_phase2_pfs6": 20.0,
-    "expected_randomised_pfs6": 17.4,
-    "control_pfs6": 10.9,
-    "p_meaningful_gain": 0.691
    },
    {
     "drug": "erlotinib",
@@ -126,16 +112,6 @@
    "size_mb": 0.2
   },
   {
-   "article": "LUMIERE dataset - Information on completeness of individual MR studies",
-   "name": "LUMIERE-datacompleteness.csv",
-   "size_mb": 0.0
-  },
-  {
-   "article": "LUMIERE dataset - MRI parameters",
-   "name": "LUMIERE-MRinfo.csv",
-   "size_mb": 0.4
-  },
-  {
    "article": "LUMIERE dataset - Expert RANO rating",
    "name": "LUMIERE-ExpertRating-v202211.csv",
    "size_mb": 0.0
@@ -154,6 +130,16 @@
    "article": "LUMIERE dataset - CoLIAGe radiomic features",
    "name": "Radiomics-CoLlAGe-v202211.zip",
    "size_mb": 54206.5
+  },
+  {
+   "article": "LUMIERE dataset - Information on completeness of individual MR studies",
+   "name": "LUMIERE-datacompleteness.csv",
+   "size_mb": 0.0
+  },
+  {
+   "article": "LUMIERE dataset - MRI parameters",
+   "name": "LUMIERE-MRinfo.csv",
+   "size_mb": 0.4
   },
   {
    "article": "LUMIERE dataset - Pyradiomics features based on HD-GLIO-AUTO segmentations",

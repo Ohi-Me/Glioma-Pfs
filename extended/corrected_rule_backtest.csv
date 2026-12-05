@@ -1,5 +1,5 @@
 drug,phase2_trials,best_phase2_pfs6,bevacizumab_backbone,expected_randomised_pfs6,control_pfs6,p_meaningful_gain,corrected_go,tested_and_failed_in_recurrent_rct
-fotemustine,4,52.0,False,24.1,10.9,0.993,True,True
+fotemustine,4,52.0,False,24.1,10.9,0.993,True,False
 cisplatin,4,45.2,False,24.0,10.9,0.992,True,False
 perillyl alcohol,1,48.2,False,20.9,10.9,0.904,True,False
 13-cis-retinoic acid,1,43.0,False,20.7,10.9,0.902,True,False
@@ -22,7 +22,7 @@ celecoxib,1,25.1,False,17.8,10.9,0.72,True,False
 bcnu,1,21.0,False,17.6,10.9,0.705,True,False
 atezolizumab|fractionated stereotactic radiation therapy|tocilizumab,1,20.7,False,17.5,10.9,0.701,True,False
 cabozantinib,2,27.8,False,17.2,10.9,0.691,True,False
-cyclophosphamide,1,20.0,False,17.4,10.9,0.691,True,True
+cyclophosphamide,1,20.0,False,17.4,10.9,0.691,True,False
 patupilone,1,22.0,False,17.5,10.9,0.688,True,False
 cpg-28,1,19.0,False,17.3,10.9,0.675,True,False
 13-cis-retinoic acid|celecoxib,1,19.0,False,17.3,10.9,0.673,True,False
