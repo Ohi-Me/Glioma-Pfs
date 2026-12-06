@@ -39,16 +39,18 @@
   <table>
     <tr><td>Probability the true PFS6 exceeds the lomustine control (10.9%)</td><td id="plom"></td></tr>
     <tr><td>Probability the true PFS6 exceeds the bevacizumab control (31.4%)</td><td id="pbev"></td></tr>
+    <tr><td>Probability of a meaningful gain (odds ratio at least 1.5) over the matched control (as in Table 3)</td><td id="pgain"></td></tr>
   </table>
 </div>
 
-<p class="note">Model: logit PFS6 of trial t of drug d ~ N(theta_d + 0.869 x bevacizumab + 0.163 x mixed population, binomial variance + 0.536^2);
-theta_d ~ N(-1.603, 0.311^2). The shrunken drug value is carried to a randomised glioblastoma arm with the same backbone.
-In leave-one-drug-out validation this halved the error of the raw phase II value (RMSE 10.6 vs 19.1 points; 16 randomised arms, 13 drugs).
+<p class="note">Model: logit PFS6 of trial t of drug d ~ N(theta_d + 0.825 x bevacizumab + 0.189 x mixed population, binomial variance + 0.503^2);
+theta_d ~ N(-1.561, 0.267^2) (extended/winners_curse_results.json, hyper_casemix). The shrunken drug value is carried to a randomised glioblastoma arm with the same backbone.
+In out-of-sample validation this reduced the error of the raw phase II value (RMSE 11.6 vs 18.3 points; 19 randomised arms, 13 drugs; calibration slope 0.68, 95% CI 0.03-1.34).
+It did not help in mixed high-grade glioma populations. The lomustine control (10.9%) ranges from about 2% to 16% under alternative survival assumptions.
 Interval and probabilities describe the drug's true randomised-arm PFS6 and do not include sampling error of a future trial. For research use; the model rests on a small validation set.</p>
 
 <script>
-  const MU = -1.6029, TAU = 0.3113, SIG = 0.5356, BBEV = 0.8690, BMIX = 0.1635;
+  const MU = -1.56066, TAU = 0.26670, SIG = 0.50338, BBEV = 0.82491, BMIX = 0.18900;
   const logit = x => Math.log(x / (1 - x)), expit = x => 1 / (1 + Math.exp(-x));
   function phi(z) {
     const t = 1 / (1 + 0.2316419 * Math.abs(z));
@@ -69,6 +71,8 @@ Interval and probabilities describe the drug's true randomised-arm PFS6 and do n
     document.getElementById('ci').textContent = '80% interval ' + f(expit(m - 1.2816 * s)) + ' to ' + f(expit(m + 1.2816 * s));
     document.getElementById('plom').textContent = (1 - phi((logit(0.109) - m) / s)).toFixed(2);
     document.getElementById('pbev').textContent = (1 - phi((logit(0.314) - m) / s)).toFixed(2);
+    const ctl = bev ? 0.314 : 0.109;
+    document.getElementById('pgain').textContent = (1 - phi((logit(ctl) + Math.log(1.5) - m) / s)).toFixed(2);
   }
   ['n', 'p', 'bev', 'pop'].forEach(id => document.getElementById(id).addEventListener('input', run));
   run();
