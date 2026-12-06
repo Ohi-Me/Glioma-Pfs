@@ -1,0 +1,9 @@
+{
+ "trials": 128,
+ "parsed": 125,
+ "same": 72,
+ "differs": 53,
+ "smaller_than_enrolled": 53,
+ "candidates_for_review": 37,
+ "multi_group": 39
+}

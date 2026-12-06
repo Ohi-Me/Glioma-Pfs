@@ -609,217 +609,217 @@
    "control_pfs6": 0.15,
    "bar": 0.15,
    "assessment": "matched",
-   "p_go": 0.195,
-   "false_go_share": 0.695,
-   "rand_success": 0.262,
-   "active_drugs_stopped": 0.464
+   "p_go": 0.21,
+   "false_go_share": 0.706,
+   "rand_success": 0.253,
+   "active_drugs_stopped": 0.452
   },
   {
    "control_pfs6": 0.15,
    "bar": 0.2,
    "assessment": "matched",
-   "p_go": 0.088,
-   "false_go_share": 0.561,
-   "rand_success": 0.365,
-   "active_drugs_stopped": 0.659
+   "p_go": 0.102,
+   "false_go_share": 0.585,
+   "rand_success": 0.347,
+   "active_drugs_stopped": 0.632
   },
   {
    "control_pfs6": 0.15,
    "bar": 0.25,
    "assessment": "matched",
-   "p_go": 0.039,
-   "false_go_share": 0.429,
-   "rand_success": 0.468,
-   "active_drugs_stopped": 0.803
+   "p_go": 0.048,
+   "false_go_share": 0.462,
+   "rand_success": 0.442,
+   "active_drugs_stopped": 0.776
   },
   {
    "control_pfs6": 0.15,
    "bar": 0.3,
    "assessment": "matched",
-   "p_go": 0.017,
-   "false_go_share": 0.316,
-   "rand_success": 0.555,
-   "active_drugs_stopped": 0.894
+   "p_go": 0.022,
+   "false_go_share": 0.354,
+   "rand_success": 0.525,
+   "active_drugs_stopped": 0.875
   },
   {
    "control_pfs6": 0.15,
    "bar": 0.15,
    "assessment": "typical",
    "p_go": 0.453,
-   "false_go_share": 0.811,
-   "rand_success": 0.172,
-   "active_drugs_stopped": 0.209
+   "false_go_share": 0.807,
+   "rand_success": 0.174,
+   "active_drugs_stopped": 0.215
   },
   {
    "control_pfs6": 0.15,
    "bar": 0.2,
    "assessment": "typical",
-   "p_go": 0.299,
+   "p_go": 0.308,
    "false_go_share": 0.746,
    "rand_success": 0.222,
-   "active_drugs_stopped": 0.339
+   "active_drugs_stopped": 0.336
   },
   {
    "control_pfs6": 0.15,
    "bar": 0.25,
    "assessment": "typical",
-   "p_go": 0.194,
-   "false_go_share": 0.668,
-   "rand_success": 0.282,
-   "active_drugs_stopped": 0.466
+   "p_go": 0.204,
+   "false_go_share": 0.673,
+   "rand_success": 0.279,
+   "active_drugs_stopped": 0.462
   },
   {
    "control_pfs6": 0.15,
    "bar": 0.3,
    "assessment": "typical",
-   "p_go": 0.126,
-   "false_go_share": 0.584,
-   "rand_success": 0.347,
-   "active_drugs_stopped": 0.582
+   "p_go": 0.135,
+   "false_go_share": 0.592,
+   "rand_success": 0.341,
+   "active_drugs_stopped": 0.575
   },
   {
    "control_pfs6": 0.2,
    "bar": 0.15,
    "assessment": "matched",
-   "p_go": 0.406,
-   "false_go_share": 0.8,
-   "rand_success": 0.18,
-   "active_drugs_stopped": 0.231
+   "p_go": 0.354,
+   "false_go_share": 0.783,
+   "rand_success": 0.193,
+   "active_drugs_stopped": 0.282
   },
   {
    "control_pfs6": 0.2,
    "bar": 0.2,
    "assessment": "matched",
-   "p_go": 0.234,
-   "false_go_share": 0.717,
-   "rand_success": 0.244,
-   "active_drugs_stopped": 0.395
+   "p_go": 0.201,
+   "false_go_share": 0.697,
+   "rand_success": 0.26,
+   "active_drugs_stopped": 0.449
   },
   {
    "control_pfs6": 0.2,
    "bar": 0.25,
    "assessment": "matched",
-   "p_go": 0.128,
-   "false_go_share": 0.613,
-   "rand_success": 0.325,
-   "active_drugs_stopped": 0.56
+   "p_go": 0.108,
+   "false_go_share": 0.592,
+   "rand_success": 0.341,
+   "active_drugs_stopped": 0.611
   },
   {
    "control_pfs6": 0.2,
    "bar": 0.3,
    "assessment": "matched",
-   "p_go": 0.067,
-   "false_go_share": 0.502,
-   "rand_success": 0.411,
-   "active_drugs_stopped": 0.705
+   "p_go": 0.056,
+   "false_go_share": 0.482,
+   "rand_success": 0.427,
+   "active_drugs_stopped": 0.745
   },
   {
    "control_pfs6": 0.2,
    "bar": 0.15,
    "assessment": "typical",
-   "p_go": 0.658,
-   "false_go_share": 0.858,
-   "rand_success": 0.135,
-   "active_drugs_stopped": 0.088
+   "p_go": 0.626,
+   "false_go_share": 0.852,
+   "rand_success": 0.14,
+   "active_drugs_stopped": 0.105
   },
   {
    "control_pfs6": 0.2,
    "bar": 0.2,
    "assessment": "typical",
-   "p_go": 0.5,
-   "false_go_share": 0.823,
-   "rand_success": 0.162,
-   "active_drugs_stopped": 0.165
+   "p_go": 0.473,
+   "false_go_share": 0.816,
+   "rand_success": 0.168,
+   "active_drugs_stopped": 0.186
   },
   {
    "control_pfs6": 0.2,
    "bar": 0.25,
    "assessment": "typical",
-   "p_go": 0.367,
-   "false_go_share": 0.777,
-   "rand_success": 0.198,
-   "active_drugs_stopped": 0.26
+   "p_go": 0.345,
+   "false_go_share": 0.77,
+   "rand_success": 0.203,
+   "active_drugs_stopped": 0.283
   },
   {
    "control_pfs6": 0.2,
    "bar": 0.3,
    "assessment": "typical",
-   "p_go": 0.264,
-   "false_go_share": 0.72,
-   "rand_success": 0.242,
-   "active_drugs_stopped": 0.364
+   "p_go": 0.245,
+   "false_go_share": 0.714,
+   "rand_success": 0.247,
+   "active_drugs_stopped": 0.388
   },
   {
    "control_pfs6": 0.25,
    "bar": 0.15,
    "assessment": "matched",
-   "p_go": 0.54,
+   "p_go": 0.523,
    "false_go_share": 0.832,
    "rand_success": 0.155,
-   "active_drugs_stopped": 0.153
+   "active_drugs_stopped": 0.157
   },
   {
    "control_pfs6": 0.25,
    "bar": 0.2,
    "assessment": "matched",
-   "p_go": 0.36,
-   "false_go_share": 0.771,
-   "rand_success": 0.202,
-   "active_drugs_stopped": 0.276
+   "p_go": 0.348,
+   "false_go_share": 0.775,
+   "rand_success": 0.2,
+   "active_drugs_stopped": 0.28
   },
   {
    "control_pfs6": 0.25,
    "bar": 0.25,
    "assessment": "matched",
-   "p_go": 0.227,
-   "false_go_share": 0.692,
-   "rand_success": 0.263,
-   "active_drugs_stopped": 0.417
+   "p_go": 0.216,
+   "false_go_share": 0.699,
+   "rand_success": 0.259,
+   "active_drugs_stopped": 0.423
   },
   {
    "control_pfs6": 0.25,
    "bar": 0.3,
    "assessment": "matched",
-   "p_go": 0.136,
-   "false_go_share": 0.6,
-   "rand_success": 0.335,
-   "active_drugs_stopped": 0.557
+   "p_go": 0.128,
+   "false_go_share": 0.606,
+   "rand_success": 0.33,
+   "active_drugs_stopped": 0.566
   },
   {
    "control_pfs6": 0.25,
    "bar": 0.15,
    "assessment": "typical",
-   "p_go": 0.777,
+   "p_go": 0.771,
    "false_go_share": 0.875,
    "rand_success": 0.122,
-   "active_drugs_stopped": 0.049
+   "active_drugs_stopped": 0.05
   },
   {
    "control_pfs6": 0.25,
    "bar": 0.2,
    "assessment": "typical",
-   "p_go": 0.65,
-   "false_go_share": 0.853,
-   "rand_success": 0.139,
+   "p_go": 0.646,
+   "false_go_share": 0.854,
+   "rand_success": 0.138,
    "active_drugs_stopped": 0.095
   },
   {
    "control_pfs6": 0.25,
    "bar": 0.25,
    "assessment": "typical",
-   "p_go": 0.529,
-   "false_go_share": 0.824,
-   "rand_success": 0.162,
+   "p_go": 0.522,
+   "false_go_share": 0.826,
+   "rand_success": 0.16,
    "active_drugs_stopped": 0.157
   },
   {
    "control_pfs6": 0.25,
    "bar": 0.3,
    "assessment": "typical",
-   "p_go": 0.421,
-   "false_go_share": 0.788,
-   "rand_success": 0.19,
-   "active_drugs_stopped": 0.23
+   "p_go": 0.411,
+   "false_go_share": 0.79,
+   "rand_success": 0.187,
+   "active_drugs_stopped": 0.231
   }
  ]
 }

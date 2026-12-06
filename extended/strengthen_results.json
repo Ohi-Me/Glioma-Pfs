@@ -1,41 +1,41 @@
 {
  "full_bayes": {
-  "acceptance": 0.439,
+  "acceptance": 0.44,
   "draws": 2000,
   "mu": [
-   -1.795,
-   -1.593,
-   -1.4
+   -1.754,
+   -1.554,
+   -1.362
   ],
   "beta_bev": [
-   0.388,
-   0.826,
-   1.227
+   0.365,
+   0.782,
+   1.202
   ],
   "beta_mixed": [
-   -0.169,
-   0.148,
-   0.462
+   -0.121,
+   0.185,
+   0.491
   ],
   "tau": [
-   0.029,
-   0.312,
-   0.565
+   0.025,
+   0.267,
+   0.496
   ],
   "sigma": [
-   0.345,
-   0.556,
-   0.739
+   0.351,
+   0.521,
+   0.693
   ],
   "drug_share_of_variance": [
    0.002,
-   0.241,
-   0.68
+   0.206,
+   0.602
   ]
  },
  "full_bayes_prediction": {
   "arms": 15,
-  "rmse": 9.25,
+  "rmse": 9.55,
   "cover80": 0.733,
   "mean_width80_points": 25.0,
   "note": "hyperparameters from phase II trials only; randomised outcomes are not used in fitting"
@@ -51,56 +51,56 @@
     "best_phase2_pfs6": 40.0,
     "expected_randomised_pfs6": 19.5,
     "control_pfs6": 10.9,
-    "p_meaningful_gain": 0.833
+    "p_meaningful_gain": 0.868
    },
    {
     "drug": "cediranib",
     "best_phase2_pfs6": 25.8,
-    "expected_randomised_pfs6": 18.3,
+    "expected_randomised_pfs6": 18.5,
     "control_pfs6": 10.9,
-    "p_meaningful_gain": 0.757
+    "p_meaningful_gain": 0.808
    },
    {
     "drug": "depatuxizumab",
     "best_phase2_pfs6": 25.6,
-    "expected_randomised_pfs6": 17.9,
+    "expected_randomised_pfs6": 18.1,
     "control_pfs6": 10.9,
-    "p_meaningful_gain": 0.733
+    "p_meaningful_gain": 0.773
    },
    {
     "drug": "erlotinib",
     "best_phase2_pfs6": 28.0,
-    "expected_randomised_pfs6": 16.3,
+    "expected_randomised_pfs6": 16.5,
     "control_pfs6": 10.9,
-    "p_meaningful_gain": 0.595
+    "p_meaningful_gain": 0.633
    },
    {
     "drug": "etoposide",
     "best_phase2_pfs6": 44.4,
-    "expected_randomised_pfs6": 34.1,
+    "expected_randomised_pfs6": 33.5,
     "control_pfs6": 31.4,
-    "p_meaningful_gain": 0.153
+    "p_meaningful_gain": 0.104
    },
    {
     "drug": "vorinostat",
     "best_phase2_pfs6": 53.8,
-    "expected_randomised_pfs6": 34.8,
+    "expected_randomised_pfs6": 34.2,
     "control_pfs6": 31.4,
-    "p_meaningful_gain": 0.142
+    "p_meaningful_gain": 0.095
    },
    {
     "drug": "carboplatin",
     "best_phase2_pfs6": 46.5,
     "expected_randomised_pfs6": 32.5,
     "control_pfs6": 31.4,
-    "p_meaningful_gain": 0.087
+    "p_meaningful_gain": 0.063
    },
    {
     "drug": "trebananib",
     "best_phase2_pfs6": 24.3,
-    "expected_randomised_pfs6": 30.8,
+    "expected_randomised_pfs6": 31.2,
     "control_pfs6": 31.4,
-    "p_meaningful_gain": 0.061
+    "p_meaningful_gain": 0.045
    }
   ],
   "rule": "go if P(expected randomised PFS6 beats the backbone-matched control by OR 1.5) >= 0.5"
@@ -110,21 +110,6 @@
    "article": "LUMIERE dataset - Readme file",
    "name": "LUMIERE-readme.pdf",
    "size_mb": 0.2
-  },
-  {
-   "article": "LUMIERE dataset - Expert RANO rating",
-   "name": "LUMIERE-ExpertRating-v202211.csv",
-   "size_mb": 0.0
-  },
-  {
-   "article": "LUMIERE dataset - MRI data and automated segmentations",
-   "name": "Imaging-v202211.zip",
-   "size_mb": 32565.5
-  },
-  {
-   "article": "LUMIERE dataset - Demographics and pathology information",
-   "name": "LUMIERE-Demographics_Pathology.csv",
-   "size_mb": 0.0
   },
   {
    "article": "LUMIERE dataset - CoLIAGe radiomic features",
@@ -140,6 +125,21 @@
    "article": "LUMIERE dataset - MRI parameters",
    "name": "LUMIERE-MRinfo.csv",
    "size_mb": 0.4
+  },
+  {
+   "article": "LUMIERE dataset - Expert RANO rating",
+   "name": "LUMIERE-ExpertRating-v202211.csv",
+   "size_mb": 0.0
+  },
+  {
+   "article": "LUMIERE dataset - MRI data and automated segmentations",
+   "name": "Imaging-v202211.zip",
+   "size_mb": 32565.5
+  },
+  {
+   "article": "LUMIERE dataset - Demographics and pathology information",
+   "name": "LUMIERE-Demographics_Pathology.csv",
+   "size_mb": 0.0
   },
   {
    "article": "LUMIERE dataset - Pyradiomics features based on HD-GLIO-AUTO segmentations",

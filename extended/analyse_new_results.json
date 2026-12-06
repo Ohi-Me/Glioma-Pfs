@@ -211,9 +211,9 @@
  "surrogacy": {
   "phase2_arm_level": {
    "trials": 72,
-   "weighted_R2_logitPFS6_vs_logOS": 0.328,
+   "weighted_R2_logitPFS6_vs_logOS": 0.315,
    "spearman": 0.558,
-   "slope_logOS_per_logit": 0.255
+   "slope_logOS_per_logit": 0.251
   },
   "trial_level_all randomised": {
    "trials": 38,

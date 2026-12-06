@@ -57,6 +57,12 @@ def wilson(k, n):
 
 L = pd.read_csv('phase2_links.csv', dtype={'pmid': str})[['pmid', 'year']]
 T = load(os.environ.get('P2_FINAL', 'llm_phase2_final.jsonl')).merge(L, on='pmid', how='left')
+if os.path.exists('n_overrides.csv'):   # hand-verified: n of the group in which PFS6 was estimated (n_check.py), not total enrolment
+    NO = pd.read_csv('n_overrides.csv', dtype={'pmid': str}).set_index('pmid')['n_pfs6']
+    T['n_enrolled_reported'] = T['n_enrolled']
+    T['n_enrolled'] = [NO.get(str(p), n) for p, n in zip(T.pmid, T.n_enrolled)]
+    T['n_glioblastoma'] = [NO[str(p)] if str(p) in NO.index and str(g) == str(r) else g
+                           for p, g, r in zip(T.pmid, T.n_glioblastoma, T.n_enrolled_reported)]
 R = load('llm_rand_final.jsonl').merge(pd.read_csv('phase3_pubmed.csv', dtype={'pmid': str})[['pmid', 'year']].drop_duplicates('pmid'), on='pmid', how='left')
 for c in ('include', 'design', 'agents', 'backbone', 'pfs6_percent', 'mri_interval_weeks', 'reader', 'response_criteria', 'confirmation_required',
           'progression_date_definition', 'historical_benchmark_percent', 'historical_benchmark_source', 'authors_conclusion'):

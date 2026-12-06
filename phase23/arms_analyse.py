@@ -84,7 +84,7 @@ EXP = AR[AR.elig & ~AR.control & AR.pfs6_any.notna()]
 CTL = AR[AR.elig & AR.control & AR.pfs6_any.notna()]
 pairs = []
 for _, t in P2.iterrows():
-    for g in t.invs:
+    for g in sorted(t.invs):   # fixed order, so pair order and the cluster bootstrap are reproducible
         m = EXP[EXP.inv.map(lambda s: g in s) & ((EXP.year >= t.year) | EXP.year.isna()) & (EXP.pmid != t.pmid)]
         for _, r in m.iterrows():
             c = CTL[CTL.pmid == r.pmid]

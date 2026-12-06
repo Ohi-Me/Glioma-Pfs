@@ -14,7 +14,7 @@ Inputs (all from this project):
   - randomised trial: success probability 0.80 if active, 0.025 if null.
 Go rules: (a) observed PFS6 >= 15%; (b) single-stage design H0 15%, one-sided alpha 0.10 (exact binomial); (c) same design with H0 20%
 (contemporary bar); (d) procedure-matched phase II (reference procedure) with H0 20%.
-Calibration: observed randomised success of go agents (0/12 recurrent, 1/22 any setting) and observed drop ratio 0.47 (0.31-0.73).
+Calibration: observed randomised success of go agents and observed drop ratio, read from p23_results.json and arms_results.json.
 Writes decision_results.json, decision_grid.csv."""
 import json
 
@@ -31,6 +31,11 @@ PACT = float(_os.environ.get("P_ACTIVE_SUCCESS", "0.80"))
 
 # ---- procedure mix from the included phase II trials
 P2 = pd.read_csv('p23_trials.csv', dtype={'pmid': str})
+_AG = json.load(open('p23_results.json'))['agent_level']
+N_REC, S_REC = _AG['go15_recurrent']['later_randomised'], _AG['go15_recurrent']['succeeded']
+N_ANY, S_ANY = _AG['go15_any']['later_randomised'], _AG['go15_any']['succeeded']
+_GP = json.load(open('arms_results.json'))['A_shrinkage']['go15_pairs']
+OBS_TXT = dict(go_success_recurrent=f'{S_REC}/{N_REC}', go_success_any=f'{S_ANY}/{N_ANY}', drop_ratio=f"{_GP['geo_mean_ratio_rand_over_phase2']:.2f} ({_GP['ci95_cluster_boot'][0]:.2f}-{_GP['ci95_cluster_boot'][1]:.2f})")
 P2 = P2[P2.inc.astype(str).str.lower().eq('true')]
 import os
 SFX = os.environ.get('OUT_SUFFIX', '')
@@ -100,8 +105,8 @@ for tau in (0.2, 0.4):
                                  ppv=round(float(np.mean(a['ppv'])), 3), ppv_ui=q(a['ppv']),
                                  false_go_share=round(1 - float(np.mean(a['ppv'])), 3),
                                  rand_success=round(float(succ.mean()), 3), rand_success_ui=q(succ),
-                                 lik_0_of_12=round(float(np.mean((1 - succ) ** 12)), 4),
-                                 lik_1_of_22=round(float(np.mean(stats.binom.pmf(1, 22, succ))), 4),
+                                 lik_observed_recurrent=round(float(np.mean(stats.binom.pmf(S_REC, N_REC, succ))), 4),
+                                 lik_observed_any=round(float(np.mean(stats.binom.pmf(S_ANY, N_ANY, succ))), 4),
                                  drop_ratio=round(float(np.mean(a['drop'])), 3), drop_ui=q(a['drop']),
                                  drop_selection_part=round(float(np.mean(a['drop_sel'])), 3)))
 G = pd.DataFrame(rows)
@@ -123,9 +128,9 @@ out = dict(note='PROVISIONAL: inputs partly from model-assisted extraction; deci
            inputs=facts | dict(reader_ratio='1.35 (1.11-1.64)', confirmation_ratio='uniform-log 1.06-1.54', schedule_slope_per_week='0.015-0.025',
                                control_pfs6='20.0% (13.6-28.5)', tau=[0.2, 0.4], OR=[1.5, 2.0], pi=[0.05, 0.1, 0.2, 0.3]),
            mean_inflation_typical_phase2=dict(mean=round(float(infl_draws.mean()), 3), ui95=[round(float(np.percentile(infl_draws, 2.5)), 3), round(float(np.percentile(infl_draws, 97.5)), 3)]),
-           observed=dict(go_success_recurrent='0/12 (0-24%)', go_success_any='1/22', drop_ratio='0.47 (0.31-0.73)'),
+           observed=OBS_TXT,
            headline_tau0p4_OR2_pi0p10={r: base.loc[r].to_dict() for r in base.index},
-           best_calibrated_by_0_of_12=G.sort_values('lik_0_of_12', ascending=False).head(6).to_dict('records'),
+           best_calibrated_by_observed_recurrent=G.sort_values('lik_observed_recurrent', ascending=False).head(6).to_dict('records'),
            rule_comparison_mean_over_grid=G.groupby('rule')[['p_go', 'ppv', 'false_go_share', 'rand_success', 'drop_ratio']].mean().round(3).to_dict('index'))
 json.dump(out, open(f'decision_results{SFX}.json', 'w'), indent=1, default=str)
 print(json.dumps(out, indent=1, default=str))

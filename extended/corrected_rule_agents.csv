@@ -1,55 +1,55 @@
 agent,regimens,phase2_trials,best_phase2_pfs6,bevacizumab_backbone,expected_randomised_pfs6,p_meaningful_gain,corrected_go,tested_and_failed_in_recurrent_rct,in_backtest
-fotemustine,fotemustine,4,52.0,False,24.1,0.993,True,False,True
-cisplatin,cisplatin ; cisplatin|cytosine arabinoside|hydroxyurea,5,45.2,False,24.0,0.992,True,False,True
-perillyl alcohol,perillyl alcohol,1,48.2,False,20.9,0.904,True,False,True
-13-cis-retinoic acid,13-cis-retinoic acid ; 13-cis-retinoic acid|celecoxib,2,43.0,False,20.7,0.902,True,False,True
-interferon-alpha2b,interferon-alpha2b|pegylated interferon-alpha2b,1,38.0,False,20.4,0.887,True,False,True
-pegylated interferon-alpha2b,interferon-alpha2b|pegylated interferon-alpha2b,1,38.0,False,20.4,0.887,True,False,True
-marimastat,marimastat,1,39.0,False,20.3,0.882,True,False,True
-carboplatin,carboplatin|etoposide|ifosfamide ; carboplatin|etoposide ; carboplatin,4,46.5,True,32.5,0.853,True,True,True
-etoposide,carboplatin|etoposide|ifosfamide ; carboplatin|etoposide ; etoposide,3,44.4,True,34.1,0.853,True,True,True
-ifosfamide,carboplatin|etoposide|ifosfamide,1,35.0,False,19.7,0.853,True,False,True
-thalidomide,thalidomide,2,25.0,False,19.1,0.836,True,False,True
-pembrolizumab,pembrolizumab ; lenvatinib|pembrolizumab,2,40.0,False,19.5,0.833,True,True,True
-antineoplaston a10,antineoplaston a10|as2-1,1,39.0,False,19.2,0.815,True,False,True
-as2-1,antineoplaston a10|as2-1,1,39.0,False,19.2,0.815,True,False,True
-cetuximab,cetuximab,1,30.0,False,19.0,0.811,True,False,True
-wt1 peptide vaccine,wt1 peptide vaccine,1,33.3,False,19.0,0.809,True,False,True
-caelyx,caelyx,1,32.0,False,18.9,0.801,True,False,True
-olaparib,olaparib,1,31.4,False,18.6,0.786,True,False,True
-cediranib,cediranib,1,25.8,False,18.3,0.757,True,True,True
-depatuxizumab,depatuxizumab,1,25.6,False,17.9,0.733,True,True,True
-lenvatinib,lenvatinib|pembrolizumab,1,22.0,False,17.9,0.732,True,False,True
-cytosine arabinoside,cisplatin|cytosine arabinoside|hydroxyurea,1,25.0,False,17.9,0.73,True,False,True
-hydroxyurea,cisplatin|cytosine arabinoside|hydroxyurea ; hydroxyurea|imatinib,3,27.0,False,17.9,0.73,True,False,True
-avelumab,avelumab|axitinib,1,22.2,False,17.8,0.726,True,False,True
-axitinib,avelumab|axitinib,1,22.2,False,17.8,0.726,True,False,True
-celecoxib,celecoxib ; 13-cis-retinoic acid|celecoxib,2,25.1,False,17.8,0.72,True,False,True
-bcnu,bcnu,1,21.0,False,17.6,0.705,True,False,True
-atezolizumab,atezolizumab|fractionated stereotactic radiation therapy|tocilizumab,1,20.7,False,17.5,0.701,True,False,True
-fractionated stereotactic radiation therapy,atezolizumab|fractionated stereotactic radiation therapy|tocilizumab,1,20.7,False,17.5,0.701,True,False,True
-tocilizumab,atezolizumab|fractionated stereotactic radiation therapy|tocilizumab,1,20.7,False,17.5,0.701,True,False,True
-cabozantinib,cabozantinib,2,27.8,False,17.2,0.691,True,False,True
-cyclophosphamide,cyclophosphamide,1,20.0,False,17.4,0.691,True,False,True
-patupilone,patupilone,1,22.0,False,17.5,0.688,True,False,True
-cpg-28,cpg-28,1,19.0,False,17.3,0.675,True,False,True
-selinexor,selinexor,1,17.2,False,16.9,0.648,True,False,True
-px-866,px-866,1,17.0,False,17.0,0.646,True,False,True
-imatinib,hydroxyurea|imatinib,2,27.0,False,16.7,0.637,True,True,True
-sagopilone,sagopilone,2,33.0,False,16.8,0.637,True,False,True
-sirolimus,sirolimus|vandetanib,1,15.8,False,16.8,0.633,True,False,True
-vandetanib,sirolimus|vandetanib,1,15.8,False,16.8,0.633,True,False,True
-medi-575,medi-575,1,15.4,False,16.6,0.615,True,False,True
-erlotinib,erlotinib|sorafenib ; erlotinib,6,28.0,False,16.5,0.608,True,True,True
-sorafenib,erlotinib|sorafenib ; sorafenib ; sorafenib|temsirolimus,7,26.0,False,16.5,0.608,True,False,True
-doxorubicin,doxorubicin|tamoxifen,1,15.0,False,16.2,0.575,True,False,True
-tamoxifen,doxorubicin|tamoxifen,1,15.0,False,16.2,0.575,True,False,True
-sunitinib,sunitinib,2,16.7,False,16.1,0.565,True,False,True
-temsirolimus,sorafenib|temsirolimus,2,17.1,False,15.8,0.532,True,False,True
-rilotumumab,rilotumumab,1,41.7,True,34.2,0.16,False,False,True
-vorinostat,vorinostat,3,53.8,True,34.8,0.142,False,True,True
-bkm120,bkm120,1,36.5,True,33.4,0.125,False,False,True
-border zone stereotactic radiosurgery,border zone stereotactic radiosurgery,1,31.2,True,32.4,0.106,False,False,True
-marizomib,marizomib,1,29.8,True,31.9,0.081,False,False,True
-trebananib,trebananib,1,24.3,True,30.8,0.061,False,True,True
-tandutinib,tandutinib,1,23.0,True,30.7,0.058,False,False,True
+fotemustine,fotemustine,4,52.0,False,23.6,0.996,True,False,True
+cisplatin,cisplatin ; cisplatin|cytosine arabinoside|hydroxyurea,5,45.2,False,23.1,0.992,True,False,True
+13-cis-retinoic acid,13-cis-retinoic acid ; 13-cis-retinoic acid|celecoxib,2,43.0,False,20.6,0.925,True,False,True
+perillyl alcohol,perillyl alcohol,1,48.2,False,20.4,0.915,True,False,True
+marimastat,marimastat,1,39.0,False,20.3,0.91,True,False,True
+carboplatin,carboplatin|etoposide|ifosfamide ; carboplatin|etoposide ; carboplatin,4,46.5,True,32.5,0.887,True,True,True
+etoposide,carboplatin|etoposide|ifosfamide ; carboplatin|etoposide ; etoposide,3,44.4,True,33.5,0.887,True,True,True
+ifosfamide,carboplatin|etoposide|ifosfamide,1,35.0,False,19.8,0.887,True,False,True
+interferon-alpha2b,interferon-alpha2b|pegylated interferon-alpha2b,1,38.0,False,19.8,0.885,True,False,True
+pegylated interferon-alpha2b,interferon-alpha2b|pegylated interferon-alpha2b,1,38.0,False,19.8,0.885,True,False,True
+thalidomide,thalidomide,2,25.0,False,19.2,0.872,True,False,True
+pembrolizumab,pembrolizumab ; lenvatinib|pembrolizumab,2,40.0,False,19.5,0.868,True,True,True
+cetuximab,cetuximab,1,30.0,False,19.2,0.853,True,False,True
+antineoplaston a10,antineoplaston a10|as2-1,1,39.0,False,19.2,0.851,True,False,True
+as2-1,antineoplaston a10|as2-1,1,39.0,False,19.2,0.851,True,False,True
+wt1 peptide vaccine,wt1 peptide vaccine,1,33.3,False,19.2,0.849,True,False,True
+caelyx,caelyx,1,32.0,False,19.1,0.843,True,False,True
+olaparib,olaparib,1,31.4,False,18.8,0.828,True,False,True
+cediranib,cediranib,1,25.8,False,18.5,0.808,True,True,True
+lenvatinib,lenvatinib|pembrolizumab,1,22.0,False,18.2,0.789,True,False,True
+cytosine arabinoside,cisplatin|cytosine arabinoside|hydroxyurea,1,25.0,False,18.1,0.776,True,False,True
+hydroxyurea,cisplatin|cytosine arabinoside|hydroxyurea ; hydroxyurea|imatinib,3,27.0,False,18.1,0.776,True,False,True
+depatuxizumab,depatuxizumab,1,25.6,False,18.1,0.773,True,True,True
+celecoxib,celecoxib ; 13-cis-retinoic acid|celecoxib,2,25.1,False,18.1,0.772,True,False,True
+avelumab,avelumab|axitinib,1,22.2,False,18.1,0.771,True,False,True
+axitinib,avelumab|axitinib,1,22.2,False,18.1,0.771,True,False,True
+bcnu,bcnu,1,21.0,False,18.0,0.763,True,False,True
+atezolizumab,atezolizumab|fractionated stereotactic radiation therapy|tocilizumab,1,20.7,False,17.9,0.757,True,False,True
+fractionated stereotactic radiation therapy,atezolizumab|fractionated stereotactic radiation therapy|tocilizumab,1,20.7,False,17.9,0.757,True,False,True
+tocilizumab,atezolizumab|fractionated stereotactic radiation therapy|tocilizumab,1,20.7,False,17.9,0.757,True,False,True
+cabozantinib,cabozantinib,2,27.8,False,17.6,0.755,True,False,True
+cyclophosphamide,cyclophosphamide,1,20.0,False,17.8,0.753,True,False,True
+patupilone,patupilone,1,22.0,False,17.9,0.75,True,False,True
+cpg-28,cpg-28,1,19.0,False,17.7,0.739,True,False,True
+selinexor,selinexor,1,17.2,False,17.5,0.717,True,False,True
+px-866,px-866,1,17.0,False,17.4,0.715,True,False,True
+sirolimus,sirolimus|vandetanib,1,15.8,False,17.4,0.705,True,False,True
+vandetanib,sirolimus|vandetanib,1,15.8,False,17.4,0.705,True,False,True
+sagopilone,sagopilone,2,33.0,False,17.2,0.702,True,False,True
+imatinib,hydroxyurea|imatinib,2,27.0,False,17.1,0.699,True,True,True
+erlotinib,erlotinib|sorafenib ; erlotinib,6,28.0,False,17.1,0.687,True,True,True
+medi-575,medi-575,1,15.4,False,17.1,0.687,True,False,True
+sorafenib,erlotinib|sorafenib ; sorafenib ; sorafenib|temsirolimus,7,26.0,False,17.1,0.687,True,False,True
+doxorubicin,doxorubicin|tamoxifen,1,15.0,False,16.8,0.647,True,False,True
+tamoxifen,doxorubicin|tamoxifen,1,15.0,False,16.8,0.647,True,False,True
+temsirolimus,sorafenib|temsirolimus,2,17.1,False,16.7,0.64,True,False,True
+sunitinib,sunitinib,2,16.7,False,16.6,0.635,True,False,True
+rilotumumab,rilotumumab,1,41.7,True,33.9,0.115,False,False,True
+vorinostat,vorinostat,3,53.8,True,34.2,0.095,False,True,True
+bkm120,bkm120,1,36.5,True,33.2,0.089,False,False,True
+border zone stereotactic radiosurgery,border zone stereotactic radiosurgery,1,31.2,True,32.4,0.075,False,False,True
+marizomib,marizomib,1,29.8,True,32.0,0.058,False,False,True
+trebananib,trebananib,1,24.3,True,31.2,0.045,False,True,True
+tandutinib,tandutinib,1,23.0,True,30.9,0.04,False,False,True

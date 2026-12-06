@@ -1,9 +1,9 @@
 pmid,year,drug,backbone,n,observed_pfs6,benchmark_used,interval_stated,criteria_stated,confirmation_stated,reader_stated,phase2_trials_of_drug,expected_randomized_pfs6,ci80,matched_control,p_above_matched_control,p_meaningful_gain,text_source
-42810412,2026,atezolizumab|fractionated stereotactic radiation therapy|tocilizumab,none,41,20.7,,yes,yes,yes,yes,1,17.5,"[12.9, 23.4]",10.9,0.98,0.7,pmc_fulltext
-40808295,2025,lenvatinib|pembrolizumab,none,101,22.0,,yes,yes,no,yes,1,17.9,"[13.3, 23.6]",10.9,0.98,0.73,pmc_fulltext
-37515669,2023,border zone stereotactic radiosurgery,bevacizumab,16,31.2,,no,no,no,no,1,32.4,"[24.9, 40.9]",31.4,0.56,0.11,abstract
-34728525,2022,selinexor,none,30,17.2,30.0,yes,yes,no,yes,1,17.0,"[12.4, 22.8]",10.9,0.96,0.65,pmc_fulltext
-34729484,2021,marizomib,bevacizumab,67,29.8,,no,yes,no,no,1,31.9,"[24.8, 40.1]",31.4,0.54,0.08,pmc_fulltext
-31755915,2020,pembrolizumab,none,15,40.0,,yes,no,no,no,1,19.5,"[14.4, 25.9]",10.9,0.99,0.83,abstract
-33067319,2020,avelumab|axitinib,none,27,22.2,50.0,yes,yes,yes,yes,1,17.7,"[13.0, 23.7]",10.9,0.98,0.71,pmc_fulltext
-33235994,2020,erlotinib|sorafenib,none,19,15.8,,no,no,no,no,2,16.5,"[12.3, 21.8]",10.9,0.96,0.61,abstract
+42810412,2026,atezolizumab|fractionated stereotactic radiation therapy|tocilizumab,none,29,20.7,,yes,yes,yes,yes,1,17.9,"[13.7, 23.1]",10.9,0.99,0.76,pmc_fulltext
+40808295,2025,lenvatinib|pembrolizumab,none,101,22.0,,yes,yes,no,yes,1,18.2,"[14.1, 23.2]",10.9,0.99,0.79,pmc_fulltext
+37515669,2023,border zone stereotactic radiosurgery,bevacizumab,16,31.2,,no,no,no,no,1,32.4,"[25.8, 39.8]",31.4,0.57,0.07,abstract
+34728525,2022,selinexor,none,30,17.2,30.0,yes,yes,no,yes,1,17.5,"[13.3, 22.5]",10.9,0.99,0.72,pmc_fulltext
+34729484,2021,marizomib,bevacizumab,67,29.8,,no,yes,no,no,1,32.0,"[25.6, 39.0]",31.4,0.54,0.06,pmc_fulltext
+31755915,2020,pembrolizumab,none,15,40.0,,yes,no,no,no,1,19.5,"[15.0, 25.0]",10.9,1.0,0.87,abstract
+33067319,2020,avelumab|axitinib,none,27,22.2,50.0,yes,yes,yes,yes,1,18.1,"[13.8, 23.3]",10.9,0.99,0.77,pmc_fulltext
+33235994,2020,erlotinib|sorafenib,none,19,15.8,,no,no,no,no,2,17.1,"[13.2, 21.8]",10.9,0.99,0.69,abstract
