@@ -158,7 +158,7 @@ for fn in (P23 + 'docs.jsonl', 'epmc/docs.jsonl'):
             years[d['doc_id']] = float(d.get('year'))
         except (TypeError, ValueError):
             pass
-drugs = sorted({d for d in T['drug'] if isinstance(d, str) and d not in ('nan', '')}, key=len, reverse=True)
+drugs = sorted({d for d in T['drug'] if isinstance(d, str) and d not in ('nan', '')}, key=lambda s: (-len(s), s))   # longest first; ties in fixed order
 BACK = {'bevacizumab', 'lomustine', 'temozolomide', 'carmustine', 'irinotecan'}
 rows = []
 for did, f in RF.items():

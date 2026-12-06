@@ -13,6 +13,7 @@ DROP_LINKS = {
     ('fotemustine', '26951379'): 'reference arm of the non-comparative AVAREG trial; primary endpoint 6-month overall survival, no efficacy comparison',
     ('hydroxyurea', '19688297'): 'backbone in both arms; imatinib was the treatment under test',
     ('cyclophosphamide', '30157683'): 'immune adjuvant of the ERC1671 vaccine; interim report (4 vs 4 patients) without a primary-endpoint result',
+    ('cediranib', 'PMC4217822'): 'backbone in both arms (cediranib plus gefitinib vs cediranib plus placebo); gefitinib was the treatment under test',
 }
 
 
